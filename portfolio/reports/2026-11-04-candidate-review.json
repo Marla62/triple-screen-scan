@@ -1,0 +1,298 @@
+{
+  "report_date": "2026-11-04",
+  "recorded_at_utc": "2026-11-04T03:26:24Z",
+  "source_sha": "0834f7d87477a9b072194f5eac75aa4c2dc501ab",
+  "scan_as_of": "2026-11-03",
+  "candidate_count": 6,
+  "covered_count": 6,
+  "new_buy_recommendations": 0,
+  "candidates": [
+    {
+      "financial_release_date": "2026-11-03",
+      "fundamentals": "Q3收入16.14亿美元、同比+22.3%，有机增长11.3%；前九个月FCF 6.61亿美元；毛利率45.7%，同比下降230bp；现金1.82亿美元、总债务25.78亿美元。",
+      "valuation_formula": "329.50 / (4.95 * 4)",
+      "valuation_multiple": 16.641414141414142,
+      "valuation_basis": "Q3 non-GAAP EPS单季年化情景，非TTM、非公司全年指引、非公允价值；存在季节性。",
+      "event": "11/3已发布Q3并举行8:30 ET电话会；Q4调整EPS指引5.00–5.40美元，全年FCF至少10亿美元。",
+      "overlap": "工业自动识别、企业资本开支与Physical AI；与现有科技/自动化风险有交集。",
+      "conclusion": "等待条件",
+      "reason": "有长期复核价值，但存储器成本压缩毛利、债务和并购整合仍需观察；当前FTNT超额敞口及现金目标约束不支持新增。",
+      "next_review": "FTNT集中度降低、现金目标及账户对账恢复后，先检查正常化EPS、毛利及净债务，再定新的价格和股数；原350美元框架不自动恢复。",
+      "symbol": "ZBRA",
+      "scan_close": 329.5,
+      "scan_as_of": "2026-11-03",
+      "scan_rank": 1,
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "entry_limit_price": null,
+      "future_quantity": null,
+      "quote": {
+        "volume": {
+          "volume": 77
+        },
+        "last": {
+          "price": 329.17,
+          "ts": 1793739598,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {
+          "priorClose": 329.5
+        },
+        "avg-90d-usd-volume": {
+          "volume": 190817176
+        },
+        "bid-ask": {
+          "bid": 303.75,
+          "bid_size": 61,
+          "ask": 349.82,
+          "ask_size": 58
+        }
+      },
+      "spread_fraction": 0.14097954312468441,
+      "quote_session": "US overnight, not regular session; independent bid/ask timestamp unavailable",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/877212/000162828026069148/zbraex99120261003.htm"
+      ]
+    },
+    {
+      "financial_release_date": "2026-11-03",
+      "fundamentals": "Q3收入37.42亿美元、同比+32%，FCF 8.16亿美元、利润率22%；Q4收入指引为低30%区间增长，毛利增长指引为高20%区间。",
+      "valuation_formula": "142.57 / (0.49 * 4)",
+      "valuation_multiple": 72.73979591836735,
+      "valuation_basis": "Q3 non-GAAP EPS单季年化情景，非全年预测；以Q3摊薄加权股数及FCF年化估算P/FCF约56.4倍，不是实时市值/TTM FCF。",
+      "event": "11/3 7:00 ET发布，8:30 ET电话会已举行；关注毛利、商户信贷和交易损失。",
+      "overlap": "电商平台、成长软件和AI估值敏感度，增加现有科技成长敞口。",
+      "conclusion": "等待条件",
+      "reason": "业绩增长强，但财报后下跌本身不能证明便宜；年化估值仍高，且账户约束未恢复。",
+      "next_review": "下一次经营更新检查毛利/FCF与信贷损失，等待估值、报价及组合容量同时改善。",
+      "symbol": "SHOP",
+      "scan_close": 142.57,
+      "scan_as_of": "2026-11-03",
+      "scan_rank": 2,
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "entry_limit_price": null,
+      "future_quantity": null,
+      "quote": {
+        "volume": {
+          "volume": 4813
+        },
+        "last": {
+          "price": 137.55,
+          "ts": 1793761524,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 1273691432
+        },
+        "bid-ask": {
+          "bid": 136.65,
+          "bid_size": 718,
+          "ask": 138.26,
+          "ask_size": 119
+        }
+      },
+      "spread_fraction": 0.01171292422974781,
+      "quote_session": "US overnight, not regular session; independent bid/ask timestamp unavailable",
+      "sources": [
+        "https://www.globenewswire.com/news-release/2026/11/03/3394077/0/en/shopify-sustains-rapid-growth-with-revenue-up-32-and-free-cash-flow-margin-of-22.html"
+      ]
+    },
+    {
+      "financial_release_date": "2026-11-02",
+      "fundamentals": "Q3收入23.13亿美元、同比+96%，经营现金流12.05亿美元；全年收入指引85.30–85.34亿美元；Q3股权激励3.19亿美元。",
+      "valuation_formula": "175.40 / (0.44 * 4)",
+      "valuation_multiple": 99.6590909090909,
+      "valuation_basis": "Q3 EPS单季年化情景，非TTM或预测PE；税项及股权激励需单独复核。",
+      "event": "11/2收盘后已发报，17:00 ET电话会；TCV同比+6%，不能把全部潜在合同视为确定收入。",
+      "overlap": "AI软件，与NVDA、QQQM及VOO的科技风险叠加。",
+      "conclusion": "不适合本次建仓",
+      "reason": "高增长已经要求持续高兑现，当前不再增加高估值AI仓；历史技术胜率不替代估值和合同质量判断。",
+      "next_review": "完整季度申报与后续合同更新，复核可确认收入、税率、稀释及估值；集中度恢复后仍需重新评估。",
+      "symbol": "PLTR",
+      "scan_close": 175.4,
+      "scan_as_of": "2026-11-03",
+      "scan_rank": 3,
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "entry_limit_price": null,
+      "future_quantity": null,
+      "quote": {
+        "volume": {
+          "volume": 80470
+        },
+        "last": {
+          "price": 167.4,
+          "ts": 1793761996,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 4721703144
+        },
+        "bid-ask": {
+          "bid": 167.16,
+          "bid_size": 829,
+          "ask": 167.76,
+          "ask_size": 220
+        }
+      },
+      "spread_fraction": 0.003582945180938698,
+      "quote_session": "US overnight, not regular session; independent bid/ask timestamp unavailable",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm"
+      ]
+    },
+    {
+      "financial_release_date": "2026-11-02",
+      "fundamentals": "FY26 Q4收入1144.77亿美元、同比约+12%，EPS 2.10美元含关税返还0.05美元；全年摊薄EPS 8.98美元，经营现金流1450.97亿美元、购置固定资产90.41亿美元。",
+      "valuation_formula": "331.90 / 8.98",
+      "valuation_multiple": 36.959910913140305,
+      "valuation_basis": "11/3收盘价 / 已报告FY26全年GAAP EPS；全年FCF按CFO减购置固定资产计算为1360.56亿美元。",
+      "event": "11/2已发布并举行电话会；已公告每股股息0.27美元、11/12登记、11/16支付。",
+      "overlap": "VOO和QQQM均有苹果相关敞口，另买会增加同票及科技重叠；未取得最新基金权重，不报精确穿透比例。",
+      "conclusion": "等待条件",
+      "reason": "现金生成能力支持独立长期研究，但约37倍已实现盈利没有明显低估证据；现有ETF已覆盖，当前先控制集中度和保留现金。",
+      "next_review": "下一季度产品/服务、利润率与盈利更新，或估值与组合重叠改善后再复核。",
+      "symbol": "AAPL",
+      "scan_close": 331.9,
+      "scan_as_of": "2026-11-03",
+      "scan_rank": 4,
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "entry_limit_price": null,
+      "future_quantity": null,
+      "quote": {
+        "volume": {
+          "volume": 49445
+        },
+        "last": {
+          "price": 328.1,
+          "ts": 1793762036,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 13546959867
+        },
+        "bid-ask": {
+          "bid": 327.8,
+          "bid_size": 2542,
+          "ask": 328.35,
+          "ask_size": 122
+        }
+      },
+      "spread_fraction": 0.001676445934618643,
+      "quote_session": "US overnight, not regular session; independent bid/ask timestamp unavailable",
+      "sources": [
+        "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+        "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf"
+      ]
+    },
+    {
+      "financial_release_date": "2026-08-06",
+      "fundamentals": "当前已披露Q2收入11.21亿美元、同比+36%，FCF 2.79亿美元；GAAP经营利润约500万美元；全年non-GAAP EPS指引2.50–2.54美元。",
+      "valuation_formula": "220.52 / ((2.50 + 2.54) / 2)",
+      "valuation_multiple": 87.5079365079365,
+      "valuation_basis": "11/3收盘 / 8/6披露的2026年non-GAAP EPS指引中点；今晚财报可能改变分母。",
+      "event": "11/4盘前发布Q3，8:00 ET电话会，即新加坡时间今晚21:00；本次查询尚未发布。",
+      "overlap": "AI观测/云软件，与现有科技和网络安全风险相关，不能替代分散配置。",
+      "conclusion": "等待条件",
+      "reason": "约87.5倍调整盈利且今天财报待发布，夜盘价差很宽；不为接超卖信号承担未定的财报跳空风险。",
+      "next_review": "今晚财报和电话会后核对用量增长、客户、指引、SBC与现金流，再重算估值；今天0股。",
+      "symbol": "DDOG",
+      "scan_close": 220.52,
+      "scan_as_of": "2026-11-03",
+      "scan_rank": 5,
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "entry_limit_price": null,
+      "future_quantity": null,
+      "quote": {
+        "volume": {
+          "volume": 622
+        },
+        "last": {
+          "price": 225,
+          "ts": 1793749511,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {
+          "priorClose": 220.52
+        },
+        "avg-90d-usd-volume": {
+          "volume": 856116675
+        },
+        "bid-ask": {
+          "bid": 212,
+          "bid_size": 220,
+          "ask": 225,
+          "ask_size": 161
+        }
+      },
+      "spread_fraction": 0.059496567505720827,
+      "quote_session": "US overnight, not regular session; independent bid/ask timestamp unavailable",
+      "sources": [
+        "https://datadog.gcs-web.com/news-releases/news-release-details/datadog-announces-second-quarter-2026-financial-results",
+        "https://datadog.gcs-web.com/news-releases/news-release-details/datadog-announces-date-third-quarter-fiscal-year-2026-earnings"
+      ]
+    },
+    {
+      "financial_release_date": "2026-11-03",
+      "fundamentals": "Q3收入34.71亿美元、同比+4.0%；non-GAAP EPS 1.56美元，剔除本期关税返还及上年重估收益后为1.37美元、同比+19.1%；前九个月CFO 3.06亿美元，去年3.31亿美元。",
+      "valuation_formula": "82.50 / ((5.50 + 5.56) / 2)",
+      "valuation_multiple": 14.918625678119348,
+      "valuation_basis": "11/3收盘 / 更新后全年non-GAAP EPS指引中点；指引含关税返还，非纯正常化PE。",
+      "event": "11/3盘前发报、8:00 ET电话会；已公告CFO交接11/4生效，下一份季度财报日期未核实。",
+      "overlap": "牙科/医疗分销，直接AI重叠较少，仍有VOO市场风险重叠；不是无风险资产。",
+      "conclusion": "等待条件",
+      "reason": "约14.9倍调整盈利，可在降低科技集中度后优先复核；现金转化尚未随盈利改善，关税返还及较高债务须剔除/评估。",
+      "next_review": "优先核对现金转化、应收账款及债务和CFO交接；FTNT集中度、现金目标及账户对账恢复后再定首仓方案。",
+      "symbol": "HSIC",
+      "scan_close": 82.5,
+      "scan_as_of": "2026-11-03",
+      "scan_rank": 6,
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "entry_limit_price": null,
+      "future_quantity": null,
+      "quote": {
+        "volume": {
+          "volume": 0
+        },
+        "last": {
+          "price": 82.37,
+          "ts": 1793739599,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {
+          "priorClose": 82.5
+        },
+        "avg-90d-usd-volume": {
+          "volume": 93793920
+        },
+        "bid-ask": {
+          "bid": 76.17,
+          "bid_size": 131,
+          "ask": 88.94,
+          "ask_size": 126
+        }
+      },
+      "spread_fraction": 0.15468475561746708,
+      "quote_session": "US overnight, not regular session; independent bid/ask timestamp unavailable",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1000228/000100022826000059/exhibit991.htm",
+        "https://investor.henryschein.com/news-releases/news-release-details/2026/Henry-Schein-Announces-Chief-Financial-Officer-Leadership-Transition/default.aspx"
+      ]
+    }
+  ],
+  "account_reconciliation_open": true,
+  "no_executable_order_recommendations": true
+}

@@ -50,7 +50,7 @@
     "first_policy_review_date": "2026-11-30",
     "decision_checkpoint_weeks_from_first_forward_record": 12,
     "forward_collection_started_at": null,
-    "backtest_status": "旧结果仅作开发依据；修正后的真实市场回测和独立前瞻验证均待完成。",
+    "backtest_status": "2026-10-28新版GitHub历史回测已完成（截至2026-10-27）；triple_screen_rf组合年化-2.70%、最大回撤-10.67%，不支持晋级实盘。真实成本压力、敞口匹配基准及独立前瞻验证尚未完成。",
     "manual_gates": [
       "逐笔入场理由、失效条件、ATR来源、报价时段和退出规则齐全",
       "实际小额订单费用与双倍成本压力核查",
@@ -58,12 +58,33 @@
       "冻结版本前瞻记录与实际可成交条件一致",
       "明确同意进入小额试行后才开放主动新仓"
     ],
-    "new_limits_are_governance_choices_not_proven_optimal": true
+    "new_limits_are_governance_choices_not_proven_optimal": true,
+    "last_historical_review": {
+      "reviewed_at": "2026-10-28T19:39:14+08:00",
+      "source_sha": "c846238724ed06df345e91c98fb1071b8c1dfb79",
+      "source_url": "https://github.com/Marla62/triple-screen-scan/blob/c846238724ed06df345e91c98fb1071b8c1dfb79/output/lab.md",
+      "implementation_version": "2026-10-28-v1",
+      "as_of": "2026-10-27",
+      "active_stage_changed": false,
+      "out_of_sample_validated": false,
+      "forward_collection_started_at": null,
+      "cost_spot_check": {
+        "symbol": "PANW",
+        "actual_roundtrip_commission": 0.711375,
+        "modeled_roundtrip_cost": 0.18419750000000001,
+        "actual_to_model_multiple": 3.8620231002049428,
+        "scope": "One verified historical one-share round trip, not a full cost stress test."
+      }
+    }
   },
   "history": [
     {
       "date": "2026-10-28",
       "event": "优化执行与验证流程：保留目标分区和老仓退出；主动新仓先研究验证。短期单笔风险上限由0.6%收紧至0.5%；未来试行先0.25%、最多2笔、相关主题合计0.5%。既有中期0.5%、主动合计2%、单票10%及不融资保持。不得把这些风控上限称为实际亏损保证。"
+    },
+    {
+      "date": "2026-10-28",
+      "event": "复核新版远端历史结果，记录负面趋势证据与真实小额费用差距；仅更新评估状态，研究阶段、风险上限、策略候选、已有仓位归属和前瞻开始日期均不变。"
     }
   ]
 }

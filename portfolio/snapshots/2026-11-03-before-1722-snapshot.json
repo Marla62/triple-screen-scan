@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "record_type": "real_brokerage_snapshot",
+  "report_date": "2026-11-03",
+  "observed_at_utc": "2026-11-03T02:41:58Z",
+  "market_as_of": "2026-11-02",
+  "source": "IBKR read-only queries; regular-session OHLCV separate from latest position marks.",
+  "account_summary": {
+    "currency": "USD",
+    "net_liquidation": 17317.69,
+    "equity_with_loan_value": 17314.47,
+    "buying_power": 51996.81,
+    "gross_position_value": 14741.79,
+    "total_cash_value": 2572.68,
+    "available_funds": 12999.2,
+    "initial_margin": 4315.27,
+    "maintenance_margin": 3922.97,
+    "excess_liquidity": 13391.5,
+    "dividends": 0,
+    "leverage": "0.85"
+  },
+  "balances": [
+    {
+      "currency": "BASE",
+      "cash_balance": 2572.6795,
+      "settled_cash": 2572.6795,
+      "net_liquidation_value": 17317.6935,
+      "stock_market_value": 14741.79,
+      "unrealized_pnl": -887.5,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    },
+    {
+      "currency": "USD",
+      "cash_balance": 2572.6795,
+      "settled_cash": 2572.6795,
+      "net_liquidation_value": 17317.6935,
+      "stock_market_value": 14741.79,
+      "unrealized_pnl": -887.5,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    }
+  ],
+  "positions": [
+    {
+      "contract_id": 70236214,
+      "contract_description": "FTNT",
+      "position": 100,
+      "market_price": 126.37000275,
+      "market_value": 12637.000275,
+      "currency": "USD",
+      "average_price": 134.50240557,
+      "unrealized_pnl": -813.24028225,
+      "daily_pnl": 16.00036655,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 4815747,
+      "contract_description": "NVDA",
+      "position": 2,
+      "market_price": 204.66000365,
+      "market_value": 409.3200073,
+      "currency": "USD",
+      "average_price": 236.47535,
+      "unrealized_pnl": -63.6306927,
+      "daily_pnl": 5.2000122,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 449738108,
+      "contract_description": "QQQM",
+      "position": 1,
+      "market_price": 281.5700073,
+      "market_value": 281.5700073,
+      "currency": "USD",
+      "average_price": 297.7392,
+      "unrealized_pnl": -16.1691927,
+      "daily_pnl": 1.08001705,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 136155102,
+      "contract_description": "VOO",
+      "position": 2,
+      "market_price": 691.59002685,
+      "market_value": 1383.1800537,
+      "currency": "USD",
+      "average_price": 704.17998013,
+      "unrealized_pnl": -25.17990655,
+      "daily_pnl": 0.54003905,
+      "asset_class": "STK"
+    }
+  ],
+  "orders": [],
+  "recent_trades": [
+    {
+      "executed_at": "2026-11-02T16:40:38Z",
+      "symbol": "VOO",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 698.5395,
+      "currency": "USD",
+      "commission": 0.35046,
+      "realized_pnl": 0,
+      "trade_id": "00030e5e.6f7316d2.01.01"
+    },
+    {
+      "executed_at": "2026-11-02T14:30:04Z",
+      "symbol": "FTNT",
+      "side": "BUY",
+      "quantity": 100,
+      "price": 134.5,
+      "currency": "USD",
+      "commission": 0.240557,
+      "realized_pnl": 0,
+      "trade_id": "00010129.6ae88010.01.01"
+    }
+  ],
+  "regular_session_close_valuation": {
+    "as_of": "2026-11-02",
+    "positions": [
+      {
+        "symbol": "FTNT",
+        "quantity": 100,
+        "close": 126.21,
+        "previous_close": 136.08,
+        "market_value": 12621.0,
+        "unrealized_pnl": -829.2405570000014,
+        "day_return": -0.07253086419753096
+      },
+      {
+        "symbol": "NVDA",
+        "quantity": 2,
+        "close": 202.06,
+        "previous_close": 204.64,
+        "market_value": 404.12,
+        "unrealized_pnl": -68.83069999999998,
+        "day_return": -0.012607505863956092
+      },
+      {
+        "symbol": "QQQM",
+        "quantity": 1,
+        "close": 280.49,
+        "previous_close": 284.34,
+        "market_value": 280.49,
+        "unrealized_pnl": -17.249199999999973,
+        "day_return": -0.01354012801575566
+      },
+      {
+        "symbol": "VOO",
+        "quantity": 2,
+        "close": 691.32,
+        "previous_close": 694.81,
+        "market_value": 1382.64,
+        "unrealized_pnl": -25.71996025999988,
+        "day_return": -0.005022955916005656
+      }
+    ],
+    "total_market_value": 14688.25,
+    "total_unrealized_pnl": -941.0404172600013,
+    "source": "IBKR ONE_WEEK, ONE_DAY, STK, outside_rth=false; cost from current IBKR average_price."
+  },
+  "performance": {
+    "method": "TWR",
+    "as_of": "2026-11-02",
+    "provider_last_successful_update": "2026-11-03 02:36:18",
+    "one_day_return": -0.04393259,
+    "november_return_recomputed": -0.04393258405063272,
+    "november_method": "(1+provider MTD cumulative TWR at 11/2)/(1+same series at 10/30)-1; raw MTD starts 9/30 and must not be labeled November.",
+    "observed_window_drawdown_since_2026_10_01": -0.05843476273170123,
+    "window_not_full_account_lifetime": true,
+    "ytd_accepted": false,
+    "ytd_rejection_reason": "2026-07-29 NAV discontinuity remains unresolved; no audited cash-flow reconciliation."
+  },
+  "scan": {
+    "source": "https://github.com/Marla62/triple-screen-scan/blob/44e195c9c48a9705fb2446f76270118c1351eb9c/output/latest.json",
+    "source_branch": "main",
+    "source_sha": "44e195c9c48a9705fb2446f76270118c1351eb9c",
+    "as_of": "2026-10-30",
+    "generated_at": "2026-11-03T02:10:27+00:00",
+    "strategy": "bb_revert",
+    "research_only": true,
+    "out_of_sample_validated": false,
+    "market": {
+      "available": true,
+      "symbol": "SPY",
+      "date": "2026-10-30",
+      "close": 755.72,
+      "sma200": 728.85,
+      "above_sma": true
+    },
+    "candidates": [
+      "FTNT",
+      "TWLO",
+      "ILMN",
+      "AES",
+      "DDOG",
+      "ZBRA",
+      "BAX",
+      "SOLV",
+      "MRVL",
+      "SHOP"
+    ],
+    "status": {
+      "started_at": "2026-11-03T02:09:30+00:00",
+      "errors": [
+        "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
+        "纳斯达克 100 来源 invesco_qqq 失败: HTTPError('406 Client Error: Not Acceptable for url: https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ')",
+        "纳斯达克 100 名单全部来源失败，使用内置兜底名单",
+        "yfinance 缺 3 只，尝试 stooq 兜底"
+      ],
+      "missing": [
+        "EA",
+        "VYLR",
+        "WBD"
+      ],
+      "strategy": "bb_revert",
+      "mode": "daily",
+      "sp500_count": 503,
+      "ndx_wikipedia_bytes": 226026,
+      "ndx_wikipedia_tables": [
+        "11x2:0|1",
+        "2x3:Category|All-Time Hig|All-Time Hig",
+        "41x4:Year|Closing leve|Change in In|Change in In",
+        "31x3:Milestone (c|Date of Reco|Trading Days",
+        "3x3:Milestone (c|Date of Reco|Trading Days",
+        "1x2:vteList of N|vteList of N",
+        "4x3:vteNasdaq, I|vteNasdaq, I|vteNasdaq, I",
+        "34x2:vteStock mar|vteStock mar",
+        "2x2:0|1",
+        "4x2:0|1",
+        "5x2:0|1",
+        "5x2:0|1"
+      ],
+      "ndx_source": "fallback",
+      "ndx_count": 100,
+      "universe_size": 518,
+      "market_source": "SPY",
+      "priced": 515,
+      "as_of": "2026-10-30",
+      "elapsed_sec": 56.4
+    },
+    "fresh_for_latest_completed_session": false,
+    "latest_completed_session": "2026-11-02"
+  },
+  "allocation_confirmation": {
+    "NVDA": "long_term_growth",
+    "VOO": "long_term_core",
+    "QQQM": "long_term_growth",
+    "FTNT": "long_term_growth_intended_2_shares_plus_98_error_pending_correction"
+  },
+  "quantity_error": {
+    "proposal_id": "2026-11-03-FTNT-quantity-error-correction",
+    "proposed_on": "2026-11-03",
+    "symbol": "FTNT",
+    "side": "SELL",
+    "quantity": 98,
+    "status": "proposed_not_submitted",
+    "unfilled_not_trade": true,
+    "assistant_submitted_order": false,
+    "reason": "用户确认误操作买入100股，原意为11/2建议的2股长期首仓；纠正多买的98股，恢复原计划数量。",
+    "user_confirmation": {
+      "date": "2026-11-03",
+      "quote": "按照你说的昨天的建议执行的，但我误操作买了100股",
+      "intended_ftnt_quantity": 2,
+      "actual_ftnt_quantity": 100
+    },
+    "target_remaining_quantity": 2,
+    "entry": {
+      "order_type": "LIMIT",
+      "limit_price": null,
+      "valid_date": "2026-11-03",
+      "valid_date_timezone": "America/New_York",
+      "regular_hours_only": true,
+      "execution_window_singapore": "2026-11-03 22:30 至 2026-11-04 05:00 +08",
+      "checks": "常规时段开盘后刷新持仓及有效卖单；总剩余卖量最多98股，保留2股。核对实时买价、买盘深度、可接受价差和订单费用，按当时可成交买价确定限价；数量或订单变化时先重算。本次未确定精确限价，未形成券商订单指令。"
+    },
+    "quote_reference": {
+      "last": {
+        "price": 126.37,
+        "ts": 1793668162,
+        "halted": false,
+        "is_close": false
+      },
+      "prior-close": {
+        "priorClose": 126.21000000000001
+      },
+      "avg-90d-usd-volume": {
+        "volume": 573065974
+      },
+      "bid-ask": {
+        "bid": 126.3,
+        "bid_size": 141,
+        "ask": 134.17000000000002,
+        "ask_size": 447
+      }
+    },
+    "illustrative_only": {
+      "assumed_price": 126.37000275,
+      "gross_proceeds": 12384.2602695,
+      "estimated_pnl_including_allocated_entry_commission_before_exit_fees": -796.975476360001,
+      "cash_after_before_exit_fees": 14956.9402695
+    },
+    "commission": null,
+    "commission_note": "卖出佣金和监管费未知，订单预览后才可确定；不照搬买入手续费。",
+    "follow_up": "成交后重新核对剩余2股、现金和重复卖单；追加实际成交后才关闭纠正建议。",
+    "stop_price": null,
+    "initial_atr": null,
+    "automatic_execution_authorized": false
+  },
+  "reconciliation": {
+    "sum_position_market_values": 14711.0703433,
+    "summary_gross_position_value": 14741.79,
+    "difference_summary_minus_positions": 30.719656700000996,
+    "status": "Repeated queries still differ; marking times/methodology not fully reconciled. Do not force equality or present daily_pnl as last regular-day P&L.",
+    "base_and_usd_not_summed": true
+  },
+  "notes": [
+    "Two verified new buys only; 98-share corrective sale is a proposal, not a trade.",
+    "User confirmed FTNT quantity entry error on 2026-11-03.",
+    "No orders submitted, no account settings changed, no commit or push, no local scan run.",
+    "No precise sell limit until regular-session live bid/depth and fees are refreshed."
+  ]
+}

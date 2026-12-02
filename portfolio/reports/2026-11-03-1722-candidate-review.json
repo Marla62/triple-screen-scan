@@ -1,0 +1,344 @@
+{
+  "report_date": "2026-11-03",
+  "generated_at_sgt": "2026-11-03 17:22:19 +08",
+  "broker_observed_at_utc": "2026-11-03T09:09:02Z",
+  "source_sha": "6082d592fa86e63490a1a42e99628b765dfb630e",
+  "scan_source": "https://github.com/Marla62/triple-screen-scan/blob/6082d592fa86e63490a1a42e99628b765dfb630e/output/latest.json",
+  "scan_as_of": "2026-11-02",
+  "candidate_count": 9,
+  "covered_count": 9,
+  "fundamental_review_missing_symbols": [],
+  "execution_gaps": [
+    "Regular-session quote/depth and exact fees remain to refresh; no executable buy instruction."
+  ],
+  "reviews": [
+    {
+      "symbol": "DDOG",
+      "date": "2026-08-06",
+      "facts": "Q2收入同比+36%，FCF2.787亿美元；GAAP营业利润率约0%，调整后23%。",
+      "valuation": "216.10÷全年调整后EPS指引中点2.52＝85.8倍。",
+      "event": "11/4盘前发布Q3，08:00 EST电话会，即新加坡11/4 21:00。",
+      "overlap": "企业软件/安全预算，与FTNT及QQQM成长风格重叠。",
+      "conclusion": "等待条件",
+      "reason": "高估值且临近财报。",
+      "next_review": "11/4财报后检查用量、增长、指引、股权激励与现金转化。",
+      "sources": [
+        "https://investors.datadoghq.com/news-releases/news-release-details/datadog-announces-second-quarter-2026-financial-results/",
+        "https://datadog.gcs-web.com/news-releases/news-release-details/datadog-announces-date-third-quarter-fiscal-year-2026-earnings"
+      ],
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "scan_close": 216.1,
+      "quote": {
+        "last": {
+          "price": 216.1,
+          "is_close": true
+        },
+        "prior-close": {
+          "priorClose": 216.1
+        },
+        "avg-90d-usd-volume": {
+          "volume": 819018285
+        },
+        "bid-ask": {
+          "bid": 215.03,
+          "bid_size": 1,
+          "ask": 216.92000000000002,
+          "ask_size": 25
+        }
+      }
+    },
+    {
+      "symbol": "ILMN",
+      "date": "2026-10-29",
+      "facts": "Q3收入同比+4.2%，ROW有机增长4.7%；FCF3.78亿美元。关税退款与中国限制影响口径。",
+      "valuation": "226.58÷全年调整后EPS指引中点5.425＝41.8倍，指引排除关税退款。",
+      "event": "11/2获新加坡SG-INSIGHT测序项目，合同收入未量化；11/10、11/17投资者会议。",
+      "overlap": "生命科学有助行业分散，但估值要求不放宽。",
+      "conclusion": "不适合本次建仓",
+      "reason": "约42倍盈利估值与当前增长匹配度不足，新项目尚不足以量化增量盈利。",
+      "next_review": "11/10会议检查持续需求、中国限制及项目经济贡献。",
+      "sources": [
+        "https://investor.illumina.com/news-releases/news-release-details/illumina-reports-financial-results-third-quarter-fiscal-year-8",
+        "https://investor.illumina.com/news-releases/news-release-details/illumina-selected-help-bring-precision-medicine-everyday",
+        "https://investor.illumina.com/news-events/events"
+      ],
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "scan_close": 226.58,
+      "quote": {
+        "last": {
+          "price": 226.58,
+          "is_close": true
+        },
+        "prior-close": {
+          "priorClose": 226.58
+        },
+        "avg-90d-usd-volume": {
+          "volume": 634633591
+        },
+        "bid-ask": {
+          "bid": 222.12,
+          "bid_size": 4,
+          "ask": 227.1,
+          "ask_size": 2
+        }
+      }
+    },
+    {
+      "symbol": "NTAP",
+      "date": "2026-09-02",
+      "facts": "FY27Q1收入同比+30%，全闪存收入+47%；FCF4.01亿美元，同比下降35%，经营现金流下降25%；已收购DataPelago。",
+      "valuation": "185.26÷FY27调整后EPS指引中点9.88＝18.8倍；GAAP EPS指引7.35–7.65。",
+      "event": "最近官方季度结果为FY27Q1；下一季正式发布时间及电话会时间本次未确认，不把搜索中的目标日期当正式安排。",
+      "overlap": "存储及AI基础设施，与NVDA、QQQM数据中心需求主题重叠。",
+      "conclusion": "等待条件",
+      "reason": "增长和估值值得优先长期复核，但现金转化走弱，且FTNT超额仓位未纠正。",
+      "next_review": "纠错成交后及下一次经营更新，检查订单、现金流与指引，再定长期首仓价格和整股预算。",
+      "sources": [
+        "https://investors.netapp.com/news/news-details/2026/NetApp-Reports-First-Quarter-of-Fiscal-Year-2027-Results/default.aspx"
+      ],
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "scan_close": 185.26,
+      "quote": {
+        "last": {
+          "price": 185.26,
+          "is_close": true
+        },
+        "prior-close": {
+          "priorClose": 185.26
+        },
+        "avg-90d-usd-volume": {
+          "volume": 455293109
+        },
+        "bid-ask": {
+          "bid": 182.57,
+          "bid_size": 41,
+          "ask": 192.23000000000002,
+          "ask_size": 125
+        }
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2026-10-28",
+      "facts": "FY27Q1收入同比+19%，Azure收入+48%；经营现金流580亿美元，现金资本开支393.67亿美元，FCF186.33亿美元。",
+      "valuation": "507.12÷(季度调整后EPS4.89×4)＝25.9倍，仅单季年化假设，非TTM或全年预测。",
+      "event": "FY27Q1已发布；管理层预计Q2总资本开支超过500亿美元，含融资租赁，不能与现金开支混用。",
+      "overlap": "Azure/AI及大型科技，与NVDA、VOO、QQQM存在需求或持仓重叠。",
+      "conclusion": "等待条件",
+      "reason": "可独立研究长期平台型用途，需评估高资本开支回报；当前先纠正FTNT。",
+      "next_review": "纠错成交后优先核查长期用途、资本回报、现金流及报价；下一次经营更新继续核对指引。",
+      "sources": [
+        "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast",
+        "https://www.microsoft.com/en-us/Investor/events/fy-2027/earnings-fy-2027-q1"
+      ],
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "scan_close": 507.12,
+      "quote": {
+        "last": {
+          "price": 505.84000000000003,
+          "ts": 1793696516,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 11536966540
+        },
+        "bid-ask": {
+          "bid": 504.1,
+          "bid_size": 6,
+          "ask": 505.40000000000003,
+          "ask_size": 1
+        }
+      }
+    },
+    {
+      "symbol": "TWLO",
+      "date": "2026-10-29",
+      "facts": "Q3收入同比+20%、有机增长16%；FCF3.696亿美元；全年FCF指引11.90–12.00亿美元。",
+      "valuation": "207.60×季度稀释加权股数1.61746027亿÷全年FCF中点11.95亿美元≈28.1倍；历史股数代理估算，非实时市值。",
+      "event": "Q3已发布；Q4有机增长指引11%–12%，下一财报日期未确认。",
+      "overlap": "企业通信/AI应用，与FTNT企业IT预算及成长风格重叠。",
+      "conclusion": "等待条件",
+      "reason": "现金流改善，但有机增长指引放缓，约28倍FCF并非明显低估。",
+      "next_review": "下一次经营更新核对增长、现金转化及股权激励，纠错后再定长期估值和价格。",
+      "sources": [
+        "https://investors.twilio.com/news-releases/news-release-details/twilio-announces-third-quarter-2026-results"
+      ],
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "scan_close": 207.6,
+      "quote": {
+        "last": {
+          "price": 207.6,
+          "is_close": true
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 660176307
+        },
+        "bid-ask": {
+          "bid": 203,
+          "bid_size": 19,
+          "ask": 208.20000000000002,
+          "ask_size": 1
+        }
+      }
+    },
+    {
+      "symbol": "PLTR",
+      "date": "2026-11-02",
+      "facts": "Q3收入23.13亿美元，同比+96%；美国商业收入+148%；GAAP营业利润率47%，经营现金流12.05亿美元，调整后FCF12.16亿美元。",
+      "valuation": "178.34÷(Q3稀释EPS0.44×4)＝101.3倍，仅单季年化假设；全年收入指引85.30–85.34亿美元。",
+      "event": "11/2盘后财报已发布，已取到SEC原文；季度股权激励3.189亿美元，TCV同比+6%。",
+      "overlap": "AI应用和企业/政府软件，与NVDA、QQQM及FTNT相关科技风险重叠。",
+      "conclusion": "不适合本次建仓",
+      "reason": "高增长属实，但估值仍依赖持续高速兑现，财报后盘前波动大，当前组合不再增加AI高估值仓。",
+      "next_review": "完整10-Q及订单更新后检查合同、税率、股权激励；估值和主题敞口改善后重评。",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm"
+      ],
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "scan_close": 178.34,
+      "quote": {
+        "last": {
+          "price": 166.58,
+          "ts": 1793696620,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {
+          "priorClose": 178.34
+        },
+        "avg-90d-usd-volume": {
+          "volume": 4671496297
+        },
+        "bid-ask": {
+          "bid": 165.5,
+          "bid_size": 1,
+          "ask": 166,
+          "ask_size": 13
+        }
+      }
+    },
+    {
+      "symbol": "ZBRA",
+      "date": "2026-08-04",
+      "facts": "Q2收入同比+20.4%、有机增长9.2%；半年FCF3.61亿美元，总债务27.76亿美元，利润含关税回收收益。",
+      "valuation": "361.13÷全年调整后EPS指引中点21＝17.2倍，须在新财报后重算。",
+      "event": "11/3上午发布Q3，08:30 EST电话会，即新加坡11/3 21:30；截至报告时尚未取到新结果。",
+      "overlap": "工业自动化有利业务分散，仍有企业资本开支周期风险。",
+      "conclusion": "等待条件",
+      "reason": "临近财报，盈利含一次性收益；旧1股/350美元框架须重核。",
+      "next_review": "今晚财报后检查正常化利润、有机需求、FCF及债务；先纠正FTNT再决定是否保留旧价格框架。",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/877212/000162828026052158/zbraex99120260704.htm",
+        "https://investors.zebra.com/news-and-events/news/news-details/2026/Zebra-Technologies-to-Release-Third-Quarter-2026-Results-on-Nov--3/default.aspx"
+      ],
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "scan_close": 361.13,
+      "quote": {
+        "last": {
+          "price": 361.13,
+          "is_close": true
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 209278524
+        },
+        "bid-ask": {
+          "bid": 345.48,
+          "bid_size": 35,
+          "ask": 381.1,
+          "ask_size": 6
+        }
+      }
+    },
+    {
+      "symbol": "SHOP",
+      "date": "2026-08-05",
+      "facts": "Q2收入同比+34%，FCF6.54亿美元、FCF利润率18%；净利润含股权投资估值收益。",
+      "valuation": "156.22×7/31总股数12.86643932亿÷(Q2FCF6.54亿美元×4)≈76.8倍；历史股数及单季年化假设，有季节性，非TTM。",
+      "event": "11/3盘前发布Q3，08:30 EST电话会，即新加坡11/3 21:30；截至报告时尚未取到新结果。",
+      "overlap": "电商/成长软件，与QQQM成长风格和整体科技风险重叠。",
+      "conclusion": "等待条件",
+      "reason": "增长强但单季年化FCF估值偏高，今天财报待发布。",
+      "next_review": "今晚财报后检查收入、毛利、现金流、商户信贷损失及新指引，再重算估值。",
+      "sources": [
+        "https://www.shopify.com/investors/press-releases/shopify-delivers-big-30-growth-across-gmv-revenue-gross-profit",
+        "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000047/shop-20260630.htm",
+        "https://www.shopify.com/investors/press-releases/shopify-announce-third-quarter-2026-financial-results"
+      ],
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "scan_close": 156.22,
+      "quote": {
+        "last": {
+          "price": 156.95000000000002,
+          "ts": 1793696400,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {
+          "priorClose": 156.22
+        },
+        "avg-90d-usd-volume": {
+          "volume": 1445554096
+        },
+        "bid-ask": {
+          "bid": 155,
+          "bid_size": 5,
+          "ask": 156.91,
+          "ask_size": 17
+        }
+      }
+    },
+    {
+      "symbol": "AMD",
+      "date": "2026-08-04",
+      "facts": "Q2收入115.36亿美元，同比+50%，数据中心收入+107%；FCF15.58亿美元，调整后EPS1.66。",
+      "valuation": "466.84÷(Q2调整后EPS1.66×4)＝70.3倍，仅单季年化假设，非TTM或全年预测。",
+      "event": "11/3盘后发布Q3，17:00 EST电话会，即新加坡11/4 06:00。OpenAI、Meta权证各最多1.6亿股，取决于条件，非全部已稀释。",
+      "overlap": "与NVDA直接同属AI芯片/数据中心需求，并与QQQM重叠。",
+      "conclusion": "等待条件",
+      "reason": "财报在即，估值和潜在稀释需新信息；当前不增加芯片风险。",
+      "next_review": "11/4开盘前复核完整财报、Instinct/EPYC增长、毛利、现金流、权证会计及新指引。",
+      "sources": [
+        "https://ir.amd.com/news-events/press-releases/detail/1295/amd-reports-second-quarter-2026-financial-results",
+        "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
+        "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000123/amd-20260627.htm"
+      ],
+      "today_quantity": 0,
+      "ready_to_submit": false,
+      "scan_close": 466.84,
+      "quote": {
+        "last": {
+          "price": 476.69,
+          "ts": 1793696704,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {
+          "priorClose": 466.84000000000003
+        },
+        "avg-90d-usd-volume": {
+          "volume": 10046423073
+        },
+        "bid-ask": {
+          "bid": 476.18,
+          "bid_size": 1,
+          "ask": 477.16,
+          "ask_size": 3
+        }
+      }
+    }
+  ],
+  "new_buy_recommendations": 0,
+  "orders_submitted": false
+}

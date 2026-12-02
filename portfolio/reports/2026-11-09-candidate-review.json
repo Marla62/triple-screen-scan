@@ -1,0 +1,586 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-11-09",
+  "recorded_at_utc": "2026-11-09T02:47:38.611009+00:00",
+  "source_sha": "1f414ddf6d92f467042b7b4d9f4b60bbacbc79ce",
+  "scan_as_of": "2026-11-06",
+  "candidate_count": 13,
+  "decision_coverage_count": 13,
+  "new_buy_recommendations": 0,
+  "all_today_quantities_zero": true,
+  "execution_ready": false,
+  "candidates": [
+    {
+      "symbol": "TEAM",
+      "date": "2026-11-05",
+      "source": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000049/ex991q1fy27.htm",
+      "fundamentals": "FY27 Q1收入17.72亿美元、同比+24%，云收入+31%；FCF4.63亿美元；调整EPS1.65、GAAP EPS0.35美元。",
+      "valuation_method": "quarter_annualized_eps",
+      "valuation_input": 1.65,
+      "valuation_note": "调整EPS单季×4；GAAP单季×4另约110倍，均非全年预测。",
+      "event": "全年收入增长目标13.75%、云增长26%、Data Center下降16%；11/6已披露10-Q。",
+      "theme": "企业协作/AI软件，与现有科技成长仓因子重叠。",
+      "conclusion": "等待条件",
+      "reason": "季度增长和FCF较强，但全年增速与旧数据中心业务变化需要消化；不能因大跌直接认定低估。",
+      "next": "复核11/6 10-Q、云迁移与续约，下一季验证全年增长及股权激励；先恢复组合容量。",
+      "liquidity": {
+        "last": {
+          "price": 153.68,
+          "is_close": true
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 534105132
+        },
+        "bid-ask": {
+          "bid": 147.8,
+          "bid_size": 194.0,
+          "ask": 161.3,
+          "ask_size": 109.0
+        }
+      },
+      "scan_close": 153.68,
+      "scan_atr14": 11.593,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 23.28484848484849,
+      "valuation_text": "153.68/(4×1.65)＝23.3倍；单季年化假设，非TTM/全年预测",
+      "spread_fraction": 0.08735037204788094
+    },
+    {
+      "symbol": "EXPD",
+      "date": "2026-11-03",
+      "source": "https://www.sec.gov/Archives/edgar/data/746515/000119312526444872/expd-ex99_1.htm",
+      "fundamentals": "Q3收入+42%、EPS2.65美元、+62%；经营现金流2.126亿美元，低于净利润3.446亿美元，应收账款占用增加。",
+      "valuation_method": "quarter_annualized_eps",
+      "valuation_input": 2.65,
+      "event": "11/18纽约投资者日，后续8-K问答需跟踪。",
+      "theme": "货运/全球贸易；AI设备运输景气存在共同需求敞口。",
+      "conclusion": "等待条件",
+      "reason": "高运价和货量推动的单季盈利不能外推，现金转化仍需验证。",
+      "next": "11/18投资者日后复核运价、应收账款及正常化利润。",
+      "liquidity": {
+        "last": {
+          "price": 184.61,
+          "is_close": true
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 197842476
+        },
+        "bid-ask": {
+          "bid": 171.8,
+          "bid_size": 138.0,
+          "ask": 198.41,
+          "ask_size": 138.0
+        }
+      },
+      "scan_close": 184.61,
+      "scan_atr14": 5.695,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 17.41603773584906,
+      "valuation_text": "184.61/(4×2.65)＝17.4倍；单季年化假设，非TTM/全年预测",
+      "spread_fraction": 0.1437562464547148
+    },
+    {
+      "symbol": "IFF",
+      "date": "2026-11-03",
+      "source": "https://ir.iff.com/node/40431",
+      "fundamentals": "Q3持续经营调整EPS0.83美元、GAAP EPS-0.50美元；前9月合并持续及终止经营FCF3.71亿美元，净债务/信用调整EBITDA2.75倍。",
+      "valuation_method": "quarter_annualized_eps",
+      "valuation_input": 0.83,
+      "event": "Food Ingredients出售预计2027年Q2末前完成；公司预期Q4盈利偏软。持续/终止经营口径须分开。",
+      "theme": "香精香料/消费原料，科技直接重叠较低，仍有重组与债务风险。",
+      "conclusion": "等待条件",
+      "reason": "剥离和调整项目较多，单季调整盈利约25倍不足以证明安全边际。",
+      "next": "检查剥离条款、净债务与Q4成本，按持续经营现金流重估。",
+      "liquidity": {
+        "volume": {
+          "volume": 11.0
+        },
+        "last": {
+          "price": 82.62,
+          "is_close": true
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 156706928
+        },
+        "bid-ask": {
+          "bid": 75.0,
+          "bid_size": 152.0,
+          "ask": 93.57000000000001,
+          "ask_size": 153.0
+        }
+      },
+      "scan_close": 82.62,
+      "scan_atr14": 2.644,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 24.8855421686747,
+      "valuation_text": "82.62/(4×0.83)＝24.9倍；单季年化假设，非TTM/全年预测",
+      "spread_fraction": 0.22032390105000899
+    },
+    {
+      "symbol": "TRGP",
+      "date": "2026-11-05",
+      "source": "https://www.targaresources.com/news-releases/news-release-details/targa-resources-corp-reports-third-quarter-2026-financial",
+      "fundamentals": "Q3调整EBITDA15.04亿美元、+18%，调整FCF仅3360万美元、-81%；总债务198亿美元；全年增长资本开支约50亿美元。",
+      "valuation_method": "annual_dividend_yield",
+      "valuation_input": 5,
+      "event": "2027拟增息至年6美元仍待董事会批准；新增长期合约与扩建项目执行需核对。",
+      "theme": "天然气/NGL中游；与MPC、PSX、XOM存在能源共同因子。",
+      "conclusion": "等待条件",
+      "reason": "费率合同较稳定，但高资本开支压低可用现金流；股息率不等于便宜。",
+      "next": "下一项目投产/资本开支更新，核查FCF和降债。",
+      "liquidity": {
+        "volume": {
+          "volume": 0.0
+        },
+        "last": {
+          "price": 264.59000000000003,
+          "is_close": true
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 323400679
+        },
+        "bid-ask": {
+          "bid": 247.86,
+          "bid_size": 70.0,
+          "ask": 284.75,
+          "ask_size": 71.0
+        }
+      },
+      "scan_close": 264.59,
+      "scan_atr14": 10.251,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 0.018897161646320725,
+      "valuation_text": "年化已宣告股息5.00/264.59＝1.89%；不是估值底线",
+      "spread_fraction": 0.1385253750398978
+    },
+    {
+      "symbol": "MPC",
+      "date": "2026-11-03",
+      "source": "https://ir.marathonpetroleum.com/investor/news-releases/news-details/2026/Marathon-Petroleum-Corp--Reports-Third-Quarter-2026-Results/default.aspx",
+      "fundamentals": "Q3调整EPS26.93美元、上年3.01；调整EBITDA117亿美元，炼油价差大幅提高；资本返还33亿美元。 前9月经营现金流221.80亿美元，其中营运资金贡献54.5亿美元。",
+      "valuation_method": "quarter_annualized_eps",
+      "valuation_input": 26.93,
+      "event": "宣布出售Mid-Con资产并拟主要再投Gulf Coast；需核对交易完成和正常化现金创造能力。",
+      "theme": "炼油/中游，与PSX和XOM的能源盈利因子相关。",
+      "conclusion": "不适合本次建仓",
+      "reason": "约3.5倍只是高景气单季盈利年化，缺中周期低估依据；不作为成长核心仓。",
+      "next": "下一经营更新用中周期裂解价差重算，并核查资产出售进度。",
+      "additional_source": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000071/mpc-20260930.htm",
+      "liquidity": {
+        "last": {
+          "price": 372.74,
+          "is_close": true
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 964078566
+        },
+        "bid-ask": {
+          "bid": 349.45,
+          "bid_size": 96.0,
+          "ask": 377.32,
+          "ask_size": 155.0
+        }
+      },
+      "scan_close": 372.74,
+      "scan_atr14": 19.952,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 3.4602673598217604,
+      "valuation_text": "372.74/(4×26.93)＝3.5倍；单季年化假设，非TTM/全年预测",
+      "spread_fraction": 0.07669551577527968
+    },
+    {
+      "symbol": "PSX",
+      "date": "2026-10-28",
+      "source": "https://investor.phillips66.com/financial-information/news-releases/news-release-details/2026/Phillips-66-Reports-Third-Quarter-Results-Delivers-98-Refining-Utilization-and-Strong-Midstream-Volumes/default.aspx",
+      "fundamentals": "Q3调整EPS14.08美元；经营现金流72.81亿美元，不含营运资金61.85亿美元；债务185.30亿美元，环比减少。",
+      "valuation_method": "quarter_annualized_eps",
+      "valuation_input": 14.08,
+      "event": "Coastal Bend扩建预计Q4初始量、2027年初爬坡；大型化工项目2027年投产。",
+      "theme": "炼油/中游/化工，与MPC、XOM能源敞口重叠。",
+      "conclusion": "等待条件",
+      "reason": "现金流和降债改善，但约4.4倍单季年化盈利受炼油周期影响。",
+      "next": "核对中周期利润、项目资本开支与化工现金流，不与MPC同步叠加。",
+      "liquidity": {
+        "last": {
+          "price": 247.72,
+          "ts": 1794189368,
+          "halted": false,
+          "is_close": false
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 730722725
+        },
+        "bid-ask": {
+          "bid": 246.84,
+          "bid_size": 40.0,
+          "ask": 248.88,
+          "ask_size": 40.0
+        }
+      },
+      "scan_close": 245.72,
+      "scan_atr14": 10.727,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 4.362926136363637,
+      "valuation_text": "245.72/(4×14.08)＝4.4倍；单季年化假设，非TTM/全年预测",
+      "spread_fraction": 0.008230452674897087
+    },
+    {
+      "symbol": "CRM",
+      "date": "2026-08-26",
+      "source": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx",
+      "fundamentals": "FY27 Q2收入113亿美元、+11%，含Informatica贡献；cRPO+14%，季度FCF11亿美元；全年调整EPS指引16.67—16.71美元。",
+      "valuation_method": "full_year_guidance_eps_mid",
+      "valuation_input": 16.69,
+      "event": "全年收入指引含Contentful/Fin收购影响；需复核整合、ASR最终结算及非经营投资收益。下一财报精确日期未取得官方确认。",
+      "theme": "企业软件/AI，与NVDA及科技ETF存在共同成长因子。",
+      "conclusion": "等待条件",
+      "reason": "约12.8倍全年调整盈利值得独立长期研究，但并购贡献、利润质量与全年FCF仅增4%—5%须进一步验证。",
+      "next": "优先复核下一季有机增长、Agentforce收入兑现及并购负债；恢复资金约束后重新定价。",
+      "liquidity": {
+        "last": {
+          "price": 213.65,
+          "is_close": true
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 2476698305
+        },
+        "bid-ask": {
+          "bid": 215.0,
+          "bid_size": 125.0,
+          "ask": 217.12,
+          "ask_size": 101.0
+        }
+      },
+      "scan_close": 213.65,
+      "scan_atr14": 9.461,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 12.80107849011384,
+      "valuation_text": "213.65/16.69＝12.8倍；全年调整EPS指引中点，非GAAP/已实现盈利",
+      "spread_fraction": 0.009812089234471928
+    },
+    {
+      "symbol": "NDSN",
+      "date": "2026-08-19",
+      "source": "https://investors.nordson.com/news/news-details/2026/Nordson-Corporation-Reports-Record-Third-Quarter-Fiscal-2026-Results-and-Increases-Full-Year-Guidance/default.aspx",
+      "fundamentals": "FY26 Q3收入+10%、有机约+12%；季度FCF2.37亿美元；全年调整EPS指引11.80—12.00美元。",
+      "valuation_method": "full_year_guidance_eps_mid",
+      "valuation_input": 11.9,
+      "event": "电子、医疗、精密工业需求改善；下一财报精确日期未取得官方确认。",
+      "theme": "精密工业/医疗及电子，部分受AI和半导体资本开支影响。",
+      "conclusion": "等待条件",
+      "reason": "现金转化好，可作长期复核；约26倍指引盈利没有显著便宜的直接证据。",
+      "next": "下一次正式业绩核对订单兑现及现金流，容量恢复后与CRM/NTAP/ZBRA比较。",
+      "liquidity": {
+        "volume": {
+          "volume": 0.0
+        },
+        "last": {
+          "price": 309.86,
+          "is_close": true
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 119798997
+        },
+        "bid-ask": {
+          "bid": 286.78000000000003,
+          "bid_size": 59.0,
+          "ask": 335.51,
+          "ask_size": 59.0
+        }
+      },
+      "scan_close": 309.86,
+      "scan_atr14": 8.628,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 26.038655462184874,
+      "valuation_text": "309.86/11.90＝26.0倍；全年调整EPS指引中点，非GAAP/已实现盈利",
+      "spread_fraction": 0.15661508299988738
+    },
+    {
+      "symbol": "ZBRA",
+      "date": "2026-11-03",
+      "source": "https://www.sec.gov/Archives/edgar/data/877212/000162828026069148/zbraex99120261003.htm",
+      "fundamentals": "Q3收入+22.3%、有机+11.3%；调整EPS4.95美元；前9月FCF6.61亿美元；调整毛利率降220基点，债务25.78亿美元。",
+      "valuation_method": "quarter_annualized_eps",
+      "valuation_input": 4.95,
+      "event": "存储器成本与Elo Touch整合影响利润；全年FCF至少10亿美元指引。",
+      "theme": "企业自动化/终端设备，受企业资本开支和存储器成本影响。",
+      "conclusion": "等待条件",
+      "reason": "增长和估值值得继续长期复核，但毛利与债务仍有风险；旧350美元框架不能自动恢复。",
+      "next": "容量恢复后核查毛利、净债务和正常化EPS，再定新的DAY限价。",
+      "liquidity": {
+        "last": {
+          "price": 322.02,
+          "is_close": true
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 192636865
+        },
+        "bid-ask": {
+          "bid": 299.04,
+          "bid_size": 80.0,
+          "ask": 349.06,
+          "ask_size": 79.0
+        }
+      },
+      "scan_close": 322.02,
+      "scan_atr14": 14.754,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 16.263636363636362,
+      "valuation_text": "322.02/(4×4.95)＝16.3倍；单季年化假设，非TTM/全年预测",
+      "spread_fraction": 0.15435889523221719
+    },
+    {
+      "symbol": "PLTR",
+      "date": "2026-11-02",
+      "source": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+      "fundamentals": "Q3收入23.13亿美元、+96%；经营现金流12.05亿美元、调整FCF12.16亿美元；EPS0.44美元；TCV仅+6%。",
+      "valuation_method": "quarter_annualized_eps",
+      "valuation_input": 0.44,
+      "event": "全年收入指引85.30—85.34亿美元；需区分收入兑现、合同金额和税率/股权激励。",
+      "theme": "高估值AI软件，与NVDA、QQQM及VOO成长因子重叠。",
+      "conclusion": "不适合本次建仓",
+      "reason": "增长很强，但约91倍单季年化EPS仍要求高兑现，不再增加高估值AI敞口。",
+      "next": "下一合同/季度申报核查TCV、SBC、税率及稀释，等待估值与集中度改善。",
+      "liquidity": {
+        "last": {
+          "price": 162.3,
+          "ts": 1794191704,
+          "halted": false,
+          "is_close": false
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 4454613938
+        },
+        "bid-ask": {
+          "bid": 162.08,
+          "bid_size": 128.0,
+          "ask": 162.5,
+          "ask_size": 184.0
+        }
+      },
+      "scan_close": 160.38,
+      "scan_atr14": 9.665,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 91.125,
+      "valuation_text": "160.38/(4×0.44)＝91.1倍；单季年化假设，非TTM/全年预测",
+      "spread_fraction": 0.0025879598250045438
+    },
+    {
+      "symbol": "NTAP",
+      "date": "2026-09-02",
+      "source": "https://investors.netapp.com/news/news-details/2026/NetApp-Reports-First-Quarter-of-Fiscal-Year-2027-Results/default.aspx",
+      "fundamentals": "FY27 Q1收入+30%、全闪存+47%；FCF4.01亿美元、同比-35%；全年调整EPS指引9.73—10.03美元。",
+      "valuation_method": "full_year_guidance_eps_mid",
+      "valuation_input": 9.88,
+      "event": "官网FAQ的下一业绩目标日为12/1，并非已确认具体发布时间。",
+      "theme": "AI存储/企业云，与现有科技因子及CRM、TEAM相关。",
+      "conclusion": "等待条件",
+      "reason": "约17.1倍指引盈利、增长较好，但现金转化回落；先恢复组合容量。",
+      "next": "12/1目标业绩日检查订单、存货与FCF；再核价和整股预算。",
+      "liquidity": {
+        "last": {
+          "price": 169.19,
+          "is_close": true
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 409679548
+        },
+        "bid-ask": {
+          "bid": 158.58,
+          "bid_size": 182.0,
+          "ask": 183.38,
+          "ask_size": 176.0
+        }
+      },
+      "scan_close": 169.19,
+      "scan_atr14": 10.633,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 17.124493927125503,
+      "valuation_text": "169.19/9.88＝17.1倍；全年调整EPS指引中点，非GAAP/已实现盈利",
+      "spread_fraction": 0.14504620423441328
+    },
+    {
+      "symbol": "EXPE",
+      "date": "2026-11-04",
+      "source": "https://ir.expediagroup.com/news-and-events/news/news-details/2026/Expedia-Group-Reports-Third-Quarter-2026-Results/default.aspx",
+      "fundamentals": "Q3收入+12%、B2B+23%；调整EPS9.39美元、+24%；季度FCF为-13.99亿美元，季节性与营运资金影响明显。",
+      "valuation_method": "quarter_annualized_eps",
+      "valuation_input": 9.39,
+      "event": "上调全年收入及利润率指引；11/18为股息记录日。旅游需求及预收款变化需跟踪。",
+      "theme": "在线旅游，与当前科技硬件的直接业务重叠较低，仍受消费和平台竞争影响。",
+      "conclusion": "等待条件",
+      "reason": "增长改善，但旺季EPS×4产生的约6.9倍易误导；须按全年/TTM现金流重新评估。",
+      "next": "检查TTM现金流、预订取消和消费趋势，再决定长期价值。",
+      "liquidity": {
+        "volume": {
+          "volume": 60.0
+        },
+        "last": {
+          "price": 259.24,
+          "is_close": true
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 495243781
+        },
+        "bid-ask": {
+          "bid": 243.73000000000002,
+          "bid_size": 94.0,
+          "ask": 281.23,
+          "ask_size": 93.0
+        }
+      },
+      "scan_close": 259.24,
+      "scan_atr14": 16.188,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 6.9020234291799785,
+      "valuation_text": "259.24/(4×9.39)＝6.9倍；单季年化假设，非TTM/全年预测",
+      "spread_fraction": 0.14286802804023163
+    },
+    {
+      "symbol": "XOM",
+      "date": "2026-10-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000018/livef8k3q26991.htm",
+      "fundamentals": "Q3调整EPS4.23美元；经营现金流257亿美元、FCF191亿美元；利润受油气价格和炼油价差影响。",
+      "valuation_method": "quarter_annualized_eps",
+      "valuation_input": 4.23,
+      "event": "长期项目和LNG扩张、2027年回购计划；商品价格变化是主要复核因素。",
+      "theme": "综合能源，与TRGP、MPC、PSX存在能源共同因子。",
+      "conclusion": "等待条件",
+      "reason": "现金流强，但约9.8倍仅是单季高利润年化，不能证明中周期便宜。",
+      "next": "下一经营更新以中周期油价和价差重估项目回报及资本纪律。",
+      "liquidity": {
+        "last": {
+          "price": 167.17000000000002,
+          "ts": 1794187906,
+          "halted": false,
+          "is_close": false
+        },
+        "top-status": {
+          "status": "REALTIME"
+        },
+        "avg-90d-usd-volume": {
+          "volume": 2288236308
+        },
+        "bid-ask": {
+          "bid": 165.47,
+          "bid_size": 132.0,
+          "ask": 167.46,
+          "ask_size": 122.0
+        }
+      },
+      "scan_close": 165.87,
+      "scan_atr14": 4.74,
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "limit_price": null,
+      "budget_including_fees": 0,
+      "entry_valid_date": "2026-11-09",
+      "entry_ready": false,
+      "valuation_result": 9.803191489361701,
+      "valuation_text": "165.87/(4×4.23)＝9.8倍；单季年化假设，非TTM/全年预测",
+      "spread_fraction": 0.011954464902532118
+    }
+  ],
+  "scope": "Current remote main scan only. All 13 names reviewed individually; regular-session executable quotes/fees are not verified.",
+  "remaining_gaps": [
+    "CRM、NDSN下一财报精确日期未获官方确认。",
+    "全部候选的当日常规交易盘口、深度及费用尚不可用于下单。",
+    "本次公开检索及已读披露不等于穷尽全部公告或完成所有长期估值模型。"
+  ]
+}

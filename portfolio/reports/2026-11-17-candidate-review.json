@@ -1,0 +1,110 @@
+{
+  "report_date": "2026-11-17",
+  "recorded_at_utc": "2026-11-17T11:53:24.176121+00:00",
+  "source_sha": "104e25ee4828e00fb7d5263fb788cf839b56abc0",
+  "scan_as_of": "2026-11-16",
+  "candidate_count": 1,
+  "covered_count": 1,
+  "fundamental_reviews_completed": 1,
+  "complete_candidate_reviews": 0,
+  "execution_ready_count": 0,
+  "new_buy_recommendations": 0,
+  "candidates": [
+    {
+      "symbol": "RVTY",
+      "conclusion": "资料不足（执行核查未完成；基本面结论为等待条件）",
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "entry_limit": null,
+      "allocation": "active_research_only; independent long-term entry not established",
+      "signal_as_of": "2026-11-16",
+      "signal_source": "https://github.com/Marla62/triple-screen-scan/blob/104e25ee4828e00fb7d5263fb788cf839b56abc0/output/latest.json",
+      "fundamental_reviews_completed": true,
+      "execution_ready": false,
+      "fundamentals": {
+        "report_date": "2026-11-03",
+        "period_end": "2026-10-04",
+        "reported_Q3_revenue_million": 728.899,
+        "prior_revenue_million": 698.949,
+        "pro_forma_organic_growth": 0.07,
+        "continuing_GAAP_EPS": 0.56,
+        "continuing_adjusted_EPS": 1.38,
+        "pro_forma_adjusted_EPS": 1.37,
+        "FY2026_pro_forma_adjusted_EPS_guidance": [
+          5.4,
+          5.45
+        ],
+        "FY2026_pro_forma_organic_growth_guidance": 0.05,
+        "nine_month_continuing_operating_cash_flow_million": 484.534,
+        "nine_month_capex_million": 45.194,
+        "simple_continuing_OCF_less_capex_million": 439.34,
+        "cash_flow_scope_note": "持续经营OCF减报告资本开支的简单计算；不等于剥离China IDX后的前瞻自由现金流。",
+        "China_IDX_expected_divestiture_close": "by end of 2027; subject to conditions",
+        "investor_day_date": "2026-11-13",
+        "long_range_organic_growth_target": [
+          0.06,
+          0.08
+        ],
+        "long_range_adjusted_EPS_growth_target": "double digits",
+        "2027_organic_growth_consideration": "approximately 6%; preliminary consideration, not formal guidance",
+        "formal_2027_guidance_event": "Q4 earnings call; official date not confirmed"
+      },
+      "valuation": {
+        "reference_price": 148.85,
+        "price_as_of": "2026-11-16",
+        "price_source": "https://github.com/Marla62/triple-screen-scan/blob/104e25ee4828e00fb7d5263fb788cf839b56abc0/output/latest.json",
+        "FY2026_adjusted_guidance_PE_range": [
+          27.311926605504585,
+          27.564814814814813
+        ],
+        "scope": "以官方非GAAP备考指引估算，不是TTM或公允价值；未建立可买入价格。"
+      },
+      "liquidity": {
+        "quote": {
+          "volume": {
+            "volume": 45.0
+          },
+          "last": {
+            "price": 148.85,
+            "is_close": true
+          },
+          "change": {},
+          "prior-close": {
+            "priorClose": 148.85
+          },
+          "avg-90d-usd-volume": {
+            "volume": 290582451
+          },
+          "bid-ask": {
+            "bid": 143.14000000000001,
+            "bid_size": 90.0,
+            "ask": 150.82,
+            "ask_size": 54.0
+          }
+        },
+        "received_at_utc": "2026-11-17T11:46:46.741Z",
+        "quote_timestamp": null,
+        "delay_status": null,
+        "last_completed_session": "2026-11-16",
+        "regular_session_volume": 735452,
+        "spread": 7.68,
+        "spread_midpoint_percent": 5.225200707579267,
+        "execution_verified": false
+      },
+      "overlap": "生命科学/诊断，与FTNT网络安全及NVDA芯片直接业务重叠较低；VOO潜在成分穿透及Signals软件/AI主题相关性未量化。当前RVTY持仓和订单均0，拟新增0。",
+      "next_earnings_date": null,
+      "reason": "经营改善，但约27.3–27.6倍全年调整指引估值未建立足够价格优势；2027正式指引待Q4电话会。主动策略仍未开放，现金低于目标且FTNT集中度超限，当前盘前价差约5.23%。不能仅凭超卖和历史3笔全胜买入或改名为长期。",
+      "next": "下一常规时段刷新盘口、官方新公告和日程；等待Q4正式2027指引、持续经营现金流及剥离进展，账户约束解除后重定数量和价格。旧11/16信号不跨日自动续用。",
+      "sources": [
+        "https://ir.revvity.com/news/investor-news/news-details/2026/Revvity-Announces-Financial-Results-for-the-Third-Quarter-of-2026/default.aspx",
+        "https://www.sec.gov/Archives/edgar/data/31791/000003179126000034/revv-20261004.htm",
+        "https://www.sec.gov/Archives/edgar/data/31791/000162828026073578/investorday2026presentat.htm",
+        "https://github.com/Marla62/triple-screen-scan/blob/104e25ee4828e00fb7d5263fb788cf839b56abc0/output/latest.json"
+      ]
+    }
+  ],
+  "remaining_gaps": [
+    "股票与期权盘口没有报价时间戳或延迟标识，当前为美东盘前；不能当作常规时段可成交价格。",
+    "RVTY下一次财报的官方日期未确认；2027正式指引将随Q4电话会提供，不能使用第三方估计冒充官方日程。"
+  ]
+}

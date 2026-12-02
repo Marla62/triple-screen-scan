@@ -1,0 +1,220 @@
+{
+  "report_date": "2026-11-17",
+  "recorded_at_utc": "2026-11-17T11:53:24.176121+00:00",
+  "conclusion": "优先复核FTNT超额98股与现有Call的组合退出、保留现金；新增Put、Call和滚仓均0张。减股前处理Call覆盖。",
+  "today_new_option_contracts": 0,
+  "orders_submitted": false,
+  "baseline": {
+    "underlying_quantity": 100,
+    "existing_call_quantity": -1,
+    "expiry": "2026-12-18",
+    "call_strike": 130,
+    "mark_net_value": 11904.922965,
+    "mark_stock_price": 123.2602997,
+    "account_nav": 17088.84,
+    "source": "IBKR batch observed 2026-11-17T11:44:09.789Z"
+  },
+  "contract_evidence": {
+    "existing_call_matched_current_chain": true,
+    "existing_call_multiplier_from_trade_cashflow": 100,
+    "new_put_contract": "FTNT DEC 18 2026 120 Put, SMART",
+    "new_put_multiplier_assumption": 100,
+    "contract_specific_deliverable_verified": false,
+    "general_specification_source": "https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications",
+    "general_specification": "Standard equity options: 100 shares, American exercise, physical delivery; adjusted contracts can differ."
+  },
+  "quote_reference": {
+    "stock": {
+      "volume": {
+        "volume": 3687.267083
+      },
+      "last": {
+        "price": 124.11,
+        "ts": 1794906001,
+        "halted": false,
+        "is_close": false
+      },
+      "misc-statistics": {
+        "high_13w": 197.1300048828125,
+        "high_26w": 197.1300048828125,
+        "high_52w": 197.1300048828125,
+        "low_13w": 118.62000274658203,
+        "low_26w": 118.62000274658203,
+        "low_52w": 73.55000305175781,
+        "open_52w": 82.0999984741211
+      },
+      "change": {
+        "change": 0.8400000000000034,
+        "change_pct": 0.68
+      },
+      "prior-close": {
+        "priorClose": 123.27
+      },
+      "bid-ask": {
+        "bid": 121.54,
+        "bid_size": 30.0,
+        "ask": 124.99000000000001,
+        "ask_size": 13.0
+      }
+    },
+    "call": {
+      "last": {
+        "price": 4.25,
+        "is_close": true
+      },
+      "option-midpoint-iv": {
+        "dailyIv": -1.0,
+        "annualIv": -15.874507866387544,
+        "isValid": false
+      },
+      "option-volume": {
+        "total_cost": 0.0,
+        "volume": 0,
+        "trades": 0
+      },
+      "option-greeks": {},
+      "option-open-interest": {
+        "callInterest": 320,
+        "putInterest": 0
+      },
+      "bid-ask": {
+        "bid": 3.85,
+        "bid_size": 584.0,
+        "ask": 4.65,
+        "ask_size": 476.0
+      }
+    },
+    "put": {
+      "last": {
+        "price": 5.28,
+        "is_close": true
+      },
+      "option-midpoint-iv": {
+        "dailyIv": -1.0,
+        "annualIv": -15.874507866387544,
+        "isValid": false
+      },
+      "option-volume": {
+        "total_cost": 0.0,
+        "volume": 0,
+        "trades": 0
+      },
+      "option-greeks": {
+        "delta": -0.38889359745709806,
+        "gamma": 0.02206386349162693,
+        "theta": -0.10240308025020983,
+        "vega": 0.1419719484491928,
+        "option_price": 5.212260061732199
+      },
+      "option-open-interest": {
+        "callInterest": 0,
+        "putInterest": 931
+      },
+      "bid-ask": {
+        "bid": 5.0,
+        "bid_size": 8.0,
+        "ask": 5.55,
+        "ask_size": 394.0
+      }
+    },
+    "put_received_at_utc": "2026-11-17T11:47:35.758Z",
+    "snapshot_quote_timestamps": null,
+    "delay_status": null,
+    "status": "premarket observation, not verified executable quotes"
+  },
+  "cashflows": {
+    "historical_opening_net_credit": 664.95398,
+    "historical_opening_fee": 1.04602,
+    "cumulative_account_hedging_cost": null,
+    "new_120_put_reference_ask_cost": 555,
+    "close_existing_call_reference_ask_cost": 465,
+    "put_cost_nav_pct": 3.247733608600701,
+    "put_cost_stock_pct": 4.502666319575726,
+    "new_commissions_and_assignment_fees": null,
+    "confirmed_premium_budget": null
+  },
+  "comparison": {
+    "covered_call": "维持100股和现有卖出130Call；新增保费0，下跌无底线，上涨受限。",
+    "reduce_98": "按示意bid卖98股并按ask买平Call，回笼11445.92美元（未来费用前），留2股；减少上涨参与。",
+    "protective_put": "先买平原Call再买1张同到期120Put，示意现金支出1020美元加未知费用；只作研究。",
+    "collar": "保留原Call并买1张同到期120Put，新增保费555美元加未知费用；只作研究，今天0张。"
+  },
+  "expiry_scenarios": [
+    {
+      "assumed_expiry_stock_price": 140,
+      "change_from_current": {
+        "covered_call": 1095.0770350000003,
+        "reduce_98_close_call_keep_2": -179.00296499999968,
+        "close_call_add_120_put": 1075.0770350000003,
+        "keep_call_add_120_put": 540.0770350000003
+      },
+      "nav_pct": {
+        "covered_call": 6.408141424461814,
+        "reduce_98_close_call_keep_2": -1.047484586431845,
+        "close_call_add_120_put": 6.291105979106834,
+        "keep_call_add_120_put": 3.160407815861113
+      }
+    },
+    {
+      "assumed_expiry_stock_price": 123.2602997,
+      "change_from_current": {
+        "covered_call": 421.10700499999984,
+        "reduce_98_close_call_keep_2": -212.48236559999896,
+        "close_call_add_120_put": -598.8929950000002,
+        "keep_call_add_120_put": -133.89299500000016
+      },
+      "nav_pct": {
+        "covered_call": 2.464222293613843,
+        "reduce_98_close_call_keep_2": -1.2433984144037802,
+        "close_call_add_120_put": -3.504585419490148,
+        "keep_call_add_120_put": -0.7835113149868579
+      }
+    },
+    {
+      "assumed_expiry_stock_price": 110,
+      "change_from_current": {
+        "covered_call": -904.9229649999997,
+        "reduce_98_close_call_keep_2": -239.00296499999968,
+        "close_call_add_120_put": -924.9229649999997,
+        "keep_call_add_120_put": -459.92296499999975
+      },
+      "nav_pct": {
+        "covered_call": -5.295403111036207,
+        "reduce_98_close_call_keep_2": -1.3985909224967854,
+        "close_call_add_120_put": -5.412438556391187,
+        "keep_call_add_120_put": -2.691364451887897
+      }
+    },
+    {
+      "assumed_expiry_stock_price": 90,
+      "change_from_current": {
+        "covered_call": -2904.9229649999997,
+        "reduce_98_close_call_keep_2": -279.0029649999997,
+        "close_call_add_120_put": -924.9229649999997,
+        "keep_call_add_120_put": -459.92296499999975
+      },
+      "nav_pct": {
+        "covered_call": -16.998947646534226,
+        "reduce_98_close_call_keep_2": -1.6326618132067459,
+        "close_call_add_120_put": -5.412438556391187,
+        "keep_call_add_120_put": -2.691364451887897
+      }
+    }
+  ],
+  "scenario_method": "所有方案以当前100股减Call的组合市值11904.922965美元为共同基准，终点2026-12-18。情景价格为假设；现金不计利息、其他持仓不变；不含未来佣金、税费、股息、行权费或提前指派，非到期前估值。减仓方案按盘前未核实bid/ask假设可成交；新Put按标准100股假设。",
+  "original_cost_reference": {
+    "initial_net_investment": 12785.286576999999,
+    "existing_expiry_break_even": 127.85286577,
+    "existing_expiry_best_pnl_before_future_fees": 214.71342300000106,
+    "add_put_expiry_best_pnl_before_future_fees": -340.28657699999894
+  },
+  "next_review": "2026-11-17 22:30 Asia/Singapore 常规开盘后刷新组合退出净额；公司事件或敞口变化即复核；2026-12-18到期前复核，无自动滚仓或续保。",
+  "remaining_gaps": [
+    "股票与期权盘口没有报价时间戳或延迟标识，当前为美东盘前；不能当作常规时段可成交价格。",
+    "RVTY下一次财报的官方日期未确认；2027正式指引将随Q4电话会提供，不能使用第三方估计冒充官方日程。",
+    "FTNT新Put保费预算、额外可承受亏损、买Put权限、合约专属交割清单及未来费用未确认；仅作同敞口情景比较。",
+    "NVDA于11/12新买1股的原始理由、分区、退出规则及跨财报安排未知，继续单列待归属。",
+    "摘要净值减现金和逐仓净市值为-7.56美元，尚未核平；相邻接口估值不同步。",
+    "PA年度TWR在7/28至7/29存在异常断点，完整入出金未独立对账；年度收益不采用该序列。"
+  ]
+}

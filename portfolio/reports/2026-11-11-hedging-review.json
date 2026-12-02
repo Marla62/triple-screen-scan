@@ -1,0 +1,55 @@
+{
+  "report_date": "2026-11-11",
+  "recorded_at_utc": "2026-11-11T03:24:32.161665+00:00",
+  "conclusion": "优先处理FTNT超额敞口并保留现金；新增Put、Call和滚仓均0张。已有Call与100股合并复核，减少股票须先处理覆盖；盘口和保费预算不足，不能形成可执行新方案。",
+  "existing_stock_quantity": 100,
+  "existing_call_quantity": -1,
+  "expiry": "2026-12-18",
+  "strike": 130,
+  "multiplier": 100,
+  "multiplier_evidence": "本次IBKR核实已成交6.66 x 1张对应666美元；交割清单未独立取得。",
+  "quote_verified": false,
+  "new_option_contracts_today": 0,
+  "net_original_credit_after_opening_fee": 664.95398,
+  "original_stock_cost_including_opening_fee": 13450.24055725,
+  "expiry_breakeven_before_exit_assignment_fees": 127.8528657725,
+  "expiry_max_pnl_before_exit_assignment_fees": 214.71342275000075,
+  "expiry_scenarios_hypothetical": [
+    {
+      "expiry_stock_price": 90,
+      "original_cost_pnl": -3785.286577249999,
+      "change_from_current_combined_mark": -2946.3764150000006
+    },
+    {
+      "expiry_stock_price": 110,
+      "original_cost_pnl": -1785.2865772499993,
+      "change_from_current_combined_mark": -946.3764150000006
+    },
+    {
+      "expiry_stock_price": 124.1,
+      "original_cost_pnl": -375.28657724999925,
+      "change_from_current_combined_mark": 463.62358499999937
+    },
+    {
+      "expiry_stock_price": 127.8528657725,
+      "original_cost_pnl": -2.2737367544323206e-13,
+      "change_from_current_combined_mark": 838.9101622499984
+    },
+    {
+      "expiry_stock_price": 130,
+      "original_cost_pnl": 214.71342275000075,
+      "change_from_current_combined_mark": 1053.6235849999994
+    },
+    {
+      "expiry_stock_price": 140,
+      "original_cost_pnl": 214.71342275000075,
+      "change_from_current_combined_mark": 1053.6235849999994
+    }
+  ],
+  "remaining_gaps": [
+    "股票和期权持仓估值未附行情时间戳；常规收盘历史与期权盘口查询失败，估值不是可成交价。成功查询在03:17:49 UTC前返回，未独立记录逐接口精确返回时间。",
+    "TEAM、IFF基本面和估值已复核；下一财报官方日期、最新完整公告/SEC事件核查和当日常规盘口未完成，逐票执行核查仍不完整。",
+    "候选市场数据检索出现搜索摘要与打开页面日期不一致；未使用其11/10成交量或旧盘口作为当日报价依据。",
+    "FTNT期权乘数100由已核实成交金额支持，实际交割清单、行权结算细节及买Put权限未独立补齐；新增保费预算、额外可承受亏损、等保本期限未知。"
+  ]
+}

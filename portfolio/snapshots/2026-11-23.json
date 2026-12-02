@@ -1,0 +1,333 @@
+{
+  "date": "2026-11-23",
+  "observed_at_utc": "2026-11-23T03:30:00Z",
+  "observation_note": "首组完整账户快照在 03:29–03:30 UTC 取得，标注为约时，盘外逐仓标记与账户摘要存在差额。稍后独立重查确认股数、净值及两笔有效订单。",
+  "summary": {
+    "currency": "USD",
+    "net_liquidation": 16667.16,
+    "equity_with_loan_value": 16667.16,
+    "buying_power": 57587.53,
+    "gross_position_value": 8417.4,
+    "total_cash_value": 8249.76,
+    "available_funds": 14396.88,
+    "initial_margin": 2270.28,
+    "maintenance_margin": 2104.35,
+    "excess_liquidity": 14562.81,
+    "dividends": 0,
+    "leverage": "0.51"
+  },
+  "balances": [
+    {
+      "currency": "BASE",
+      "cash_balance": 8249.76,
+      "settled_cash": 8249.76,
+      "net_liquidation_value": 16667.1601,
+      "stock_market_value": 8417.4,
+      "unrealized_pnl": -420.25,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    },
+    {
+      "currency": "USD",
+      "cash_balance": 8249.76,
+      "settled_cash": 8249.76,
+      "net_liquidation_value": 16667.1601,
+      "stock_market_value": 8417.4,
+      "unrealized_pnl": -420.25,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    }
+  ],
+  "positions": [
+    {
+      "contract_id": 70236214,
+      "contract_description": "FTNT",
+      "position": 52,
+      "market_price": 127.69999695,
+      "market_value": 6640.3998414,
+      "currency": "USD",
+      "average_price": 124.98654231,
+      "unrealized_pnl": 141.0996414,
+      "daily_pnl": 163.27996835,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 4815747,
+      "contract_description": "NVDA",
+      "position": 3,
+      "market_price": 133.6499939,
+      "market_value": 400.9499817,
+      "currency": "USD",
+      "average_price": 210.74993333,
+      "unrealized_pnl": -231.2998183,
+      "daily_pnl": 24.35998535,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 449738108,
+      "contract_description": "QQQM",
+      "position": 1,
+      "market_price": 258.51000975,
+      "market_value": 258.51000975,
+      "currency": "USD",
+      "average_price": 297.7392,
+      "unrealized_pnl": -39.22919025,
+      "daily_pnl": 7.280014,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 136155102,
+      "contract_description": "VOO",
+      "position": 2,
+      "market_price": 648.98999025,
+      "market_value": 1297.9799805,
+      "currency": "USD",
+      "average_price": 704.17995,
+      "unrealized_pnl": -110.3799195,
+      "daily_pnl": 26.90002445,
+      "asset_class": "STK"
+    }
+  ],
+  "orders": [
+    {
+      "order_status": "NEW",
+      "order_type": "LIMIT",
+      "side": "SELL",
+      "limit_price": "130.4",
+      "total_shares_qty": "14",
+      "cum_shares_qty": "0",
+      "remaining_shares_qty": "14",
+      "primary_description": "Sell 14 FTNT",
+      "secondary_description": "Limit 130.40, OND",
+      "order_time": "2026-11-23T03:10:24Z"
+    },
+    {
+      "order_status": "NEW",
+      "order_type": "LIMIT",
+      "side": "SELL",
+      "limit_price": "128.5",
+      "total_shares_qty": "26",
+      "cum_shares_qty": "0",
+      "remaining_shares_qty": "26",
+      "primary_description": "Sell 26 FTNT",
+      "secondary_description": "Limit 128.50, OND",
+      "order_time": "2026-11-23T03:09:36Z"
+    }
+  ],
+  "saved_instruction_count": 0,
+  "query_times": {
+    "basis": "03:29–03:30 UTC, approximate",
+    "report_generated_at_utc": "2026-11-23T03:39:29+00:00"
+  },
+  "trades_query": {
+    "period": "MONTH_TO_DATE",
+    "returned_count": 7,
+    "new_records_appended": 2
+  },
+  "scan": {
+    "source": "https://github.com/Marla62/triple-screen-scan/blob/6979be902e1dab35b3956a08b7ab210d57a83d55/output/latest.json",
+    "main_sha": "6979be902e1dab35b3956a08b7ab210d57a83d55",
+    "as_of": "2026-11-20",
+    "generated_at": "2026-11-23T03:22:32+00:00",
+    "strategy": "bb_revert",
+    "candidate_count": 27,
+    "candidate_tickers": [
+      "EMR",
+      "PYPL",
+      "SWKS",
+      "HAS",
+      "PKG",
+      "MET",
+      "IEX",
+      "APD",
+      "VEEV",
+      "DHR",
+      "MSFT",
+      "HST",
+      "IQV",
+      "EL",
+      "NDSN",
+      "UNP",
+      "CSX",
+      "MRK",
+      "PFE",
+      "BLK",
+      "AMGN",
+      "PM",
+      "WAT",
+      "GDDY",
+      "EBAY",
+      "ACN",
+      "TMO"
+    ],
+    "market": {
+      "available": true,
+      "symbol": "SPY",
+      "date": "2026-11-20",
+      "close": 689.81,
+      "sma200": 732.76,
+      "above_sma": false
+    },
+    "health": {
+      "started_at": "2026-11-23T03:21:50+00:00",
+      "errors": [
+        "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
+        "纳斯达克 100 来源 invesco_qqq 失败: HTTPError('406 Client Error: Not Acceptable for url: https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ')",
+        "纳斯达克 100 名单全部来源失败，使用内置兜底名单",
+        "yfinance 缺 3 只，尝试 stooq 兜底",
+        "1 只数据日期 ≠ 2026-11-20，已排除候选: SNDK"
+      ],
+      "missing": [
+        "EA",
+        "VYLR",
+        "WBD"
+      ],
+      "strategy": "bb_revert",
+      "mode": "daily",
+      "sp500_count": 503,
+      "ndx_wikipedia_bytes": 227724,
+      "ndx_wikipedia_tables": [
+        "11x2:0|1",
+        "2x3:Category|All-Time Hig|All-Time Hig",
+        "41x4:Year|Closing leve|Change in In|Change in In",
+        "31x3:Milestone (c|Date of Reco|Trading Days",
+        "3x3:Milestone (c|Date of Reco|Trading Days",
+        "1x2:vteList of N|vteList of N",
+        "4x3:vteNasdaq, I|vteNasdaq, I|vteNasdaq, I",
+        "34x2:vteStock mar|vteStock mar",
+        "2x2:0|1",
+        "4x2:0|1",
+        "5x2:0|1",
+        "5x2:0|1"
+      ],
+      "ndx_source": "fallback",
+      "ndx_count": 100,
+      "universe_size": 518,
+      "market_source": "SPY",
+      "priced": 515,
+      "as_of": "2026-11-20",
+      "elapsed_sec": 42.4
+    },
+    "tickers_with_data": 513
+  },
+  "scan_main_sha_observed": "6979be902e1dab35b3956a08b7ab210d57a83d55",
+  "performance": {
+    "method": "TWR",
+    "period_summaries": {
+      "1D": {
+        "last_date": "20261122",
+        "last_return_pct": 0.24888000000000002,
+        "last_nav": 16667.1601
+      },
+      "7D": {
+        "last_date": "20261122",
+        "last_return_pct": -4.020298,
+        "last_nav": 16667.1601
+      },
+      "MTD": {
+        "last_date": "20261122",
+        "last_return_pct": -7.984682,
+        "last_nav": 16667.1601
+      },
+      "1M": {
+        "last_date": "20261122",
+        "last_return_pct": -8.077587,
+        "last_nav": 16667.1601
+      }
+    },
+    "peak_1m_date": "20261027",
+    "drawdown_since_1m_peak_pct": -8.2563614064725,
+    "max_drawdown_1m_pct": -8.484126576429373,
+    "raw_1m": {
+      "start_date": "20261021",
+      "start_nav": 18131.7695714546,
+      "cps": [
+        -0.00065355,
+        0.00062211,
+        0.0017246,
+        0.00194863,
+        0.00179977,
+        0.00123722,
+        -0.00100967,
+        -0.04782531,
+        -0.03657765,
+        -0.02885364,
+        -0.07323706,
+        -0.07464652,
+        -0.05773587,
+        -0.05429275,
+        -0.03783765,
+        -0.03467134,
+        -0.04227236,
+        -0.05778933,
+        -0.0551834,
+        -0.03874099,
+        -0.03840872,
+        -0.08305796,
+        -0.08077587
+      ],
+      "nav": [
+        18119.9195713992,
+        18143.049571431802,
+        18163.039571448102,
+        18167.101656444804,
+        18164.402535448102,
+        18154.2025354513,
+        18113.462535444804,
+        17264.6120184546,
+        17468.5520184546,
+        17608.602018448102,
+        16803.8520184253,
+        16778.295998415502,
+        17084.9159984285,
+        17147.3459984481,
+        17445.7059984448,
+        17503.1168384448,
+        17365.2968384481,
+        17083.9468384513,
+        17131.1968384513,
+        17429.326838448098,
+        17435.351538435,
+        16625.7818374122,
+        16667.1601
+      ],
+      "dates": [
+        "20261022",
+        "20261023",
+        "20261026",
+        "20261027",
+        "20261028",
+        "20261029",
+        "20261030",
+        "20261102",
+        "20261103",
+        "20261104",
+        "20261105",
+        "20261106",
+        "20261109",
+        "20261110",
+        "20261111",
+        "20261112",
+        "20261113",
+        "20261116",
+        "20261117",
+        "20261118",
+        "20261119",
+        "20261120",
+        "20261122"
+      ],
+      "frequency": "D"
+    }
+  },
+  "reconciliation": {
+    "position_value_sum": 8597.83981335,
+    "net_liquidation_less_cash_and_positions": -180.4398133499999,
+    "summary_implied_investments": 8417.4
+  },
+  "broker_mutations": {
+    "orders_submitted": 0,
+    "orders_modified": 0,
+    "orders_cancelled": 0
+  },
+  "report_completeness": "27 家财报与盘外报价已核对。常规盘口、部分未来日程及指引、估值时点差异与两笔策略归属仍待复核。"
+}

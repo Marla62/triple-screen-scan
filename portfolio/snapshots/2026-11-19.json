@@ -1,0 +1,305 @@
+{
+  "date": "2026-11-19",
+  "observed_at_utc": "2026-11-19T03:33:54Z",
+  "observation_note": "取本次 IBKR 成功回包。逐仓标记与摘要、收益序列时点不同，最近完成的美股交易日为 11/18。",
+  "summary": {
+    "currency": "USD",
+    "net_liquidation": 17609.65,
+    "equity_with_loan_value": 18565.85,
+    "buying_power": 55595.03,
+    "gross_position_value": 16717.51,
+    "total_cash_value": 3080.52,
+    "available_funds": 13898.76,
+    "initial_margin": 4667.09,
+    "maintenance_margin": 4310.83,
+    "excess_liquidity": 14393.01,
+    "dividends": 0,
+    "leverage": "0.95"
+  },
+  "balances": [
+    {
+      "currency": "BASE",
+      "cash_balance": 3080.52,
+      "settled_cash": 3080.52,
+      "net_liquidation_value": 17609.6528,
+      "stock_market_value": 15623.32,
+      "unrealized_pnl": -594.5,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    },
+    {
+      "currency": "USD",
+      "cash_balance": 3080.52,
+      "settled_cash": 3080.52,
+      "net_liquidation_value": 17609.6528,
+      "stock_market_value": 15623.32,
+      "unrealized_pnl": -594.5,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    }
+  ],
+  "positions": [
+    {
+      "contract_description": "FTNT",
+      "position": 100,
+      "market_price": 135,
+      "market_value": 13500,
+      "currency": "USD",
+      "average_price": 134.502406,
+      "unrealized_pnl": 49.7594,
+      "daily_pnl": 319.00024415,
+      "asset_class": "STK"
+    },
+    {
+      "contract_description": "FTNT Dec18'26 130 CALL @AMEX",
+      "position": -1,
+      "market_price": 8.70927525,
+      "market_value": -870.927525,
+      "currency": "USD",
+      "average_price": 6.64954,
+      "unrealized_pnl": -205.973525,
+      "daily_pnl": -388.427525,
+      "asset_class": "OPT"
+    },
+    {
+      "contract_description": "NVDA",
+      "position": 3,
+      "market_price": 151.22999575,
+      "market_value": 453.68998725,
+      "currency": "USD",
+      "average_price": 210.74993333,
+      "unrealized_pnl": -178.55981275,
+      "daily_pnl": 0.8099671,
+      "asset_class": "STK"
+    },
+    {
+      "contract_description": "QQQM",
+      "position": 1,
+      "market_price": 273.0700073,
+      "market_value": 273.0700073,
+      "currency": "USD",
+      "average_price": 297.7392,
+      "unrealized_pnl": -24.6691927,
+      "daily_pnl": 1.49002075,
+      "asset_class": "STK"
+    },
+    {
+      "contract_description": "VOO",
+      "position": 2,
+      "market_price": 673.52001955,
+      "market_value": 1347.0400391,
+      "currency": "USD",
+      "average_price": 704.17995,
+      "unrealized_pnl": -61.3198609,
+      "daily_pnl": 4.420044,
+      "asset_class": "STK"
+    }
+  ],
+  "orders": [],
+  "saved_instruction_count": 0,
+  "query_times": {
+    "note": "各接口于 2026-11-19 03:23–03:32 UTC 查询。时间区间为本次操作窗口，不是统一估值时刻。",
+    "summary_repeat_utc": "2026-11-19 03:29:36 UTC",
+    "performance_source_time": "2026-11-19 03:23:40"
+  },
+  "trades_query": {
+    "period": "MONTH_TO_DATE",
+    "returned_count": 4,
+    "new_records_appended": 0,
+    "note": "本月 4 笔按券商成交编号、方向、数量、价格匹配，FTNT 股票的 UTC 执行时间差 2 秒，佣金有小数精度差。"
+  },
+  "scan": {
+    "source": "https://github.com/Marla62/triple-screen-scan/blob/5060ca34dc1957b707a932cddb03e762c79c794e/output/latest.json",
+    "main_sha": "5060ca34dc1957b707a932cddb03e762c79c794e",
+    "as_of": "2026-11-18",
+    "generated_at": "2026-11-19T02:58:40+00:00",
+    "strategy": "bb_revert",
+    "candidate_count": 11,
+    "candidate_tickers": [
+      "VEEV",
+      "ACN",
+      "MRK",
+      "WDAY",
+      "ELV",
+      "HUM",
+      "CI",
+      "PFE",
+      "CTSH",
+      "PKG",
+      "GDDY"
+    ],
+    "market": {
+      "available": true,
+      "symbol": "SPY",
+      "date": "2026-11-18",
+      "close": 730.2,
+      "sma200": 732.55,
+      "above_sma": false
+    },
+    "health": {
+      "started_at": "2026-11-19T02:57:54+00:00",
+      "errors": [
+        "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
+        "纳斯达克 100 来源 invesco_qqq 失败: HTTPError('406 Client Error: Not Acceptable for url: https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ')",
+        "纳斯达克 100 名单全部来源失败，使用内置兜底名单",
+        "yfinance 缺 3 只，尝试 stooq 兜底"
+      ],
+      "missing": [
+        "EA",
+        "VYLR",
+        "WBD"
+      ],
+      "strategy": "bb_revert",
+      "mode": "daily",
+      "sp500_count": 503,
+      "ndx_wikipedia_bytes": 227724,
+      "ndx_wikipedia_tables": [
+        "11x2:0|1",
+        "2x3:Category|All-Time Hig|All-Time Hig",
+        "41x4:Year|Closing leve|Change in In|Change in In",
+        "31x3:Milestone (c|Date of Reco|Trading Days",
+        "3x3:Milestone (c|Date of Reco|Trading Days",
+        "1x2:vteList of N|vteList of N",
+        "4x3:vteNasdaq, I|vteNasdaq, I|vteNasdaq, I",
+        "34x2:vteStock mar|vteStock mar",
+        "2x2:0|1",
+        "4x2:0|1",
+        "5x2:0|1",
+        "5x2:0|1"
+      ],
+      "ndx_source": "fallback",
+      "ndx_count": 100,
+      "universe_size": 518,
+      "market_source": "SPY",
+      "priced": 515,
+      "as_of": "2026-11-18",
+      "elapsed_sec": 45.7
+    },
+    "tickers_with_data": 513
+  },
+  "scan_main_sha_observed": "5060ca34dc1957b707a932cddb03e762c79c794e",
+  "performance": {
+    "method": "TWR",
+    "source_last_successful_update": "2026-11-19 03:23:40",
+    "period_summaries": {
+      "1D": {
+        "last_date": "20261118",
+        "last_return_pct": 2.7928930000000003,
+        "last_nav": 17609.65279
+      },
+      "7D": {
+        "last_date": "20261118",
+        "last_return_pct": 0.939754,
+        "last_nav": 17609.65279
+      },
+      "MTD": {
+        "last_date": "20261118",
+        "last_return_pct": -2.78141,
+        "last_nav": 17609.65279
+      },
+      "1M": {
+        "last_date": "20261118",
+        "last_return_pct": -2.785741,
+        "last_nav": 17609.65279
+      }
+    },
+    "peak_1m_date": "20261027",
+    "drawdown_since_1m_peak_pct": -3.068452520693621,
+    "max_drawdown_1m_pct": -7.6446186288608775,
+    "raw_1m": {
+      "start_date": "20261016",
+      "start_nav": 18114.269359461097,
+      "cps": [
+        0.0003088,
+        -0.00002593,
+        0.0009661,
+        0.00031192,
+        0.00158881,
+        0.00269236,
+        0.00291661,
+        0.00276761,
+        0.00220451,
+        -0.00004454,
+        -0.04690542,
+        -0.03564689,
+        -0.02791541,
+        -0.07234172,
+        -0.07375254,
+        -0.05682555,
+        -0.0533791,
+        -0.03690811,
+        -0.03373873,
+        -0.0413471,
+        -0.05687905,
+        -0.05427061,
+        -0.02785741
+      ],
+      "nav": [
+        18119.8630314611,
+        18113.799571464402,
+        18131.7695714546,
+        18119.9195713992,
+        18143.049571431802,
+        18163.039571448102,
+        18167.101656444804,
+        18164.402535448102,
+        18154.2025354513,
+        18113.462535444804,
+        17264.6120184546,
+        17468.5520184546,
+        17608.602018448102,
+        16803.8520184253,
+        16778.295998415502,
+        17084.9159984285,
+        17147.3459984481,
+        17445.7059984448,
+        17503.1168384448,
+        17365.2968384481,
+        17083.9468384513,
+        17131.1968384513,
+        17609.65279
+      ],
+      "dates": [
+        "20261019",
+        "20261020",
+        "20261021",
+        "20261022",
+        "20261023",
+        "20261026",
+        "20261027",
+        "20261028",
+        "20261029",
+        "20261030",
+        "20261102",
+        "20261103",
+        "20261104",
+        "20261105",
+        "20261106",
+        "20261109",
+        "20261110",
+        "20261111",
+        "20261112",
+        "20261113",
+        "20261116",
+        "20261117",
+        "20261118"
+      ],
+      "frequency": "D"
+    },
+    "note": "11/17 NAV 已修订至 17131.20；7/28–7/29 年度序列断点和独立出入金未核平。"
+  },
+  "reconciliation": {
+    "nav_minus_cash_and_position_values": -173.74250865000067,
+    "reconciled": false,
+    "notes": [
+      "分项与摘要存在 -173.74 美元差额，具体原因未知。"
+    ]
+  },
+  "broker_mutations": {
+    "orders_submitted": false,
+    "orders_modified_or_cancelled": false,
+    "instructions_created": false,
+    "alerts_created": false
+  },
+  "report_completeness": "已核对 11 家财报及盘外盘口。常规盘同步报价、部分日程、期权费用与净值对账未完成。"
+}

@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "record_type": "real_brokerage_snapshot",
+  "report_date": "2026-11-04",
+  "recorded_at_utc": "2026-11-04T03:26:24Z",
+  "observed_at_utc": "2026-11-04T03:14:16Z",
+  "account_query_interval_utc": [
+    "2026-11-04T03:10:42Z",
+    "2026-11-04T03:14:16Z"
+  ],
+  "quote_query_interval_utc": [
+    "2026-11-04T03:12:00Z",
+    "2026-11-04T03:16:30Z"
+  ],
+  "market_as_of": "2026-11-03",
+  "source": "This-run IBKR read-only; account summary/performance, overnight position marks and regular closes kept separate.",
+  "account_summary": {
+    "currency": "USD",
+    "net_liquidation": 17422.05,
+    "equity_with_loan_value": 17418.37,
+    "buying_power": 52272.98,
+    "gross_position_value": 14845.69,
+    "total_cash_value": 2572.68,
+    "available_funds": 13068.24,
+    "initial_margin": 4350.13,
+    "maintenance_margin": 3954.66,
+    "excess_liquidity": 13463.71,
+    "dividends": 0,
+    "leverage": "0.85"
+  },
+  "balances": [
+    {
+      "currency": "BASE",
+      "cash_balance": 2572.68,
+      "settled_cash": 2572.68,
+      "net_liquidation_value": 17422.0504,
+      "stock_market_value": 14845.69,
+      "unrealized_pnl": -783.6,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    },
+    {
+      "currency": "USD",
+      "cash_balance": 2572.68,
+      "settled_cash": 2572.68,
+      "net_liquidation_value": 17422.0504,
+      "stock_market_value": 14845.69,
+      "unrealized_pnl": -783.6,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    }
+  ],
+  "positions": [
+    {
+      "contract_id": 70236214,
+      "contract_description": "FTNT",
+      "position": 100,
+      "market_price": 126.01999665,
+      "market_value": 12601.999665,
+      "currency": "USD",
+      "average_price": 134.502406,
+      "unrealized_pnl": -848.240935,
+      "daily_pnl": -209.00039605,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 4815747,
+      "contract_description": "NVDA",
+      "position": 2,
+      "market_price": 202.1000061,
+      "market_value": 404.2000122,
+      "currency": "USD",
+      "average_price": 236.47535,
+      "unrealized_pnl": -68.7506878,
+      "daily_pnl": -9.1799927,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 449738108,
+      "contract_description": "QQQM",
+      "position": 1,
+      "market_price": 276.01000975,
+      "market_value": 276.01000975,
+      "currency": "USD",
+      "average_price": 297.7392,
+      "unrealized_pnl": -21.72919025,
+      "daily_pnl": -6.22000125,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 136155102,
+      "contract_description": "VOO",
+      "position": 2,
+      "market_price": 684.51000975,
+      "market_value": 1369.0200195,
+      "currency": "USD",
+      "average_price": 704.17995,
+      "unrealized_pnl": -39.3398805,
+      "daily_pnl": -18.05993655,
+      "asset_class": "STK"
+    }
+  ],
+  "orders": [],
+  "recent_trades": [
+    {
+      "executed_at": "2026-11-02T16:40:38Z",
+      "symbol": "VOO",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 698.5395,
+      "currency": "USD",
+      "commission": 0.35046,
+      "realized_pnl": 0,
+      "trade_id": "00030e5e.6f7316d2.01.01"
+    },
+    {
+      "executed_at": "2026-11-02T14:30:04Z",
+      "symbol": "FTNT",
+      "side": "BUY",
+      "quantity": 100,
+      "price": 134.5,
+      "currency": "USD",
+      "commission": 0.240557,
+      "realized_pnl": 0,
+      "trade_id": "00010129.6ae88010.01.01"
+    },
+    {
+      "executed_at": "2026-10-28T16:08:15Z",
+      "symbol": "VOO",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 709.1195,
+      "currency": "USD",
+      "commission": 0.35046,
+      "realized_pnl": 0,
+      "trade_id": "00030e5e.6f60c340.01.01"
+    },
+    {
+      "executed_at": "2026-10-28T16:06:45Z",
+      "symbol": "QQQM",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 297.39,
+      "currency": "USD",
+      "commission": 0.34916,
+      "realized_pnl": 0,
+      "trade_id": "00010193.6ae24cc3.01.01"
+    }
+  ],
+  "new_trades_appended": 0,
+  "regular_session_close_valuation": {
+    "as_of": "2026-11-03",
+    "positions": [
+      {
+        "symbol": "FTNT",
+        "quantity": 100,
+        "close": 128.11,
+        "previous_close": 126.21,
+        "market_value": 12811.000000000002,
+        "unrealized_pnl": -639.2405999999994,
+        "day_return": 0.015054274621662422,
+        "day_price_pnl": 190.000000000002,
+        "source": "This-run IBKR ONE_WEEK/ONE_DAY STK outside_rth=false"
+      },
+      {
+        "symbol": "NVDA",
+        "quantity": 2,
+        "close": 206.69,
+        "previous_close": 202.06,
+        "market_value": 413.38,
+        "unrealized_pnl": -59.57069999999999,
+        "day_return": 0.0229139859447689,
+        "day_price_pnl": 9.259999999999991,
+        "source": "This-run IBKR ONE_WEEK/ONE_DAY STK outside_rth=false"
+      },
+      {
+        "symbol": "QQQM",
+        "quantity": 1,
+        "close": 282.23,
+        "previous_close": 280.49,
+        "market_value": 282.23,
+        "unrealized_pnl": -15.509199999999964,
+        "day_return": 0.006203429712289266,
+        "day_price_pnl": 1.740000000000009,
+        "source": "This-run IBKR ONE_WEEK/ONE_DAY STK outside_rth=false"
+      },
+      {
+        "symbol": "VOO",
+        "quantity": 2,
+        "close": 693.54,
+        "previous_close": 691.32,
+        "market_value": 1387.08,
+        "unrealized_pnl": -21.279899999999998,
+        "day_return": 0.003211248047213955,
+        "day_price_pnl": 4.439999999999827,
+        "source": "This-run IBKR ONE_WEEK/ONE_DAY STK outside_rth=false"
+      }
+    ],
+    "total_market_value": 14893.690000000002,
+    "total_unrealized_pnl": -735.6003999999994,
+    "method": "Verified quantities multiplied by this-run IBKR RTH daily closes; cost includes entry commission, excludes future sell costs."
+  },
+  "performance": {
+    "method": "TWR",
+    "as_of": "2026-11-03",
+    "provider_last_successful_update": "2026-11-04 03:12:21",
+    "provider_timestamp_timezone": "not supplied",
+    "one_day_return": 0.00911914,
+    "one_day_nav_change": 157.43841154539768,
+    "november_return": -0.03817117,
+    "cross_check_return": -0.03817117191191677,
+    "november_end_nav": 17422.05043,
+    "observed_window_start": "2026-10-02",
+    "observed_window_max_drawdown": -0.057785940000000036,
+    "current_observed_window_drawdown_from_opening_level": -0.04919376,
+    "window_not_full_account_lifetime": true,
+    "ytd_accepted": false,
+    "ytd_rejection_reason": "Historical return discontinuity and full cash flows remain unaudited; current query does not resolve them.",
+    "monthly_trading_loss_threshold_exactly_confirmed": false
+  },
+  "scan": {
+    "source": "https://github.com/Marla62/triple-screen-scan/blob/0834f7d87477a9b072194f5eac75aa4c2dc501ab/output/latest.json",
+    "source_branch": "main",
+    "source_sha": "0834f7d87477a9b072194f5eac75aa4c2dc501ab",
+    "commit_date": "2026-11-04T03:01:59Z",
+    "as_of": "2026-11-03",
+    "generated_at": "2026-11-04T03:01:58+00:00",
+    "strategy": "bb_revert",
+    "research_only": true,
+    "out_of_sample_validated": false,
+    "market": {
+      "available": true,
+      "symbol": "SPY",
+      "date": "2026-11-03",
+      "close": 754.35,
+      "sma200": 729.47,
+      "above_sma": true
+    },
+    "candidates": [
+      "ZBRA",
+      "SHOP",
+      "PLTR",
+      "AAPL",
+      "DDOG",
+      "HSIC"
+    ],
+    "status": {
+      "started_at": "2026-11-04T02:58:28+00:00",
+      "errors": [
+        "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
+        "纳斯达克 100 来源 invesco_qqq 失败: HTTPError('406 Client Error: Not Acceptable for url: https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ')",
+        "纳斯达克 100 名单全部来源失败，使用内置兜底名单",
+        "yfinance 缺 4 只，尝试 stooq 兜底",
+        "stooq EA: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=ea.us&i=d&d1=20221104 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f5238f8b770>, 'Connection to stooq.com timed out. (connect timeout=20)'))\"))",
+        "stooq KVUE: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=kvue.us&i=d&d1=20221104 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f5234e42c60>, 'Connection to stooq.com timed out. (connect timeout=20)'))\"))",
+        "stooq VYLR: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=vylr.us&i=d&d1=20221104 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f5234b43350>, 'Connection to stooq.com timed out. (connect timeout=20)'))\"))",
+        "stooq WBD: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=wbd.us&i=d&d1=20221104 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7f5234d11040>, 'Connection to stooq.com timed out. (connect timeout=20)'))\"))"
+      ],
+      "missing": [
+        "EA",
+        "KVUE",
+        "VYLR",
+        "WBD"
+      ],
+      "strategy": "bb_revert",
+      "mode": "daily",
+      "sp500_count": 503,
+      "ndx_wikipedia_bytes": 226919,
+      "ndx_wikipedia_tables": [
+        "11x2:0|1",
+        "2x3:Category|All-Time Hig|All-Time Hig",
+        "41x4:Year|Closing leve|Change in In|Change in In",
+        "31x3:Milestone (c|Date of Reco|Trading Days",
+        "3x3:Milestone (c|Date of Reco|Trading Days",
+        "1x2:vteList of N|vteList of N",
+        "4x3:vteNasdaq, I|vteNasdaq, I|vteNasdaq, I",
+        "34x2:vteStock mar|vteStock mar",
+        "2x2:0|1",
+        "4x2:0|1",
+        "5x2:0|1",
+        "5x2:0|1"
+      ],
+      "ndx_source": "fallback",
+      "ndx_count": 100,
+      "universe_size": 518,
+      "market_source": "SPY",
+      "priced": 514,
+      "as_of": "2026-11-03",
+      "elapsed_sec": 210.0
+    },
+    "fresh_for_latest_completed_session": true,
+    "latest_completed_session": "2026-11-03",
+    "historical_tickers_with_data": 512
+  },
+  "allocation_confirmation": {
+    "NVDA": "long_term_growth",
+    "VOO": "long_term_core",
+    "QQQM": "long_term_growth",
+    "FTNT": "long_term_growth_intended_2_shares_plus_98_error_pending_correction"
+  },
+  "quantity_error": {
+    "proposal_id": "2026-11-03-FTNT-quantity-error-correction",
+    "proposed_on": "2026-11-03",
+    "symbol": "FTNT",
+    "side": "SELL",
+    "quantity": 98,
+    "status": "deferred_user_prefers_break_even",
+    "unfilled_not_trade": true,
+    "assistant_submitted_order": false,
+    "reason": "用户确认误操作买入100股，原意为11/2建议的2股长期首仓；纠正多买的98股，恢复原计划数量。",
+    "user_confirmation": {
+      "date": "2026-11-03",
+      "quote": "按照你说的昨天的建议执行的，但我误操作买了100股",
+      "intended_ftnt_quantity": 2,
+      "actual_ftnt_quantity": 100
+    },
+    "target_remaining_quantity": 2,
+    "entry": {
+      "plan_type": "price_watch_not_order",
+      "order_type": null,
+      "limit_price": null,
+      "valid_date": null,
+      "regular_hours_only": true,
+      "price_condition": "For assumed 98-share excess exit, net proceeds after sell costs must cover 98 * 134.50240557; recompute with actual quantity and fee preview.",
+      "checks": "Refresh actual position, working sell orders, regular-session bid/depth and fee preview. Original working assumption is retain 2 shares, exit excess 98. No GTC order, precise order price or automatic execution authorized.",
+      "waiting_deadline": null
+    },
+    "quote_reference": {
+      "volume": {
+        "volume": 2508
+      },
+      "last": {
+        "price": 126.02,
+        "ts": 1793759508,
+        "halted": false,
+        "is_close": false
+      },
+      "prior-close": {
+        "priorClose": 128.11
+      },
+      "avg-90d-usd-volume": {
+        "volume": 579692992
+      },
+      "bid-ask": {
+        "bid": 125.10000000000001,
+        "bid_size": 104,
+        "ask": 126.3,
+        "ask_size": 323
+      }
+    },
+    "illustrative_only": {
+      "assumed_price": 126.44999695,
+      "gross_proceeds": 12392.0997011,
+      "estimated_pnl_including_allocated_entry_commission_before_exit_fees": -789.1360447600008,
+      "cash_after_before_exit_fees": 14964.7797011,
+      "source": "Position mark only; not executable order price."
+    },
+    "commission": null,
+    "commission_note": "卖出佣金和监管费未知，订单预览后才可确定；不照搬买入手续费。",
+    "follow_up": "成交后重新核对剩余2股、现金和重复卖单；追加实际成交后才关闭纠正建议。",
+    "stop_price": null,
+    "initial_atr": null,
+    "automatic_execution_authorized": false,
+    "last_review_observed_at_utc": "2026-11-04T03:14:16Z",
+    "working_orders": [],
+    "correction_executed": false,
+    "history": [
+      {
+        "recorded_at_utc": "2026-11-03T09:30:30Z",
+        "event": "User prefers waiting for break-even; immediate correction proposal deferred, not executed.",
+        "previous_status": "proposed_not_submitted",
+        "previous_entry": {
+          "order_type": "LIMIT",
+          "limit_price": null,
+          "valid_date": "2026-11-03",
+          "valid_date_timezone": "America/New_York",
+          "regular_hours_only": true,
+          "execution_window_singapore": "2026-11-03 22:30 至 2026-11-04 05:00 +08",
+          "checks": "常规时段开盘后刷新持仓及有效卖单；总剩余卖量最多98股，保留2股。核对实时买价、买盘深度、可接受价差和订单费用，按当时可成交买价确定限价；数量或订单变化时先重算。本次未确定精确限价，未形成券商订单指令。"
+        },
+        "previous_assistant_recommendation_retained": "Reduce the 98-share quantity error to control concentration."
+      },
+      {
+        "recorded_at_utc": "2026-11-04T03:26:24Z",
+        "event": "11/4日报复核仍持100股、无有效挂单、近7天无台账外新增成交；保留用户接近保本退出偏好、98股误买/保留2股解释及未获风险豁免事实。未下单。"
+      }
+    ],
+    "user_exit_preference": {
+      "recorded_at_utc": "2026-11-03T09:30:30Z",
+      "user_quote": "FTNT卖出亏好多，因为是长期持仓 我希望平价出",
+      "preference": "Wait for approximately break-even exit rather than immediate loss-taking correction.",
+      "quantity_interpretation": {
+        "excess_to_exit": 98,
+        "retain": 2,
+        "basis": "Carry forward original correction scope; user did not restate quantity in this message.",
+        "sell_all_100_confirmed": false
+      },
+      "cost_including_entry_fees_per_share": 134.50240557,
+      "break_even_formula": "average_cost_including_entry_fees + actual_total_sell_cost / actual_exit_quantity",
+      "sell_cost_unknown": true,
+      "example_assumed_total_sell_fee": 1.0,
+      "example_sell_98_price_rounded_up_to_cents": 134.52,
+      "examples_are_not_order_prices": true,
+      "waiting_deadline": null,
+      "user_maximum_additional_loss": null,
+      "long_term_position_size_expansion_confirmed": false,
+      "single_symbol_cap_exception_confirmed": false,
+      "automatic_execution_authorized": false,
+      "order_submitted": false,
+      "review_triggers": "Each daily review, new earnings/guidance or thesis-changing disclosure; no automatic timeout or stop price established.",
+      "assistant_risk_assessment": "Concentration remains about 73%; preference to break even is not evidence of recovery or risk-limit compliance. Risk recommendation to reduce excess exposure remains.",
+      "new_buys_recommendation": "Paused; do not add FTNT or average down."
+    },
+    "break_even_review": {
+      "recorded_at_utc": "2026-11-04T03:26:24Z",
+      "positions_observed_by_utc": "2026-11-04T03:14:16Z",
+      "cost_including_entry_fee": 134.502406,
+      "quantity": 100,
+      "position_mark": 126.01999665,
+      "regular_close_as_of": "2026-11-03",
+      "regular_close": 128.11,
+      "unrealized_pnl_at_mark": -848.240935,
+      "weight_vs_reported_account_nav": 0.7233362127304193,
+      "weight_is_cross_timestamp_reference": true,
+      "rebound_to_cost_from_mark": 0.06731002678534037,
+      "rebound_to_cost_from_close": 0.04989779096089286,
+      "extra_loss_if_down_10pct_from_mark": 1260.1999665,
+      "extra_nav_loss_if_down_10pct": 0.07233362127304192,
+      "exit_excess_quantity_assumption": 98,
+      "retain_quantity_assumption": 2,
+      "break_even_formula": "134.502406 + actual_total_sell_cost / 98",
+      "actual_sell_cost": null,
+      "hypothetical_sell_cost_1_break_even_rounded_up": 134.52,
+      "hypothetical_is_not_an_order_price": true
+    },
+    "review_recorded_at_utc": "2026-11-04T03:26:24Z"
+  },
+  "user_preference_updated_at_utc": "2026-11-03T09:30:30Z",
+  "allocation": {
+    "budget_nav_basis": 17422.05,
+    "target_amounts": {
+      "long_term": 6097.7175,
+      "medium_term": 3919.96125,
+      "short_term": 3484.41,
+      "cash": 3919.96125
+    },
+    "confirmed_planned_long_term_at_current_marks": 2301.2700347499995,
+    "FTNT_98_error_shares_pending_correction_at_current_marks": 12349.9596717,
+    "long_term_gap_excluding_error_shares": 3796.4474652500003,
+    "cash_target_shortfall": 1347.28125,
+    "new_entry_capacity_after_cash_target": 0,
+    "cross_timestamp_reference_only": true
+  },
+  "reconciliation": {
+    "sum_position_market_values": 14651.22970645,
+    "summary_gross_position_value": 14845.69,
+    "difference_summary_minus_position_marks": 194.46029355000064,
+    "sum_regular_close_market_values": 14893.690000000002,
+    "difference_summary_minus_regular_close_values": -48.00000000000182,
+    "cash_plus_current_position_marks": 17223.90970645,
+    "net_liquidation_minus_cash_plus_marks": 198.14029354999911,
+    "unresolved_after_repeated_read_only_queries": true,
+    "status": "No forced reconciliation or undocumented attribution; exact cross-interface valuation time unknown.",
+    "base_and_usd_not_summed": true
+  },
+  "candidate_review": {
+    "count": 6,
+    "covered": 6,
+    "new_buy_recommendations": 0,
+    "prioritize_after_concentration_and_cash_recovery": [
+      "ZBRA",
+      "HSIC"
+    ],
+    "execution_quote_ready": false
+  },
+  "report_paths": {
+    "report": "portfolio/reports/2026-11-04.md",
+    "candidate_review": "portfolio/reports/2026-11-04-candidate-review.json"
+  },
+  "notes": [
+    "Read-only brokerage access; no order or alert created/modified.",
+    "No new fills found; trades.jsonl unchanged.",
+    "User break-even preference and intended-2/excess-98 distinction preserved; no risk-cap exception inferred.",
+    "All six fresh remote candidates reviewed; today all zero shares, no new executable entry proposals.",
+    "Position marks are overnight; completed-session performance is through 2026-11-03.",
+    "Account valuation reconciliation remains open; no claim of gap-free report.",
+    "No local scan, tests, automation, commit or push."
+  ]
+}

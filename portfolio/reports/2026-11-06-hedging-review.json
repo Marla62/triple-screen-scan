@@ -1,0 +1,725 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-11-06",
+  "recorded_at_utc": "2026-11-06T08:59:12.700826+00:00",
+  "scope": "Actual-position risk review and mutually exclusive hypothetical hedge comparisons; not orders or executions",
+  "scan_source_sha": "578bf3ea6abb9e7fcd5d96c48c1e3931bc64d631",
+  "scan_rechecked_at_utc": "2026-11-06T08:30:48.631500+00:00",
+  "decision": "优先减少FTNT超额98股敞口、保留现金；今天不新增Put或领口。若继续保留100股等待接近保本，须另行确认最大新增损失、期限与保费预算。",
+  "today_recommended_new_option_contracts": 0,
+  "today_recommended_new_stock_buys": 0,
+  "stock_reduction_is_risk_recommendation_not_execution_or_override_of_user_price_preference": true,
+  "current_holdings": [
+    {
+      "symbol": "FTNT",
+      "quantity": 100,
+      "market_price": 123.7900009,
+      "market_value": 12379.00009,
+      "weight_percent_cross_timestamp": 73.52334192362814
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": 2,
+      "market_price": 186.2599945,
+      "market_value": 372.519989,
+      "weight_percent_cross_timestamp": 2.212530440706475
+    },
+    {
+      "symbol": "QQQM",
+      "quantity": 1,
+      "market_price": 269.26000975,
+      "market_value": 269.26000975,
+      "weight_percent_cross_timestamp": 1.5992322174067208
+    },
+    {
+      "symbol": "VOO",
+      "quantity": 2,
+      "market_price": 674.90997315,
+      "market_value": 1349.8199463,
+      "weight_percent_cross_timestamp": 8.017067026869071
+    }
+  ],
+  "current_put_positions": 0,
+  "current_short_call_positions": 0,
+  "working_call_unfilled": true,
+  "stock_sell_cancelled_observed": true,
+  "stock_option_order_conflict": false,
+  "evidence": {
+    "report_date": "2026-11-06",
+    "captured_at_utc": "2026-11-06T08:50:51.900Z",
+    "source": "This-run IBKR read-only observations; no brokerage mutations",
+    "observations": {
+      "summary": {
+        "name": "summary",
+        "observed_at_utc": "2026-11-06T08:29:51.110Z",
+        "data": {
+          "currency": "USD",
+          "net_liquidation": 16836.83,
+          "equity_with_loan_value": 16836.83,
+          "buying_power": 50657.75,
+          "gross_position_value": 14261.97,
+          "total_cash_value": 2574.86,
+          "available_funds": 12664.44,
+          "initial_margin": 4172.39,
+          "maintenance_margin": 3793.08,
+          "excess_liquidity": 13043.75,
+          "dividends": 0,
+          "leverage": "0.85"
+        },
+        "isError": false
+      },
+      "positions": {
+        "name": "positions",
+        "observed_at_utc": "2026-11-06T08:29:53.729Z",
+        "data": {
+          "positions": [
+            {
+              "contract_description": "FTNT",
+              "position": 100,
+              "market_price": 123.7900009,
+              "market_value": 12379.00009,
+              "currency": "USD",
+              "average_price": 134.502406,
+              "unrealized_pnl": -1071.24051,
+              "daily_pnl": 128.00009,
+              "asset_class": "STK"
+            },
+            {
+              "contract_description": "NVDA",
+              "position": 2,
+              "market_price": 186.2599945,
+              "market_value": 372.519989,
+              "currency": "USD",
+              "average_price": 236.47535,
+              "unrealized_pnl": -100.430711,
+              "daily_pnl": 9.319989,
+              "asset_class": "STK"
+            },
+            {
+              "contract_description": "QQQM",
+              "position": 1,
+              "market_price": 269.26000975,
+              "market_value": 269.26000975,
+              "currency": "USD",
+              "average_price": 297.7392,
+              "unrealized_pnl": -28.47919025,
+              "daily_pnl": 2.41000975,
+              "asset_class": "STK"
+            },
+            {
+              "contract_description": "VOO",
+              "position": 2,
+              "market_price": 674.90997315,
+              "market_value": 1349.8199463,
+              "currency": "USD",
+              "average_price": 704.17995,
+              "unrealized_pnl": -58.5399537,
+              "daily_pnl": 1.8799463,
+              "asset_class": "STK"
+            }
+          ]
+        },
+        "isError": false
+      },
+      "balances": {
+        "name": "balances",
+        "start": "2026-11-06T08:28:30.117Z",
+        "observed_at_utc": "2026-11-06T08:28:38.216Z",
+        "data": {
+          "balances": [
+            {
+              "currency": "BASE",
+              "cash_balance": 2574.86,
+              "settled_cash": 2574.86,
+              "net_liquidation_value": 16836.8258,
+              "stock_market_value": 14261.97,
+              "unrealized_pnl": -1367.32,
+              "realized_pnl": 0,
+              "exchange_rate": 1
+            },
+            {
+              "currency": "USD",
+              "cash_balance": 2574.86,
+              "settled_cash": 2574.86,
+              "net_liquidation_value": 16836.8258,
+              "stock_market_value": 14261.97,
+              "unrealized_pnl": -1367.32,
+              "realized_pnl": 0,
+              "exchange_rate": 1
+            }
+          ]
+        },
+        "isError": false
+      },
+      "orders": {
+        "observed_at_utc": "2026-11-06T08:45:23.341Z",
+        "data": {
+          "orders": [
+            {
+              "order_id": 2059109710,
+              "order_status": "CANCELLED",
+              "order_type": "LIMIT",
+              "side": "SELL",
+              "limit_price": "134.5",
+              "total_shares_qty": "98",
+              "cum_shares_qty": "0",
+              "remaining_shares_qty": "0",
+              "primary_description": "Sell 98 FTNT",
+              "secondary_description": "Limit 134.50, GTC",
+              "order_time": "2026-11-06T07:25:17Z"
+            },
+            {
+              "order_id": 2007813277,
+              "order_status": "NEW",
+              "order_type": "LIMIT",
+              "side": "SELL",
+              "limit_price": "4.65",
+              "total_shares_qty": "1",
+              "cum_shares_qty": "0",
+              "remaining_shares_qty": "1",
+              "primary_description": "Sell 1 FTNT DEC 18 '26 130 Call",
+              "secondary_description": "Limit 4.65, Day",
+              "order_time": "2026-11-06T02:48:47Z"
+            }
+          ]
+        },
+        "isError": false
+      },
+      "working_orders": {
+        "observed_at_utc": "2026-11-06T08:45:23.341Z",
+        "data": {
+          "orders": [
+            {
+              "order_id": 2007813277,
+              "order_status": "NEW",
+              "order_type": "LIMIT",
+              "side": "SELL",
+              "limit_price": "4.65",
+              "total_shares_qty": "1",
+              "cum_shares_qty": "0",
+              "remaining_shares_qty": "1",
+              "primary_description": "Sell 1 FTNT DEC 18 '26 130 Call",
+              "secondary_description": "Limit 4.65, Day",
+              "order_time": "2026-11-06T02:48:47Z"
+            }
+          ]
+        },
+        "isError": false
+      },
+      "trades": {
+        "name": "trades",
+        "start": "2026-11-06T08:28:30.117Z",
+        "observed_at_utc": "2026-11-06T08:28:40.515Z",
+        "data": {
+          "trades": [
+            {
+              "symbol": "VOO",
+              "company_name": "VANGUARD S&P 500 ETF",
+              "sec_type": "STK",
+              "currency": "USD",
+              "side": "BUY",
+              "size": 1,
+              "price": 698.5395,
+              "stop_price": 0,
+              "formatted_price": "698.54",
+              "order_type": "LIMIT",
+              "tif": "DAY",
+              "description": "698.54 Limit, Day",
+              "trade_time": "2026-11-02T16:40:38Z",
+              "exchange": "DARK",
+              "commission": 0.35046,
+              "net_amount": 698.5395,
+              "realized_pnl": 0
+            },
+            {
+              "symbol": "FTNT",
+              "company_name": "FORTINET INC",
+              "sec_type": "STK",
+              "currency": "USD",
+              "side": "BUY",
+              "size": 100,
+              "price": 134.5,
+              "stop_price": 0,
+              "formatted_price": "134.5",
+              "order_type": "LIMIT",
+              "tif": "DAY",
+              "description": "134.5 Limit, Day",
+              "trade_time": "2026-11-02T14:30:04Z",
+              "exchange": "ISLAND",
+              "commission": 0.240557,
+              "net_amount": 13450,
+              "realized_pnl": 0
+            }
+          ]
+        },
+        "isError": false
+      },
+      "ftnt_spot": {
+        "name": "ftnt_spot",
+        "observed_at_utc": "2026-11-06T08:30:58.373Z",
+        "data": {
+          "last": {
+            "price": 123.79,
+            "ts": 1793953554,
+            "halted": false,
+            "is_close": false
+          },
+          "top-status": {
+            "status": "REALTIME"
+          },
+          "historical-vol": {
+            "daily_pct": 0.0619577,
+            "annual_pct": 0.9835479960332795
+          },
+          "prior-close": {
+            "priorClose": 122.51
+          },
+          "implied-vol": {
+            "daily_iv": -1,
+            "annual_iv": -1,
+            "is_valid": false
+          },
+          "bid-ask": {
+            "bid": 122,
+            "bid_size": 189,
+            "ask": 124.47,
+            "ask_size": 111
+          }
+        },
+        "isError": false
+      }
+    },
+    "options": {
+      "expiry": "2026-12-18",
+      "trading_class": "FTNT",
+      "exchange": "SMART",
+      "currency": "USD",
+      "chain_observed_at_utc": "2026-11-06T08:33:14.705Z",
+      "quotes": {
+        "110P": {
+          "label": "110P",
+          "description": "FTNT DEC 18 '26 110 Put",
+          "observed_at_utc": "2026-11-06T08:34:24.224Z",
+          "data": {
+            "last": {
+              "price": 3.44,
+              "is_close": true
+            },
+            "option-midpoint-iv": {
+              "dailyIv": -1,
+              "annualIv": -15.874507866387544,
+              "isValid": false
+            },
+            "top-status": {
+              "status": "FROZEN"
+            },
+            "option-volume": {
+              "total_cost": 0,
+              "volume": 0,
+              "trades": 0
+            },
+            "option-greeks": {
+              "delta": -0.2393176259796702,
+              "gamma": 0.013965929067515476,
+              "theta": -0.08241141640601013,
+              "vega": 0.13756173325576393,
+              "option_price": 3.463604663631117
+            },
+            "option-open-interest": {
+              "callInterest": 0,
+              "putInterest": 339
+            },
+            "bid-ask": {
+              "bid": 2.58,
+              "bid_size": 1075,
+              "ask": 4.3,
+              "ask_size": 917
+            }
+          },
+          "isError": false
+        },
+        "115P": {
+          "label": "115P",
+          "description": "FTNT DEC 18 '26 115 Put",
+          "observed_at_utc": "2026-11-06T08:36:39.156Z",
+          "data": {
+            "last": {
+              "price": 5,
+              "is_close": true
+            },
+            "top-status": {
+              "status": "FROZEN"
+            },
+            "option-open-interest": {
+              "callInterest": 0,
+              "putInterest": 324
+            },
+            "bid-ask": {
+              "bid": 4.1,
+              "bid_size": 513,
+              "ask": 5.9,
+              "ask_size": 589
+            }
+          },
+          "isError": false
+        },
+        "120P": {
+          "label": "120P",
+          "description": "FTNT DEC 18 '26 120 Put",
+          "observed_at_utc": "2026-11-06T08:34:20.601Z",
+          "data": {
+            "last": {
+              "price": 6.82,
+              "is_close": true
+            },
+            "option-midpoint-iv": {
+              "dailyIv": -1,
+              "annualIv": -15.874507866387544,
+              "isValid": false
+            },
+            "top-status": {
+              "status": "FROZEN"
+            },
+            "option-volume": {
+              "total_cost": 0,
+              "volume": 0,
+              "trades": 0
+            },
+            "option-greeks": {
+              "delta": -0.40840045777554024,
+              "gamma": 0.018425354494521134,
+              "theta": -0.09148677418026363,
+              "vega": 0.16402304199901074,
+              "option_price": 6.938040935160796
+            },
+            "option-open-interest": {
+              "callInterest": 0,
+              "putInterest": 754
+            },
+            "bid-ask": {
+              "bid": 6.5,
+              "bid_size": 679,
+              "ask": 7.15,
+              "ask_size": 111
+            }
+          },
+          "isError": false
+        },
+        "130C": {
+          "label": "130C",
+          "description": "FTNT DEC 18 '26 130 Call",
+          "observed_at_utc": "2026-11-06T08:34:26.609Z",
+          "data": {
+            "last": {
+              "price": 5.18,
+              "is_close": true
+            },
+            "option-midpoint-iv": {
+              "dailyIv": -1,
+              "annualIv": -15.874507866387544,
+              "isValid": false
+            },
+            "top-status": {
+              "status": "FROZEN"
+            },
+            "option-volume": {
+              "total_cost": 0,
+              "volume": 0,
+              "trades": 0
+            },
+            "option-greeks": {},
+            "option-open-interest": {
+              "callInterest": 383,
+              "putInterest": 0
+            },
+            "bid-ask": {
+              "bid": 4.4,
+              "bid_size": 1171,
+              "ask": 5.95,
+              "ask_size": 286
+            }
+          },
+          "isError": false
+        },
+        "135C": {
+          "label": "135C",
+          "description": "FTNT DEC 18 '26 135 Call",
+          "observed_at_utc": "2026-11-06T08:34:21.486Z",
+          "data": {
+            "last": {
+              "price": 3.8000000000000003,
+              "is_close": true
+            },
+            "option-midpoint-iv": {
+              "dailyIv": -1,
+              "annualIv": -15.874507866387544,
+              "isValid": false
+            },
+            "top-status": {
+              "status": "FROZEN"
+            },
+            "option-volume": {
+              "total_cost": 0,
+              "volume": 0,
+              "trades": 0
+            },
+            "option-greeks": {},
+            "option-open-interest": {
+              "callInterest": 487,
+              "putInterest": 0
+            },
+            "bid-ask": {
+              "bid": 3.2,
+              "bid_size": 560,
+              "ask": 4.4,
+              "ask_size": 492
+            }
+          },
+          "isError": false
+        }
+      },
+      "multiplier_used_for_research": 100,
+      "deliverable_final_order_preview_verified": false,
+      "option_account_permissions_verified": false,
+      "estimated_total_fees": null,
+      "quote_status": "FROZEN; market-data timestamps for frozen bid/ask were not supplied; retrieved outside the regular US session"
+    },
+    "performance_refresh": {
+      "observed_at_utc": "2026-11-06T08:43:10.253Z",
+      "success": false,
+      "error": "IBKR performance transport HTTP request failed; previous successful performance observation retained with original as-of date"
+    }
+  },
+  "calculations": {
+    "created_at_utc": "2026-11-06T08:45:12.950128+00:00",
+    "nav_reference": 16836.83,
+    "cash": 2574.86,
+    "cash_weight_percent": 15.29302131101876,
+    "cash_target": 3788.28675,
+    "cash_target_shortfall": 1213.42675,
+    "reference_stock_price": 123.79,
+    "reference_stock_last_trade_time_utc": "2026-11-06T08:25:54+00:00",
+    "ftnt_reference_market_value": 12379.0,
+    "ftnt_weight_percent_cross_timestamp": 73.52334138908572,
+    "ftnt_original_cost_total": 13450.240557,
+    "ftnt_unrealized_pnl_at_reference_excluding_sell_fees": -1071.240557,
+    "rebound_to_original_cost_percent_excluding_sell_fees": 8.65369219646175,
+    "positions": [
+      {
+        "symbol": "FTNT",
+        "quantity": 100,
+        "market_price": 123.7900009,
+        "market_value": 12379.00009,
+        "weight_percent_cross_timestamp": 73.52334192362814
+      },
+      {
+        "symbol": "NVDA",
+        "quantity": 2,
+        "market_price": 186.2599945,
+        "market_value": 372.519989,
+        "weight_percent_cross_timestamp": 2.212530440706475
+      },
+      {
+        "symbol": "QQQM",
+        "quantity": 1,
+        "market_price": 269.26000975,
+        "market_value": 269.26000975,
+        "weight_percent_cross_timestamp": 1.5992322174067208
+      },
+      {
+        "symbol": "VOO",
+        "quantity": 2,
+        "market_price": 674.90997315,
+        "market_value": 1349.8199463,
+        "weight_percent_cross_timestamp": 8.017067026869071
+      }
+    ],
+    "position_mark_total": 14370.60003505,
+    "position_marks_minus_summary_stock_value": 108.63003505,
+    "protection_expiry_for_comparison_only": "2026-12-18",
+    "calendar_days": 42,
+    "put_costs": [
+      {
+        "strike": 120,
+        "ask_per_share": 7.15,
+        "premium_total": 715.0,
+        "premium_percent_nav": 4.246642628095669,
+        "premium_percent_cash": 27.768500034953355,
+        "cash_after_before_fees": 1859.86,
+        "worst_additional_pnl_from_reference_excluding_fees": -1094.0,
+        "worst_additional_pnl_percent_nav": -6.497660189002324,
+        "worst_total_pnl_from_original_cost_excluding_future_fees": -2165.240557
+      },
+      {
+        "strike": 115,
+        "ask_per_share": 5.9,
+        "premium_total": 590.0,
+        "premium_percent_nav": 3.504222588218804,
+        "premium_percent_cash": 22.913867161709764,
+        "cash_after_before_fees": 1984.86,
+        "worst_additional_pnl_from_reference_excluding_fees": -1469.0,
+        "worst_additional_pnl_percent_nav": -8.72492030863292,
+        "worst_total_pnl_from_original_cost_excluding_future_fees": -2540.240557
+      },
+      {
+        "strike": 110,
+        "ask_per_share": 4.3,
+        "premium_total": 430.0,
+        "premium_percent_nav": 2.5539249371764163,
+        "premium_percent_cash": 16.699937083957963,
+        "cash_after_before_fees": 2144.86,
+        "worst_additional_pnl_from_reference_excluding_fees": -1809.0,
+        "worst_additional_pnl_percent_nav": -10.744302817097992,
+        "worst_total_pnl_from_original_cost_excluding_future_fees": -2880.240557
+      }
+    ],
+    "collars": [
+      {
+        "put_strike": 120,
+        "call_strike": 130,
+        "net_cash_outlay_excluding_fees": 275.0,
+        "worst_additional_pnl_from_reference_excluding_fees": -654.0,
+        "worst_additional_pnl_percent_nav": -3.8843416486357585,
+        "best_additional_pnl_from_reference_excluding_fees": 346.0,
+        "worst_total_pnl_from_original_cost_excluding_future_fees": -1725.240557,
+        "best_total_pnl_from_original_cost_excluding_future_fees": -725.240557,
+        "best_total_pnl_if_working_call_limit_4_65_fills_before_fees": -700.240557
+      },
+      {
+        "put_strike": 110,
+        "call_strike": 130,
+        "net_cash_outlay_excluding_fees": -10.0,
+        "worst_additional_pnl_from_reference_excluding_fees": -1369.0,
+        "worst_additional_pnl_percent_nav": -8.130984276731427,
+        "best_additional_pnl_from_reference_excluding_fees": 631.0,
+        "worst_total_pnl_from_original_cost_excluding_future_fees": -2440.240557,
+        "best_total_pnl_from_original_cost_excluding_future_fees": -440.240557,
+        "best_total_pnl_if_working_call_limit_4_65_fills_before_fees": -415.240557
+      }
+    ],
+    "covered_call_best_pnl_from_original_cost_at_bid_before_fees": -10.240557,
+    "covered_call_best_pnl_from_original_cost_at_working_limit_before_fees": 14.759443,
+    "reduce_98_reference_proceeds_before_fees": 12131.42,
+    "reduce_98_pnl_from_original_cost_at_reference_before_fees": -1049.81574586,
+    "reduce_98_if_stock_bid_122_extra_proceeds_shortfall_vs_reference": 175.42,
+    "retained_2_value_at_reference": 247.58,
+    "retained_2_weight_percent_reference": 1.4704668277817143,
+    "unhedged_ftnt_20_percent_fall_pnl": -2475.8,
+    "unhedged_ftnt_20_percent_fall_account_nav_impact_percent": -14.704668277817143,
+    "scenarios": [
+      {
+        "terminal_stock_price_assumption": 150.0,
+        "change_from_reference_percent": 21.172954196623312,
+        "pnl_usd_excluding_fees": {
+          "stock": 2621.0,
+          "covered_call_130": 1061.0,
+          "protective_put_120": 1906.0,
+          "collar_120_130": 346.0,
+          "collar_110_130": 631.0,
+          "reduce_98_retain_2": 52.42
+        },
+        "account_nav_impact_percent_other_assets_unchanged": {
+          "stock": 15.56706339613811,
+          "covered_call_130": 6.301661298474832,
+          "protective_put_120": 11.32042076804244,
+          "collar_120_130": 2.055018670379163,
+          "collar_110_130": 3.7477363612984154,
+          "reduce_98_retain_2": 0.3113412679227622
+        }
+      },
+      {
+        "terminal_stock_price_assumption": 123.79,
+        "change_from_reference_percent": 0.0,
+        "pnl_usd_excluding_fees": {
+          "stock": 0.0,
+          "covered_call_130": 440.0,
+          "protective_put_120": -715.0,
+          "collar_120_130": -275.0,
+          "collar_110_130": 10.0,
+          "reduce_98_retain_2": 0.0
+        },
+        "account_nav_impact_percent_other_assets_unchanged": {
+          "stock": 0.0,
+          "covered_call_130": 2.6133185403665653,
+          "protective_put_120": -4.246642628095669,
+          "collar_120_130": -1.6333240877291033,
+          "collar_110_130": 0.05939360319014921,
+          "reduce_98_retain_2": 0.0
+        }
+      },
+      {
+        "terminal_stock_price_assumption": 110.0,
+        "change_from_reference_percent": -11.139833589142903,
+        "pnl_usd_excluding_fees": {
+          "stock": -1379.0,
+          "covered_call_130": -939.0,
+          "protective_put_120": -1094.0,
+          "collar_120_130": -654.0,
+          "collar_110_130": -1369.0,
+          "reduce_98_retain_2": -27.58
+        },
+        "account_nav_impact_percent_other_assets_unchanged": {
+          "stock": -8.190377879921577,
+          "covered_call_130": -5.577059339555011,
+          "protective_put_120": -6.497660189002324,
+          "collar_120_130": -3.8843416486357585,
+          "collar_110_130": -8.130984276731427,
+          "reduce_98_retain_2": -0.16380755759843155
+        }
+      },
+      {
+        "terminal_stock_price_assumption": 90.0,
+        "change_from_reference_percent": -27.296227482026012,
+        "pnl_usd_excluding_fees": {
+          "stock": -3379.0,
+          "covered_call_130": -2939.0,
+          "protective_put_120": -1094.0,
+          "collar_120_130": -654.0,
+          "collar_110_130": -1369.0,
+          "reduce_98_retain_2": -67.58
+        },
+        "account_nav_impact_percent_other_assets_unchanged": {
+          "stock": -20.06909851795142,
+          "covered_call_130": -17.455779977584854,
+          "protective_put_120": -6.497660189002324,
+          "collar_120_130": -3.8843416486357585,
+          "collar_110_130": -8.130984276731427,
+          "reduce_98_retain_2": -0.4013819703590284
+        }
+      }
+    ],
+    "assumptions": [
+      "Hypothetical expiration outcomes, not forecasts or executable prices",
+      "All alternatives are mutually exclusive; current options positions are zero",
+      "New options notionally fill at frozen ask for purchases and frozen bid for sales",
+      "Standard 100-share FTNT deliverable is a research assumption pending final order preview",
+      "Other portfolio assets unchanged; percentages use separately observed IBKR summary NAV",
+      "No future commissions, regulatory fees, exercise costs, tax, dividends or interest included",
+      "Reduction assumes sale of 98 shares at reference 123.79 solely for equal-basis comparison"
+    ]
+  },
+  "next_review": [
+    "2026-11-06 22:30 Asia/Singapore常规开盘后复核持仓、Call状态与股票/期权双边报价",
+    "FTNT官方会议：2026-11-12、2026-12-02、2026-12-09，日程可能变动",
+    "若Call成交，卖出覆盖股票前先复核Call平仓或同步处理；不自动续保",
+    "NVDA 2026-11-17财报电话会前复核；ETF按资金用途与配置复核"
+  ],
+  "missing_before_any_specific_option_execution": [
+    "个人最大可接受额外亏损、等待期限、期权保费预算尚未确认",
+    "FROZEN期权盘口的具体行情时间未提供，非当前常规时段可成交报价",
+    "期权权限、实际合约交割/乘数和全部交易/指派费用预览未核验",
+    "多腿同时成交与提前指派、现有订单协调仍须执行前核实"
+  ],
+  "sources": [
+    "This-run IBKR read-only positions, cash, orders and market-data observations, with separate UTC timestamps",
+    "https://www.optionseducation.org/strategies/all-strategies/protective-put-married-put",
+    "https://www.optionseducation.org/strategies/all-strategies/collar-protective-collar",
+    "https://www.optionseducation.org/strategies/all-strategies/covered-call-buy-write",
+    "https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications",
+    "https://www.theocc.com/clearance-and-settlement/clearing/etf-options",
+    "https://investor.fortinet.com/news-releases/news-release-details/fortinet-reports-strong-third-quarter-2026-financial-results",
+    "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873",
+    "https://investors.eogresources.com/2026-09-22-EOG-Resources-Schedules-Conference-Call-and-Webcast-of-Third-Quarter-2026-Results-for-November-6%2C-2026?asPDF="
+  ],
+  "assistant_brokerage_mutations": false
+}

@@ -1,0 +1,572 @@
+{
+  "schema_version": 1,
+  "record_type": "candidate_due_diligence_not_trade",
+  "review_date": "2026-11-02",
+  "observed_at_utc": "2026-11-02T03:33:13Z",
+  "scan": {
+    "sha": "2a92a11ac5718df52a5995640f3b987da71ade93",
+    "as_of": "2026-10-30",
+    "generated_at": "2026-11-02T02:15:00+00:00",
+    "strategy": "bb_revert",
+    "source_branch": "main",
+    "research_only": true,
+    "out_of_sample_validated": false
+  },
+  "broker_snapshot": {
+    "observed_at_utc": "2026-11-02T03:33:13Z",
+    "account_summary": {
+      "currency": "USD",
+      "net_liquidation": 18116.4,
+      "equity_with_loan_value": 18113.18,
+      "buying_power": 70991.78,
+      "gross_position_value": 1391.37,
+      "total_cash_value": 16721.81,
+      "available_funds": 17747.95,
+      "initial_margin": 365.23,
+      "maintenance_margin": 347.84,
+      "excess_liquidity": 17765.34,
+      "dividends": 0,
+      "leverage": "0.08"
+    },
+    "balances": [
+      {
+        "currency": "BASE",
+        "cash_balance": 16721.81,
+        "settled_cash": 16721.81,
+        "net_liquidation_value": 18116.4,
+        "stock_market_value": 1391.37,
+        "unrealized_pnl": -88.79,
+        "realized_pnl": 0,
+        "exchange_rate": 1
+      },
+      {
+        "currency": "USD",
+        "cash_balance": 16721.81,
+        "settled_cash": 16721.81,
+        "net_liquidation_value": 18116.4,
+        "stock_market_value": 1391.37,
+        "unrealized_pnl": -88.79,
+        "realized_pnl": 0,
+        "exchange_rate": 1
+      }
+    ],
+    "positions": [
+      {
+        "contract_id": 4815747,
+        "contract_description": "NVDA",
+        "position": 2,
+        "market_price": 207.30000305,
+        "market_value": 414.6000061,
+        "currency": "USD",
+        "average_price": 236.47535,
+        "unrealized_pnl": -58.3506939,
+        "daily_pnl": 5.3200073,
+        "asset_class": "STK"
+      },
+      {
+        "contract_id": 449738108,
+        "contract_description": "QQQM",
+        "position": 1,
+        "market_price": 286.85998535,
+        "market_value": 286.85998535,
+        "currency": "USD",
+        "average_price": 297.7392,
+        "unrealized_pnl": -10.87921465,
+        "daily_pnl": 2.519989,
+        "asset_class": "STK"
+      },
+      {
+        "contract_id": 136155102,
+        "contract_description": "VOO",
+        "position": 1,
+        "market_price": 697.8200073,
+        "market_value": 697.8200073,
+        "currency": "USD",
+        "average_price": 709.47,
+        "unrealized_pnl": -11.6499927,
+        "daily_pnl": 3.01000975,
+        "asset_class": "STK"
+      }
+    ],
+    "orders": [],
+    "recent_trades": [
+      {
+        "executed_at": "2026-10-28T16:08:15Z",
+        "symbol": "VOO",
+        "side": "BUY",
+        "quantity": 1,
+        "price": 709.1195,
+        "currency": "USD",
+        "commission": 0.35046,
+        "realized_pnl": 0,
+        "trade_id": "00030e5e.6f60c340.01.01"
+      },
+      {
+        "executed_at": "2026-10-28T16:06:45Z",
+        "symbol": "QQQM",
+        "side": "BUY",
+        "quantity": 1,
+        "price": 297.39,
+        "currency": "USD",
+        "commission": 0.34916,
+        "realized_pnl": 0,
+        "trade_id": "00010193.6ae24cc3.01.01"
+      },
+      {
+        "executed_at": "2026-10-27T01:19:05Z",
+        "symbol": "PANW",
+        "side": "SELL",
+        "quantity": 1,
+        "price": 391,
+        "currency": "USD",
+        "commission": 0.357915,
+        "realized_pnl": 44.498585,
+        "trade_id": "0000f9be.6adff829.01.01"
+      }
+    ],
+    "quotes": {
+      "FTNT": {
+        "last": {
+          "price": 136.70000000000002,
+          "ts": 1793586606,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {
+          "priorClose": 136.08
+        },
+        "avg-90d-usd-volume": {
+          "volume": 619910700
+        },
+        "bid-ask": {
+          "bid": 136.1,
+          "bid_size": 120,
+          "ask": 138.38,
+          "ask_size": 106
+        }
+      },
+      "TWLO": {
+        "last": {
+          "price": 203.85,
+          "ts": 1793589101,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {
+          "priorClose": 205.03
+        },
+        "avg-90d-usd-volume": {
+          "volume": 644111795
+        },
+        "bid-ask": {
+          "bid": 202.99,
+          "bid_size": 90,
+          "ask": 207,
+          "ask_size": 142
+        }
+      },
+      "ILMN": {
+        "last": {
+          "price": 237.01,
+          "ts": 1793585677,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {
+          "priorClose": 235.99
+        },
+        "avg-90d-usd-volume": {
+          "volume": 663808349
+        },
+        "bid-ask": {
+          "bid": 222.25,
+          "bid_size": 208,
+          "ask": 253.24,
+          "ask_size": 169
+        }
+      },
+      "AES": {
+        "last": {
+          "price": 14.83,
+          "is_close": true
+        },
+        "prior-close": {
+          "priorClose": 14.83
+        },
+        "avg-90d-usd-volume": {
+          "volume": 124578687
+        },
+        "bid-ask": {
+          "bid": 14.56,
+          "bid_size": 186,
+          "ask": 15.030000000000001,
+          "ask_size": 577
+        }
+      },
+      "DDOG": {
+        "last": {
+          "price": 237,
+          "ts": 1793584597,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {
+          "priorClose": 235.27
+        },
+        "avg-90d-usd-volume": {
+          "volume": 907153050
+        },
+        "bid-ask": {
+          "bid": 220.59,
+          "bid_size": 172,
+          "ask": 253.91,
+          "ask_size": 199
+        }
+      },
+      "ZBRA": {
+        "last": {
+          "price": 361.26,
+          "is_close": true
+        },
+        "prior-close": {
+          "priorClose": 361.26
+        },
+        "avg-90d-usd-volume": {
+          "volume": 220859919
+        },
+        "bid-ask": {
+          "bid": 339.41,
+          "bid_size": 57,
+          "ask": 395.25,
+          "ask_size": 61
+        }
+      },
+      "BAX": {
+        "last": {
+          "price": 23,
+          "is_close": true
+        },
+        "prior-close": {
+          "priorClose": 23
+        },
+        "avg-90d-usd-volume": {
+          "volume": 151698340
+        },
+        "bid-ask": {
+          "bid": 21.6,
+          "bid_size": 159,
+          "ask": 24.25,
+          "ask_size": 251
+        }
+      },
+      "SOLV": {
+        "last": {
+          "price": 81.33,
+          "is_close": true
+        },
+        "prior-close": {
+          "priorClose": 81.33
+        },
+        "avg-90d-usd-volume": {
+          "volume": 84852729
+        },
+        "bid-ask": {
+          "bid": 75,
+          "bid_size": 109,
+          "ask": 96.68,
+          "ask_size": 101
+        }
+      },
+      "MRVL": {
+        "last": {
+          "price": 203.38,
+          "ts": 1793589905,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 4418292307
+        },
+        "bid-ask": {
+          "bid": 203.09,
+          "bid_size": 555,
+          "ask": 203.45000000000002,
+          "ask_size": 120
+        }
+      },
+      "SHOP": {
+        "last": {
+          "price": 157.49,
+          "is_close": true
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 1478159291
+        },
+        "bid-ask": {
+          "bid": 157.65,
+          "bid_size": 181,
+          "ask": 160,
+          "ask_size": 218
+        }
+      }
+    },
+    "price_histories": {
+      "FTNT": {
+        "chart_step": 86400,
+        "chart_start": "2026-10-27T00:00:00Z",
+        "chart_end": "2026-11-02T00:00:00Z",
+        "expires": "2026-11-02T04:22:11Z",
+        "source": "Last",
+        "time": [
+          "2026-10-27T13:30:00Z",
+          "2026-10-28T13:30:00Z",
+          "2026-10-29T13:30:00Z",
+          "2026-10-30T13:30:00Z"
+        ],
+        "volume": [
+          1307184,
+          4149564,
+          10660864,
+          4097425
+        ],
+        "open": [
+          181.41,
+          183.76,
+          127.92,
+          137.09
+        ],
+        "close": [
+          185,
+          174.08,
+          139.1,
+          136.08
+        ],
+        "high": [
+          186.32,
+          185.13,
+          139.45,
+          138.79
+        ],
+        "low": [
+          180.82,
+          173.02,
+          127.4,
+          134.4
+        ]
+      },
+      "TWLO": {
+        "chart_step": 86400,
+        "chart_start": "2026-10-27T00:00:00Z",
+        "chart_end": "2026-11-02T00:00:00Z",
+        "expires": "2026-11-02T04:22:20Z",
+        "source": "Last",
+        "time": [
+          "2026-10-27T13:30:00Z",
+          "2026-10-28T13:30:00Z",
+          "2026-10-29T13:30:00Z",
+          "2026-10-30T13:30:00Z"
+        ],
+        "volume": [
+          939025,
+          995270,
+          2489659,
+          4678717
+        ],
+        "open": [
+          262,
+          254.45,
+          243.06,
+          186.59
+        ],
+        "close": [
+          254.56,
+          253.77,
+          241.9,
+          205.03
+        ],
+        "high": [
+          264,
+          259.9,
+          247.17,
+          206.91
+        ],
+        "low": [
+          252.5,
+          249.83,
+          232.72,
+          180
+        ]
+      }
+    }
+  },
+  "fundamental_findings": {
+    "FTNT": {
+      "conclusion": "有条件小额长期建仓首选",
+      "result_period": "2026Q3",
+      "result_date": "2026-10-28",
+      "facts": "收入同比+20%，GAAP营业利润率34%，自由现金流8.648亿美元；全年服务收入指引由51.80–52.20亿美元下调为51.50–51.70亿美元。",
+      "valuation": "2026调整后EPS指引3.54–3.58；周五价对应中点38.2倍。",
+      "action": "仅在常规时段人工复核后，最多2股、限价不高于134.50；含费预算275。超价就等，不追价。",
+      "event": "三季报已于10/28发布；下一次财报日期在本次所读公告中未确认。"
+    },
+    "TWLO": {
+      "conclusion": "暂不建仓，保留备选",
+      "result_period": "2026Q3",
+      "result_date": "2026-10-29",
+      "facts": "三季度有机收入+16%，自由现金流3.696亿美元；四季度有机增长指引11%–12%，较本季度放缓。GAAP营业利润1.486亿美元，调整后3.257亿美元，需关注调整项目和股权激励。",
+      "valuation": "以Q3稀释加权股数近似市值、全年FCF指引中点11.95亿美元计算，约27.8倍P/FCF，属于股数口径估算。",
+      "action": "当前不抢财报后的反弹；等经营更新验证增长能否保持及调整后利润转化。",
+      "event": "三季报已于10/29发布；下一次财报日期未确认。"
+    },
+    "ILMN": {
+      "conclusion": "当前价不建仓",
+      "result_period": "2026Q3",
+      "result_date": "2026-10-29",
+      "facts": "三季度收入+4.2%，剔除关税退款后的ROW有机增长4.7%；全年调整后EPS指引5.40–5.45。中国业务限制与关税退款使口径复杂。",
+      "valuation": "按指引中点约43.5倍调整后PE；我认为与当前收入增速相比缺乏价格余地。",
+      "action": "等更合理价格或增长加速证据；不因超卖信号买入。",
+      "event": "三季报已于10/29发布；下一次财报日期未确认。"
+    },
+    "AES": {
+      "conclusion": "从本次成长建仓名单排除",
+      "result_period": "Cash merger transaction",
+      "result_date": "2026-03-02",
+      "facts": "GIP/EQT牵头财团协议现金收购价15美元；公告预期2026年底或2027年初交割，仍有审批及交割条件。",
+      "valuation": "周五14.83至收购价毛价差1.15%，未计分红、费用、交割时长及失败风险，不是年化或无风险收益。",
+      "action": "不按普通布林回归或成长股买入；并购套利不在本次既有策略范围。",
+      "event": "公司IR页已披露股东批准消息；本次未核实全部监管审批状态或保证交割日期。"
+    },
+    "DDOG": {
+      "conclusion": "优质成长观察，财报前不买",
+      "result_period": "2026Q2",
+      "result_date": "2026-08-06",
+      "facts": "二季度收入+36%，自由现金流2.79亿美元；全年调整后EPS指引2.50–2.54。",
+      "valuation": "按现有全年指引中点约93.4倍调整后PE，增长预期要求高。",
+      "action": "11/4财报后先检查收入增速、下季展望及新增EPS指引，再重新定价；当前0股。",
+      "event": "11/4美东08:00电话会，新加坡11/4 21:00。"
+    },
+    "ZBRA": {
+      "conclusion": "财报后优先复核的第二候选",
+      "result_period": "2026Q2",
+      "result_date": "2026-08-04",
+      "facts": "二季度收入+20.4%，有机增长9.2%；调整后EPS6.35含关税回收影响，不能直接乘4；全年EPS指引20.75–21.25、FCF超过10亿美元。",
+      "valuation": "按全年指引中点约17.2倍调整后PE；工业需求、并购整合、债务和一次性关税收益需复核。",
+      "action": "11/3财报后，若未下调EPS及FCF基准且核心经营未显著恶化，再考虑1股、价格≤350、含费≤355；财报前不挂单。",
+      "event": "11/3美东08:30电话会，新加坡11/3 21:30。"
+    },
+    "BAX": {
+      "conclusion": "价值修复研究，本次不优先建仓",
+      "result_period": "2026Q3",
+      "result_date": "2026-10-29",
+      "facts": "收入+5%，调整后季度EPS0.58同比-16%，公司归因较高有效税率；Q3 FCF4.48亿美元并在去杠杆。",
+      "valuation": "全年调整后EPS2.05–2.15，对应约11.0倍；价格低但增长和质量修复仍需验证。",
+      "action": "不作为本次高成长配置；需要持续验证产品质量、去杠杆和利润恢复。",
+      "event": "三季报已于10/29发布；下一次财报日期未确认。"
+    },
+    "SOLV": {
+      "conclusion": "等财报，当前不建仓",
+      "result_period": "2026Q2",
+      "result_date": "2026-08-05",
+      "facts": "二季度有机增长9.5%含ERP切换前提前订单；全年有机增长仅2.5%–3.0%，调整后EPS7.10–7.20；半年FCF为-1.29亿美元。",
+      "valuation": "调整后PE约11.4倍，但按6月底股数和全年FCF指引中点估算P/FCF约55.3倍；低PE不能代表现金便宜。",
+      "action": "11/5财报后验证提前订单回吐、正常增长、现金转化与HIS分拆；当前0股。",
+      "event": "11/5美东盘后发布、16:30电话会，新加坡11/6 05:30。"
+    },
+    "MRVL": {
+      "conclusion": "成长逻辑成立，本次不新增",
+      "result_period": "FY2027Q2 plus 2026 Investor Day",
+      "result_date": "2026-08-27 / 2026-10-06",
+      "facts": "FY27Q2收入+37%，数据中心+46%；10/6投资者日将FY28总收入目标展示为200亿美元。该目标和更远期盈利均是公司前瞻目标。",
+      "valuation": "以Q2稀释股数近似、周五价与FY28目标收入估算约9.0倍远期市销率；不拿FY31目标EPS当现在的低PE。",
+      "action": "已有NVDA及QQQM，本次优先减少新增芯片集中；下一季核查AI订单兑现、客户集中和现金流，不按跌幅直接加第二只芯片。",
+      "event": "本次官方日历未列下一次财报，具体日期未知，不沿用第三方估算。"
+    },
+    "SHOP": {
+      "conclusion": "财报后优先观察，当前不买",
+      "result_period": "2026Q2",
+      "result_date": "2026-08-05",
+      "facts": "二季度收入+34%、FCF利润率18%；净利润含大量股权投资估值收益，不能只看表面GAAP盈利。",
+      "valuation": "按7/31公开股数及二季度FCF简单年化估算，P/FCF约77.5倍；这不是TTM或全年预测，存在季节性。",
+      "action": "11/3财报后重点看收入、毛利增速、FCF及商户信贷损失；当前0股，不赌财报。",
+      "event": "官方日历确认11/3财报会议；本次未成功读取发布时间公告，具体时刻不作已核实陈述。"
+    }
+  },
+  "sources": {
+    "FTNT": "https://investor.fortinet.com/news-releases/news-release-details/fortinet-reports-strong-third-quarter-2026-financial-results",
+    "FTNT_prior": "https://investor.fortinet.com/news-releases/news-release-details/fortinet-reports-strong-second-quarter-2026-financial-results",
+    "TWLO": "https://investors.twilio.com/news-releases/news-release-details/twilio-announces-third-quarter-2026-results",
+    "ILMN": "https://investor.illumina.com/news-releases/news-release-details/illumina-reports-financial-results-third-quarter-fiscal-year-8",
+    "AES": "https://www.aes.com/energy-insights/consortium-led-global-infrastructure-partners-and-eqt-agrees-acquire-aes",
+    "DDOG": "https://investors.datadoghq.com/news-releases/news-release-details/datadog-announces-second-quarter-2026-financial-results/",
+    "DDOG_event": "https://investors.datadoghq.com/events-and-presentations",
+    "ZBRA": "https://www.sec.gov/Archives/edgar/data/877212/000162828026052158/zbraex99120260704.htm",
+    "ZBRA_event": "https://investors.zebra.com/overview/default.aspx",
+    "BAX": "https://investor.baxter.com/investors/events-and-news/news/press-release-details/2026/Baxter-Reports-Third-Quarter-2026-Results/default.aspx",
+    "SOLV": "https://investors.solventum.com/news-events/press-releases/detail/152/solventum-reports-second-quarter-2026-financial-results",
+    "SOLV_event": "https://investors.solventum.com/",
+    "MRVL": "https://investor.marvell.com/news-events/press-releases/detail/1031/marvell-technology-inc-reports-second-quarter-of-fiscal-year-2027-financial-results",
+    "MRVL_day": "https://investor.marvell.com/_assets/_cd04b2bf10bec6a0a104a70c97eae19a/marvell/files/654831/marvell-investor-day-2026-presentaion-deck-print-version.pdf#page=34",
+    "MRVL_events": "https://investor.marvell.com/news-events/ir-calendar",
+    "SHOP": "https://www.shopify.com/investors/press-releases/shopify-delivers-big-30-growth-across-gmv-revenue-gross-profit",
+    "SHOP_event": "https://www.shopify.com/investors/events",
+    "SHOP_10q": "https://shopifyinvestors.gcs-web.com/static-files/56ccd228-a0a7-4c9d-8041-273cb0041d45"
+  },
+  "valuation_inputs": {
+    "eps_guidance": {
+      "FTNT": [
+        3.54,
+        3.58
+      ],
+      "ILMN": [
+        5.4,
+        5.45
+      ],
+      "DDOG": [
+        2.5,
+        2.54
+      ],
+      "ZBRA": [
+        20.75,
+        21.25
+      ],
+      "BAX": [
+        2.05,
+        2.15
+      ],
+      "SOLV": [
+        7.1,
+        7.2
+      ]
+    },
+    "pe_midpoints": {
+      "FTNT": 38.2247191011236,
+      "ILMN": 43.500460829493086,
+      "DDOG": 93.36111111111111,
+      "ZBRA": 17.20285714285714,
+      "BAX": 10.952380952380954,
+      "SOLV": 11.374825174825174
+    },
+    "TWLO_FY_FCF_midpoint": 1195000000.0,
+    "TWLO_diluted_weighted_shares_proxy": 161746027,
+    "TWLO_P_FCF_estimate": 27.751286958836822,
+    "SHOP_share_count_as_of_2026_07_31": 1286643932,
+    "SHOP_quarter_FCF": 654000000.0,
+    "SHOP_quarter_annualized_P_FCF_estimate": 77.45930919368503,
+    "MRVL_FY28_target_revenue": 20000000000.0,
+    "MRVL_diluted_share_proxy": 921200000.0,
+    "MRVL_P_S_target_estimate": 9.046184,
+    "SOLV_share_count_as_of_2026_06_30": 170113551,
+    "SOLV_FY_FCF_midpoint": 250000000.0,
+    "SOLV_P_FCF_estimate": 55.34134041132,
+    "AES_cash_acquisition_price": 15,
+    "AES_gross_spread_fraction": 0.011463250168577188
+  },
+  "proposed_trade_ids": [
+    "2026-11-02-FTNT-long-term-growth-starter",
+    "2026-11-02-ZBRA-post-earnings-long-term-review"
+  ],
+  "rules_modified": false,
+  "orders_submitted": false
+}

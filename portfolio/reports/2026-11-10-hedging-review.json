@@ -1,0 +1,197 @@
+{
+  "date": "2026-11-10",
+  "conclusion": "优先复核纠正超额98股并保留现金；新增Put、Call和滚仓均为0张。已有备兑Call继续与股票合并管理，不单独为锁浮盈而买平。",
+  "new_contracts_recommended": 0,
+  "execution_ready": false,
+  "existing_overlay": {
+    "symbol": "FTNT",
+    "expiry": "2026-12-18",
+    "right": "CALL",
+    "strike": 130,
+    "contracts": -1,
+    "multiplier": 100,
+    "stock_quantity": 100,
+    "net_opening_premium": 664.95398,
+    "floating_pnl": 212.40187,
+    "combined_floating_pnl": -963.8389450000001
+  },
+  "quotes": {
+    "call130": {
+      "query_started_at_utc": "2026-11-10T05:58:23.650Z",
+      "query_completed_at_utc": "2026-11-10T05:58:35.158Z",
+      "success": true,
+      "data": {
+        "last": {
+          "price": 4.22,
+          "is_close": true
+        },
+        "option-open-interest": {
+          "callInterest": 361,
+          "putInterest": 0
+        },
+        "bid-ask": {
+          "bid": 3.75,
+          "bid_size": 1915,
+          "ask": 4.7,
+          "ask_size": 532
+        }
+      }
+    },
+    "put115": {
+      "query_started_at_utc": "2026-11-10T05:57:52.829Z",
+      "query_completed_at_utc": "2026-11-10T05:58:03.689Z",
+      "success": true,
+      "data": {
+        "last": {
+          "price": 3.65,
+          "is_close": true
+        },
+        "option-open-interest": {
+          "callInterest": 0,
+          "putInterest": 323
+        },
+        "bid-ask": {
+          "bid": 3.1,
+          "bid_size": 2043,
+          "ask": 4.2,
+          "ask_size": 220
+        }
+      }
+    },
+    "put120": {
+      "query_started_at_utc": "2026-11-10T05:57:19Z",
+      "query_completed_at_utc": "2026-11-10T05:57:37.693Z",
+      "success": true,
+      "data": {
+        "last": {
+          "price": 5.7,
+          "is_close": true
+        },
+        "option-open-interest": {
+          "callInterest": 0,
+          "putInterest": 762
+        },
+        "bid-ask": {
+          "bid": 5,
+          "bid_size": 2020,
+          "ask": 6.4,
+          "ask_size": 352
+        }
+      }
+    }
+  },
+  "quotes_execution_status": "RTH closed; source market timestamps and delay flags not returned. No quote is treated as currently executable.",
+  "research_comparisons": [
+    {
+      "put_strike": 115,
+      "assumed_ask": 4.2,
+      "additional_cash": 420.0,
+      "fraction_nav": 0.02456457822911616,
+      "fraction_protected_stock": 0.034218674218430424,
+      "cumulative_net_option_credit_after_put": 244.95398,
+      "maximum_total_profit": -205.28657699999917,
+      "minimum_total_profit": -1705.2865769999992,
+      "minimum_change_from_current_marks": -741.4476319999991,
+      "expiry_scenarios": [
+        {
+          "stock": 90,
+          "pnl": -1705.2865769999992
+        },
+        {
+          "stock": 110,
+          "pnl": -1705.2865769999992
+        },
+        {
+          "stock": 122.74,
+          "pnl": -931.2865769999992
+        },
+        {
+          "stock": 130,
+          "pnl": -205.28657699999917
+        },
+        {
+          "stock": 140,
+          "pnl": -205.28657699999917
+        }
+      ]
+    },
+    {
+      "put_strike": 120,
+      "assumed_ask": 6.4,
+      "additional_cash": 640.0,
+      "fraction_nav": 0.03743173825389129,
+      "fraction_protected_stock": 0.05214274166617969,
+      "cumulative_net_option_credit_after_put": 24.95398,
+      "maximum_total_profit": -425.28657699999917,
+      "minimum_total_profit": -1425.2865769999992,
+      "minimum_change_from_current_marks": -461.4476319999991,
+      "expiry_scenarios": [
+        {
+          "stock": 90,
+          "pnl": -1425.2865769999992
+        },
+        {
+          "stock": 110,
+          "pnl": -1425.2865769999992
+        },
+        {
+          "stock": 122.74,
+          "pnl": -1151.2865769999992
+        },
+        {
+          "stock": 130,
+          "pnl": -425.28657699999917
+        },
+        {
+          "stock": 140,
+          "pnl": -425.28657699999917
+        }
+      ]
+    }
+  ],
+  "existing_expiry_scenarios": [
+    {
+      "expiry_stock_price": 90,
+      "total_pnl_from_cost": -3785.286576999999,
+      "change_from_current_marks": -2821.447631999999
+    },
+    {
+      "expiry_stock_price": 110,
+      "total_pnl_from_cost": -1785.2865769999992,
+      "change_from_current_marks": -821.4476319999991
+    },
+    {
+      "expiry_stock_price": 122.74,
+      "total_pnl_from_cost": -511.28657699999917,
+      "change_from_current_marks": 452.5523680000009
+    },
+    {
+      "expiry_stock_price": 127.85286577,
+      "total_pnl_from_cost": -2.2737367544323206e-13,
+      "change_from_current_marks": 963.8389449999999
+    },
+    {
+      "expiry_stock_price": 130,
+      "total_pnl_from_cost": 214.71342300000083,
+      "change_from_current_marks": 1178.552368000001
+    },
+    {
+      "expiry_stock_price": 140,
+      "total_pnl_from_cost": 214.71342300000083,
+      "change_from_current_marks": 1178.552368000001
+    }
+  ],
+  "put_only_115_after_call_buyback": {
+    "additional_cash_before_fees": 890,
+    "maximum_total_loss_from_original_cost_before_new_fees": -2175.286577,
+    "assumed_call_buyback_price": 4.7,
+    "assumed_put_buy_price": 4.2
+  },
+  "next_review": "11/10 22:30 UTC+8常规开盘后重取盘口与费用；FTNT新指引、11/12投资者会议、现金需求或覆盖变化立即复核；12/18到期前另核，不自动续期。",
+  "missing_evidence": [
+    "候选和期权报价在常规市场关闭时取得；期权盘口未返回行情时间戳或延迟标志，常规可执行性、深度及实际费用未完成。",
+    "FTNT实际交割清单、行权和结算细节及账户买Put权限未由独立合约资料确认；按现有成交乘数100作情景研究。",
+    "个人额外可承受亏损、Put保费预算与保本等待期限未知；不建立自动退出或续保参数。"
+  ],
+  "broker_mutations": false
+}

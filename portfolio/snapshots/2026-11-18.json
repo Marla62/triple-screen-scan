@@ -1,0 +1,333 @@
+{
+  "date": "2026-11-18",
+  "observed_at_utc": "2026-11-18T03:45:43.500Z",
+  "observation_note": "摘要/余额/逐仓约11:45新加坡时间，订单和成交约11:48；相邻接口非同步收盘估值。",
+  "summary": {
+    "currency": "USD",
+    "net_liquidation": 17249.27,
+    "equity_with_loan_value": 17676.93,
+    "buying_power": 53327.33,
+    "gross_position_value": 15267.29,
+    "total_cash_value": 3080.52,
+    "available_funds": 13331.83,
+    "initial_margin": 4345.09,
+    "maintenance_margin": 3956.48,
+    "excess_liquidity": 13842.06,
+    "dividends": 0,
+    "leverage": "0.89"
+  },
+  "balances": [
+    {
+      "currency": "BASE",
+      "cash_balance": 3080.52,
+      "settled_cash": 3080.52,
+      "net_liquidation_value": 17249.2704,
+      "stock_market_value": 14718.02,
+      "unrealized_pnl": -954.89,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    },
+    {
+      "currency": "USD",
+      "cash_balance": 3080.52,
+      "settled_cash": 3080.52,
+      "net_liquidation_value": 17249.2704,
+      "stock_market_value": 14718.02,
+      "unrealized_pnl": -954.89,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    }
+  ],
+  "positions": [
+    {
+      "contract_id": 70236214,
+      "contract_description": "FTNT",
+      "position": 100,
+      "market_price": 125.98999785,
+      "market_value": 12598.999785,
+      "currency": "USD",
+      "average_price": 134.502406,
+      "unrealized_pnl": -851.240815,
+      "daily_pnl": 148.999785,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 740967224,
+      "contract_description": "FTNT Dec18'26 130 CALL @AMEX",
+      "position": -1,
+      "market_price": 4.7922182,
+      "market_value": -479.22182,
+      "currency": "USD",
+      "average_price": 6.64954,
+      "unrealized_pnl": 185.73218,
+      "daily_pnl": -54.22182,
+      "asset_class": "OPT"
+    },
+    {
+      "contract_id": 4815747,
+      "contract_description": "NVDA",
+      "position": 3,
+      "market_price": 157.41000365,
+      "market_value": 472.23001095,
+      "currency": "USD",
+      "average_price": 210.74993333,
+      "unrealized_pnl": -160.01978905,
+      "daily_pnl": 5.8499908,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 449738108,
+      "contract_description": "QQQM",
+      "position": 1,
+      "market_price": 271.91000365,
+      "market_value": 271.91000365,
+      "currency": "USD",
+      "average_price": 297.7392,
+      "unrealized_pnl": -25.82919635,
+      "daily_pnl": 1.4899902,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 136155102,
+      "contract_description": "VOO",
+      "position": 2,
+      "market_price": 674.75,
+      "market_value": 1349.5,
+      "currency": "USD",
+      "average_price": 704.17995,
+      "unrealized_pnl": -58.8599,
+      "daily_pnl": 3.1199951,
+      "asset_class": "STK"
+    }
+  ],
+  "orders": [],
+  "saved_instruction_count": 0,
+  "query_times": {
+    "summary": {
+      "query_started_at_utc": "2026-11-18T03:45:37.291Z",
+      "received_at_utc": "2026-11-18T03:45:43.500Z"
+    },
+    "positions": {
+      "query_started_at_utc": "2026-11-18T03:45:37.291Z",
+      "received_at_utc": "2026-11-18T03:45:48.603Z"
+    },
+    "balances": {
+      "query_started_at_utc": "2026-11-18T03:45:37.291Z",
+      "received_at_utc": "2026-11-18T03:45:45.972Z"
+    },
+    "orders": {
+      "query_started_at_utc": "2026-11-18T03:47:57.438Z",
+      "received_at_utc": "2026-11-18T03:48:05.716Z"
+    },
+    "trades": {
+      "query_started_at_utc": "2026-11-18T03:47:57.438Z",
+      "received_at_utc": "2026-11-18T03:48:08.420Z"
+    },
+    "instructions": {
+      "query_started_at_utc": "2026-11-18T03:42:26.572Z",
+      "received_at_utc": "2026-11-18T03:42:36.939Z"
+    }
+  },
+  "trades_query": {
+    "period": "MONTH_TO_DATE",
+    "observed_at_utc": "2026-11-18T03:48:08.420Z",
+    "returned_count": 4,
+    "new_records_appended": 0,
+    "note": "11月4笔成交均匹配既有trade_id；FTNT股票同一成交的IBKR时间14:30:02Z与台账14:30:04Z相差2秒、部分佣金有精度差；保留原记录并披露，不重复追加。"
+  },
+  "scan": {
+    "source": "https://github.com/Marla62/triple-screen-scan/blob/a0fae1a27c83e494578aeb903c012550ec7a1eaa/output/latest.json",
+    "main_sha": "a0fae1a27c83e494578aeb903c012550ec7a1eaa",
+    "as_of": "2026-11-17",
+    "generated_at": "2026-11-18T02:54:18+00:00",
+    "strategy": "bb_revert",
+    "candidate_count": 6,
+    "candidate_tickers": [
+      "VEEV",
+      "PNW",
+      "WDAY",
+      "FITB",
+      "UNH",
+      "DHR"
+    ],
+    "market": {
+      "available": true,
+      "symbol": "SPY",
+      "date": "2026-11-17",
+      "close": 732.44,
+      "sma200": 732.34,
+      "above_sma": true
+    },
+    "health": {
+      "started_at": "2026-11-18T02:51:37+00:00",
+      "errors": [
+        "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
+        "纳斯达克 100 来源 invesco_qqq 失败: HTTPError('406 Client Error: Not Acceptable for url: https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ')",
+        "纳斯达克 100 名单全部来源失败，使用内置兜底名单",
+        "yfinance 缺 3 只，尝试 stooq 兜底",
+        "stooq EA: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=ea.us&i=d&d1=20221118 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7282180d5700>, 'Connection to stooq.com timed out. (connect timeout=20)'))\"))",
+        "stooq VYLR: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=vylr.us&i=d&d1=20221118 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72820ae00fe0>, 'Connection to stooq.com timed out. (connect timeout=20)'))\"))",
+        "stooq WBD: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=wbd.us&i=d&d1=20221118 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72821818b5c0>, 'Connection to stooq.com timed out. (connect timeout=20)'))\"))"
+      ],
+      "missing": [
+        "EA",
+        "VYLR",
+        "WBD"
+      ],
+      "strategy": "bb_revert",
+      "mode": "daily",
+      "sp500_count": 503,
+      "ndx_wikipedia_bytes": 228170,
+      "ndx_wikipedia_tables": [
+        "11x2:0|1",
+        "2x3:Category|All-Time Hig|All-Time Hig",
+        "41x4:Year|Closing leve|Change in In|Change in In",
+        "31x3:Milestone (c|Date of Reco|Trading Days",
+        "3x3:Milestone (c|Date of Reco|Trading Days",
+        "1x2:vteList of N|vteList of N",
+        "4x3:vteNasdaq, I|vteNasdaq, I|vteNasdaq, I",
+        "34x2:vteStock mar|vteStock mar",
+        "2x2:0|1",
+        "4x2:0|1",
+        "5x2:0|1",
+        "5x2:0|1"
+      ],
+      "ndx_source": "fallback",
+      "ndx_count": 100,
+      "universe_size": 518,
+      "market_source": "SPY",
+      "priced": 515,
+      "as_of": "2026-11-17",
+      "elapsed_sec": 160.8
+    }
+  },
+  "scan_main_sha_observed": "a0fae1a27c83e494578aeb903c012550ec7a1eaa",
+  "performance": {
+    "method": "TWR",
+    "source_last_successful_update": "2026-11-18 03:41:34",
+    "observation": "2026-11-18T03:41:34.668Z",
+    "period_summaries": {
+      "1D": {
+        "last_date": "20261117",
+        "last_return_pct": 0.967713,
+        "last_nav": 17249.27043
+      },
+      "7D": {
+        "last_date": "20261117",
+        "last_return_pct": 0.594404,
+        "last_nav": 17249.27043
+      },
+      "MTD": {
+        "last_date": "20261117",
+        "last_return_pct": -4.770993,
+        "last_nav": 17249.27043
+      },
+      "1M": {
+        "last_date": "20261117",
+        "last_return_pct": -4.775235,
+        "last_nav": 17249.27043
+      }
+    },
+    "peak_1m_date": "20261027",
+    "drawdown_since_1m_peak_pct": -5.052160817238827,
+    "max_drawdown_1m_pct": -7.6446186288608775,
+    "raw_1m": {
+      "start_date": "20261016",
+      "start_nav": 18114.269359461097,
+      "cps": [
+        0.0003088,
+        -2.593e-05,
+        0.0009661,
+        0.00031192,
+        0.00158881,
+        0.00269236,
+        0.00291661,
+        0.00276761,
+        0.00220451,
+        -4.454e-05,
+        -0.04690542,
+        -0.03564689,
+        -0.02791541,
+        -0.07234172,
+        -0.07375254,
+        -0.05682555,
+        -0.0533791,
+        -0.03690811,
+        -0.03373873,
+        -0.0413471,
+        -0.05687905,
+        -0.04775235
+      ],
+      "nav": [
+        18119.8630314611,
+        18113.799571464402,
+        18131.7695714546,
+        18119.9195713992,
+        18143.049571431802,
+        18163.039571448102,
+        18167.101656444804,
+        18164.402535448102,
+        18154.2025354513,
+        18113.462535444804,
+        17264.6120184546,
+        17468.5520184546,
+        17608.602018448102,
+        16803.8520184253,
+        16778.295998415502,
+        17084.9159984285,
+        17147.3459984481,
+        17445.7059984448,
+        17503.1168384448,
+        17365.2968384481,
+        17083.9468384513,
+        17249.27043
+      ],
+      "dates": [
+        "20261019",
+        "20261020",
+        "20261021",
+        "20261022",
+        "20261023",
+        "20261026",
+        "20261027",
+        "20261028",
+        "20261029",
+        "20261030",
+        "20261102",
+        "20261103",
+        "20261104",
+        "20261105",
+        "20261106",
+        "20261109",
+        "20261110",
+        "20261111",
+        "20261112",
+        "20261113",
+        "20261116",
+        "20261117"
+      ],
+      "frequency": "D"
+    },
+    "annual_return_verified": false,
+    "independent_cashflow_reconciliation_completed": false,
+    "annual_anomaly": {
+      "before": 0.13099174,
+      "after": -0.94536899
+    }
+  },
+  "reconciliation": {
+    "nav_minus_cash_and_position_values": -44.667979599998944,
+    "reconciled": false,
+    "notes": [
+      "摘要净值－现金－逐仓净市值＝-44.67美元，复查仍未核平；接口时间或估值口径可能不同，原因未知。",
+      "11月4笔成交均匹配既有trade_id；FTNT股票同一成交的IBKR时间14:30:02Z与台账14:30:04Z相差2秒、部分佣金有精度差；保留原记录并披露，不重复追加。"
+    ]
+  },
+  "broker_mutations": {
+    "orders_submitted": false,
+    "orders_modified_or_cancelled": false,
+    "instructions_created": false,
+    "alerts_created": false
+  },
+  "report_completeness": "candidate_evidence_recorded_execution_partial"
+}

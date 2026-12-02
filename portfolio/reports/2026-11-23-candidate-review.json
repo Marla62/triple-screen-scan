@@ -1,0 +1,1459 @@
+{
+  "scan_as_of": "2026-11-20",
+  "main_sha": "6979be902e1dab35b3956a08b7ab210d57a83d55",
+  "date": "2026-11-23",
+  "quote_session": "outside_regular_hours",
+  "candidates": [
+    {
+      "symbol": "EMR",
+      "close": 150.93,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 18982000000,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-11-09",
+        "prior": 18016000000
+      },
+      "operating_cash_flow": {
+        "val": 3978000000,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-11-09",
+        "prior": 3098000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 4.79,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-11-09",
+        "prior": 4
+      },
+      "price_to_last_fiscal_eps": 31.50939457202505,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm",
+      "recent_8k": [
+        "2026-11-13",
+        "8.01,9.01",
+        "https://www.sec.gov/Archives/edgar/data/32604/000114036126043782/ef20085543_8k.htm"
+      ],
+      "ir_source": "https://ir.emerson.com/sec-filings/all-sec-filings/content/0000032604-26-000054/emr-20260930.htm",
+      "outside_rth_quote": {
+        "last": {
+          "price": 154.03,
+          "ts": 1795401187,
+          "halted": false,
+          "is_close": false
+        },
+        "avg-90d-usd-volume": {
+          "volume": 409976410
+        },
+        "bid-ask": {
+          "bid": 147,
+          "bid_size": 460,
+          "ask": 158.48,
+          "ask_size": 433
+        }
+      },
+      "conclusion": "等待订单增长兑现。公司预计 2027 财年自由现金流 38–39 亿美元，等首季订单和现金转换率再评估工业自动化敞口。"
+    },
+    {
+      "symbol": "PYPL",
+      "close": 53.29,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 8584000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "Revenues",
+        "filed": "2026-10-27",
+        "prior": 8417000000
+      },
+      "operating_cash_flow": {
+        "val": 4709000000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-27",
+        "prior": 4032000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 5.41,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-03",
+        "prior": 3.99
+      },
+      "price_to_last_fiscal_eps": 9.850277264325323,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000088/pypl-20260930.htm",
+      "recent_8k": [
+        "2026-11-20",
+        "5.02,7.01,9.01",
+        "https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/d196713d8k.htm"
+      ],
+      "ir_source": "https://newsroom.paypal-corp.com/2026-10-27-PayPal-Reports-Third-Quarter-2026-Results",
+      "outside_rth_quote": {
+        "last": {
+          "price": 53.88,
+          "ts": 1795397464,
+          "halted": false,
+          "is_close": false
+        },
+        "avg-90d-usd-volume": {
+          "volume": 635521832
+        },
+        "bid-ask": {
+          "bid": 53.4,
+          "bid_size": 149,
+          "ask": 54.06,
+          "ask_size": 101
+        }
+      },
+      "conclusion": "等待经营改善。估值较低，但本季营收增长缓慢，11/20 公布 CFO 交接。下次财报核对品牌结账增速和交易利润。"
+    },
+    {
+      "symbol": "SWKS",
+      "close": 73.91,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 3959600000,
+        "start": "2025-10-04",
+        "end": "2026-10-02",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-11-10",
+        "prior": 4086900000
+      },
+      "operating_cash_flow": {
+        "val": 549900000,
+        "start": "2025-10-04",
+        "end": "2026-10-02",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-11-10",
+        "prior": 1300800000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 1.14,
+        "start": "2025-10-04",
+        "end": "2026-10-02",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-11-10",
+        "prior": 3.08
+      },
+      "price_to_last_fiscal_eps": 64.83333333333334,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+      "recent_8k": [
+        "2026-11-03",
+        "2.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/4127/000000412726000052/swks-20261103.htm"
+      ],
+      "ir_source": "https://skyworks.gcs-web.com/news-releases/news-release-details/skyworks-begins-new-chapter-following-qorvo-combination-reports",
+      "outside_rth_quote": {
+        "last": {
+          "price": 73.91,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 467242265
+        },
+        "bid-ask": {
+          "bid": 70.46000000000001,
+          "bid_size": 183,
+          "ask": 81.12,
+          "ask_size": 246
+        }
+      },
+      "conclusion": "等待首个合并季。与 Qorvo 完成合并，历史每股利润和当前股本的可比性较弱，且与 NVDA 同属半导体。先看整合现金流及净负债。"
+    },
+    {
+      "symbol": "HAS",
+      "close": 112.41,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 1595300000,
+        "start": "2026-06-29",
+        "end": "2026-09-27",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-10-29",
+        "prior": 1387500000
+      },
+      "operating_cash_flow": {
+        "val": 907300000,
+        "start": "2025-12-29",
+        "end": "2026-09-27",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-29",
+        "prior": 490000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": -2.3,
+        "start": "2024-12-30",
+        "end": "2025-12-28",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-25",
+        "prior": 2.75
+      },
+      "price_to_last_fiscal_eps": null,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000065/has-20260927.htm",
+      "recent_8k": [
+        "2026-10-27",
+        "8.01,9.01",
+        "https://www.sec.gov/Archives/edgar/data/46080/000004608026000062/has-20261027.htm"
+      ],
+      "ir_source": "https://investor.hasbro.com/news-releases/news-release-details/hasbro-reports-third-quarter-2026-financial-results",
+      "outside_rth_quote": {
+        "last": {
+          "price": 112.41,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 223030215
+        },
+        "bid-ask": {
+          "bid": 109.75,
+          "bid_size": 122,
+          "ask": 115.82000000000001,
+          "ask_size": 370
+        }
+      },
+      "conclusion": "等待盈利恢复。公司已上调全年展望，但上财年 GAAP 每股亏损。等假日季验证游戏业务、玩具利润与现金流。"
+    },
+    {
+      "symbol": "PKG",
+      "close": 234.18,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 2601700000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-11-05",
+        "prior": 2313400000
+      },
+      "operating_cash_flow": {
+        "val": 1176900000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-11-05",
+        "prior": 1110900000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 8.58,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-26",
+        "prior": 8.93
+      },
+      "price_to_last_fiscal_eps": 27.293706293706293,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/75677/000119312526449161/pkg-20260930.htm",
+      "recent_8k": [
+        "2026-10-22",
+        "2.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/75677/000119312526428056/pkg-20261021.htm"
+      ],
+      "ir_source": "https://ir.packagingcorp.com/node/18286",
+      "outside_rth_quote": {
+        "last": {
+          "price": 234.18,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 151734584
+        },
+        "bid-ask": {
+          "bid": 214.5,
+          "bid_size": 105,
+          "ask": 280.75,
+          "ask_size": 110
+        }
+      },
+      "conclusion": "等待箱板纸周期验证。Q3 瓦楞产品日均出货同比增 10.6%，Q4 日均出货预期接近去年同期。下季看单价和利润率能否维持。"
+    },
+    {
+      "symbol": "MET",
+      "close": 95.67,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 20522000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "Consolidated total revenues, SEC R4",
+        "filed": "2026-11-06",
+        "prior": 17361000000
+      },
+      "operating_cash_flow": {
+        "val": 6915000000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-11-06",
+        "prior": 10016000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 4.71,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-19",
+        "prior": 5.94
+      },
+      "price_to_last_fiscal_eps": 20.312101910828027,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000062/met-20260930.htm",
+      "recent_8k": [
+        "2026-11-16",
+        "8.01,9.01",
+        "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000064/met-20261116.htm"
+      ],
+      "ir_source": "https://www.metlife.com/about-us/newsroom/2026/november/metlife-announces-third-quarter-2026-results/",
+      "outside_rth_quote": {
+        "last": {
+          "price": 95.67,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 302569380
+        },
+        "bid-ask": {
+          "bid": 89.91,
+          "bid_size": 135,
+          "ask": 104.32000000000001,
+          "ask_size": 259
+        }
+      },
+      "conclusion": "暂不作高成长配置。季度保费、收费及其他收入增 12%，但保险利润对投资收益敏感。下季用账面价值、承保利润和资本回报复核。"
+    },
+    {
+      "symbol": "IEX",
+      "close": 219.64,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 951700000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-10-28",
+        "prior": 878700000
+      },
+      "operating_cash_flow": {
+        "val": 543200000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-28",
+        "prior": 470900000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 6.41,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-19",
+        "prior": 6.64
+      },
+      "price_to_last_fiscal_eps": 34.26521060842433,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000029/iex-20260930.htm",
+      "recent_8k": [
+        "2026-10-28",
+        "2.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/832101/000083210126000026/iex-20261028.htm"
+      ],
+      "ir_source": "https://investors.idexcorp.com/news/news-details/2026/IDEX-Reports-Record-Third-Quarter-Results/default.aspx",
+      "outside_rth_quote": {
+        "last": {
+          "price": 219.64000000000001,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 147731181
+        },
+        "bid-ask": {
+          "bid": 201.08,
+          "bid_size": 105,
+          "ask": 251.87,
+          "ask_size": 105
+        }
+      },
+      "conclusion": "等待有机订单与利润增速。季度收入上升，但现价对应上年盈利的倍数较高，先检验全年指引兑现及收购贡献。"
+    },
+    {
+      "symbol": "APD",
+      "close": 297.09,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 12990900000,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "tag": "Revenues",
+        "filed": "2026-11-19",
+        "prior": 12037300000
+      },
+      "operating_cash_flow": {
+        "val": 4680700000,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-11-19",
+        "prior": 3256800000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 2.39,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-11-19",
+        "prior": -1.77
+      },
+      "price_to_last_fiscal_eps": 124.30543933054392,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/2969/000000296926000050/apd-20260930.htm",
+      "recent_8k": [
+        "2026-11-18",
+        "8.01,9.01",
+        "https://www.sec.gov/Archives/edgar/data/2969/000119312526467126/d136262d8k.htm"
+      ],
+      "ir_source": "https://investors.airproducts.com/news-releases/news-release-details/air-products-reports-fiscal-2026-full-year-and-fourth-quarter",
+      "outside_rth_quote": {
+        "last": {
+          "price": 297.09000000000003,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 317513151
+        },
+        "bid-ask": {
+          "bid": 276.43,
+          "bid_size": 62,
+          "ask": 327.1,
+          "ask_size": 66
+        }
+      },
+      "conclusion": "等待项目和资本开支兑现。FY26 GAAP EPS 2.39、调整后 13.45，利润口径差异大。下次业绩对照项目减值及自由现金流。"
+    },
+    {
+      "symbol": "VEEV",
+      "close": 266.22,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 927963000,
+        "start": "2026-05-01",
+        "end": "2026-07-31",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-08-27",
+        "prior": 789081000
+      },
+      "operating_cash_flow": {
+        "val": 1365825000,
+        "start": "2026-02-01",
+        "end": "2026-07-31",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-08-27",
+        "prior": 1115591000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 5.44,
+        "start": "2025-02-01",
+        "end": "2026-01-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-03-20",
+        "prior": 4.32
+      },
+      "price_to_last_fiscal_eps": 48.9375,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000036/veev-20260731.htm",
+      "recent_8k": [
+        "2026-11-06",
+        "2.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000039/veev-20261105.htm"
+      ],
+      "ir_source": "https://ir.veeva.com/news/news-details/2026/Veeva-to-Release-Fiscal-2027-Third-Quarter-Results-on-December-3-2026/default.aspx",
+      "outside_rth_quote": {
+        "last": {
+          "price": 266.22,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 435947764
+        },
+        "bid-ask": {
+          "bid": 262,
+          "bid_size": 425,
+          "ask": 287.87,
+          "ask_size": 95
+        }
+      },
+      "conclusion": "优先观察，今天 0 股。公司 11/5 表示预计达到或超过先前指引，12/3 盘后披露正式业绩。复核订阅、账单增长及现金流能否支撑估值。"
+    },
+    {
+      "symbol": "DHR",
+      "close": 220.36,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 6554000000,
+        "start": "2026-06-27",
+        "end": "2026-09-25",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-10-21",
+        "prior": 6053000000
+      },
+      "operating_cash_flow": {
+        "val": 4742000000,
+        "start": "2026-01-01",
+        "end": "2026-09-25",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-21",
+        "prior": 4299000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 5.05,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-24",
+        "prior": 5.29
+      },
+      "price_to_last_fiscal_eps": 43.63564356435644,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000199/dhr-20260925.htm",
+      "recent_8k": [
+        "2026-10-21",
+        "2.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021.htm"
+      ],
+      "ir_source": "https://investors.danaher.com/2026-10-21-Danaher-Reports-Third-Quarter-2026-Results",
+      "outside_rth_quote": {
+        "last": {
+          "price": 220.36,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 878516045
+        },
+        "bid-ask": {
+          "bid": 210,
+          "bid_size": 121,
+          "ask": 237,
+          "ask_size": 129
+        }
+      },
+      "conclusion": "等待核心销售恢复。生命科学工具与 WAT、TMO 共享客户预算，待下季拆分有机增长、并购贡献和利润率后再择一比较。"
+    },
+    {
+      "symbol": "MSFT",
+      "close": 484.52,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 92279000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-10-28",
+        "prior": 77673000000
+      },
+      "operating_cash_flow": {
+        "val": 58000000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-28",
+        "prior": 45057000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 17.95,
+        "start": "2025-07-01",
+        "end": "2026-06-30",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-07-29",
+        "prior": 13.64
+      },
+      "price_to_last_fiscal_eps": 26.992757660167133,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "recent_8k": [
+        "2026-11-05",
+        "5.02",
+        "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm"
+      ],
+      "ir_source": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/",
+      "outside_rth_quote": {
+        "last": {
+          "price": 498,
+          "ts": 1795404668,
+          "halted": false,
+          "is_close": false
+        },
+        "avg-90d-usd-volume": {
+          "volume": 11878598784
+        },
+        "bid-ask": {
+          "bid": 497.25,
+          "bid_size": 122,
+          "ask": 498.45,
+          "ask_size": 227
+        }
+      },
+      "conclusion": "长期观察。季度收入及经营现金流均增长，但与 NVDA、QQQM 的 AI 和云计算敞口重叠。集中度回落后，先核对资本开支后的现金流与估值。"
+    },
+    {
+      "symbol": "HST",
+      "close": 24.1,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 1347000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-11-06",
+        "prior": 1331000000
+      },
+      "operating_cash_flow": {
+        "val": 1190000000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-11-06",
+        "prior": 967000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 1.1,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-25",
+        "prior": 0.99
+      },
+      "price_to_last_fiscal_eps": 21.90909090909091,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/1070750/000107075026000156/hst-20260930.htm",
+      "recent_8k": [
+        "2026-11-12",
+        "1.01,8.01,9.01",
+        "https://www.sec.gov/Archives/edgar/data/1070750/000162828026073508/hst-20261112.htm"
+      ],
+      "ir_source": "https://www.hosthotels.com/Press-Releases/2026/PressRelease_28516",
+      "outside_rth_quote": {
+        "last": {
+          "price": 24.1,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 202264266
+        },
+        "bid-ask": {
+          "bid": 22.5,
+          "bid_size": 168,
+          "ask": 26.14,
+          "ask_size": 185
+        }
+      },
+      "conclusion": "暂不作高成长配置。全年可比酒店每间可售客房收入增速指引约 6.75%。物业折旧影响每股盈利，待核对全年调整后 FFO 和维护资本开支。"
+    },
+    {
+      "symbol": "IQV",
+      "close": 245.82,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 4428000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-10-27",
+        "prior": 4100000000
+      },
+      "operating_cash_flow": {
+        "val": 2001000000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-27",
+        "prior": 1919000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 7.84,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-17",
+        "prior": 7.49
+      },
+      "price_to_last_fiscal_eps": 31.354591836734695,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/1478242/000162828026067646/iqv-20260930.htm",
+      "recent_8k": [
+        "2026-10-27",
+        "2.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/1478242/000162828026067406/iqv-20261027.htm"
+      ],
+      "ir_source": "https://ir.iqvia.com/press-releases/press-release-details/2026/IQVIA-Reports-Third-Quarter-2026-Results/default.aspx",
+      "outside_rth_quote": {
+        "last": {
+          "price": 245.82,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 357057002
+        },
+        "bid-ask": {
+          "bid": 239,
+          "bid_size": 85,
+          "ask": 284.56,
+          "ask_size": 92
+        }
+      },
+      "conclusion": "等待订单转为收入。公司复查不活跃试验后调减订单储备约 21 亿美元。下季看净新增订单、取消项目及回款。"
+    },
+    {
+      "symbol": "EL",
+      "close": 99.46,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 3715000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-11-02",
+        "prior": 3481000000
+      },
+      "operating_cash_flow": {
+        "val": -166000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-11-02",
+        "prior": -340000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 0.5,
+        "start": "2025-07-01",
+        "end": "2026-06-30",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-08-19",
+        "prior": -3.15
+      },
+      "price_to_last_fiscal_eps": 198.92,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000060/el-20260930.htm",
+      "recent_8k": [
+        "2026-11-20",
+        "5.07,9.01",
+        "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000069/el-20261117.htm"
+      ],
+      "ir_source": "https://www.elcompanies.com/en/news-and-media/newsroom/press-releases/2026/11-02-2026-110046663",
+      "outside_rth_quote": {
+        "last": {
+          "price": 99.46000000000001,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 333562228
+        },
+        "bid-ask": {
+          "bid": 100.38,
+          "bid_size": 150,
+          "ask": 104.39,
+          "ask_size": 432
+        }
+      },
+      "conclusion": "等待现金流转正。公司上调 FY27 展望，但季内经营现金流仍为负，低盈利基数使静态市盈率失真。看假日季毛利和现金转换。"
+    },
+    {
+      "symbol": "NDSN",
+      "close": 307.22,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 817667000,
+        "start": "2026-05-01",
+        "end": "2026-07-31",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-08-20",
+        "prior": 741509000
+      },
+      "operating_cash_flow": {
+        "val": 570473000,
+        "start": "2025-11-01",
+        "end": "2026-07-31",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-08-20",
+        "prior": 516264000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 8.51,
+        "start": "2024-11-01",
+        "end": "2025-10-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2025-12-17",
+        "prior": 8.11
+      },
+      "price_to_last_fiscal_eps": 36.10105757931845,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000054/ndsn-20260731.htm",
+      "recent_8k": [
+        "2026-10-23",
+        "7.01,8.01,9.01",
+        "https://www.sec.gov/Archives/edgar/data/72331/000007233126000063/ndsn-20261023.htm"
+      ],
+      "ir_source": "https://www.nordson.com/en/About-Us/Newsroom/Corporate-News/Nordson-Corporation-Announces-Earnings-Release-and-Webcast-for-Fourth-Quarter-Fiscal-Year-2026",
+      "outside_rth_quote": {
+        "last": {
+          "price": 307.22,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 106712252
+        },
+        "bid-ask": {
+          "bid": 288.02,
+          "bid_size": 43,
+          "ask": 361.83,
+          "ask_size": 44
+        }
+      },
+      "conclusion": "等待 12/15 盘后全年财报，12/16 电话会。重点核对订单、现金转换与 FY27 指引，再评估自动化行业估值。"
+    },
+    {
+      "symbol": "UNP",
+      "close": 287.29,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 7197000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-10-22",
+        "prior": 6244000000
+      },
+      "operating_cash_flow": {
+        "val": 8302000000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-22",
+        "prior": 7065000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 11.98,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-06",
+        "prior": 11.09
+      },
+      "price_to_last_fiscal_eps": 23.980801335559267,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000321/unp-20260930.htm",
+      "recent_8k": [
+        "2026-10-22",
+        "2.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/100885/000010088526000319/unp-20261022.htm"
+      ],
+      "ir_source": "https://www.up.com/announcements/customer-news/2026/CN2026-23",
+      "outside_rth_quote": {
+        "last": {
+          "price": 287.29,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 746954596
+        },
+        "bid-ask": {
+          "bid": 270,
+          "bid_size": 75,
+          "ask": 312.19,
+          "ask_size": 69
+        }
+      },
+      "conclusion": "等待监管进展。与 Norfolk Southern 的拟议合并仍需审查，Q3 稀释 EPS 同比增 16%。复核监管决定及独立经营成本，再与 CSX 比较。"
+    },
+    {
+      "symbol": "CSX",
+      "close": 49.1,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 4017000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-10-21",
+        "prior": 3587000000
+      },
+      "operating_cash_flow": {
+        "val": 4216000000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-21",
+        "prior": 3227000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 1.54,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-12",
+        "prior": 1.79
+      },
+      "price_to_last_fiscal_eps": 31.883116883116884,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000040/csx-20260930.htm",
+      "recent_8k": [
+        "2026-11-17",
+        "1.01,1.02,2.03,9.01",
+        "https://www.sec.gov/Archives/edgar/data/277948/000095010326017684/dp257074_8k.htm"
+      ],
+      "ir_source": "https://investors.csx.com/news-and-events/news/",
+      "outside_rth_quote": {
+        "last": {
+          "price": 49.660000000000004,
+          "ts": 1795401096,
+          "halted": false,
+          "is_close": false
+        },
+        "avg-90d-usd-volume": {
+          "volume": 534992293
+        },
+        "bid-ask": {
+          "bid": 49.370000000000005,
+          "bid_size": 104,
+          "ask": 50.120000000000005,
+          "ask_size": 105
+        }
+      },
+      "conclusion": "等待运输量和融资成本核对。11/17 披露涉及借款或信用安排的 8-K。与 UNP 行业敞口重复，待新运量、定价数据再评估。"
+    },
+    {
+      "symbol": "MRK",
+      "close": 133.72,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 18085000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "Revenues",
+        "filed": "2026-11-04",
+        "prior": 17276000000
+      },
+      "operating_cash_flow": {
+        "val": 15846000000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-11-04",
+        "prior": 13615000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 7.28,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-24",
+        "prior": 6.74
+      },
+      "price_to_last_fiscal_eps": 18.36813186813187,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000248/mrk-20260930.htm",
+      "recent_8k": [
+        "2026-11-18",
+        "5.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/310158/000031015826000255/mrk-20261116.htm"
+      ],
+      "ir_source": "https://www.merck.com/news/merck-co-inc-rahway-n-j-usa-announces-third-quarter-2026-financial-results-highlights-multiple-milestones-advancing-broad-diverse-pipeline/",
+      "outside_rth_quote": {
+        "last": {
+          "price": 133.4,
+          "ts": 1795395696,
+          "halted": false,
+          "is_close": false
+        },
+        "avg-90d-usd-volume": {
+          "volume": 1309246102
+        },
+        "bid-ask": {
+          "bid": 131.31,
+          "bid_size": 150,
+          "ask": 135.55,
+          "ask_size": 148
+        }
+      },
+      "conclusion": "等待产品集中度改善。KEYTRUDA 系列本季销售约 86 亿美元，占总销售近半；下一季看新产品和管线能否降低对单一系列的依赖。"
+    },
+    {
+      "symbol": "PFE",
+      "close": 27.4,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 16583000000,
+        "start": "2026-06-29",
+        "end": "2026-09-27",
+        "tag": "Revenues",
+        "filed": "2026-11-03",
+        "prior": 16654000000
+      },
+      "operating_cash_flow": {
+        "val": 8825000000,
+        "start": "2026-01-01",
+        "end": "2026-09-27",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-11-03",
+        "prior": 6356000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 1.36,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-26",
+        "prior": 1.41
+      },
+      "price_to_last_fiscal_eps": 20.14705882352941,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm",
+      "recent_8k": [
+        "2026-11-03",
+        "5.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/78003/000007800326000132/pfe-20261030.htm"
+      ],
+      "ir_source": "https://www.pfizer.com/print/pdf/node/563670",
+      "outside_rth_quote": {
+        "last": {
+          "price": 27.560000000000002,
+          "ts": 1795402805,
+          "halted": false,
+          "is_close": false
+        },
+        "avg-90d-usd-volume": {
+          "volume": 923766810
+        },
+        "bid-ask": {
+          "bid": 27.54,
+          "bid_size": 100,
+          "ask": 27.560000000000002,
+          "ask_size": 1620
+        }
+      },
+      "conclusion": "暂缓。公司上调全年收入至 620–640 亿美元，Q3 实际营收仍略降。待核心产品和现金流兑现，再评估能否承担长期成长配置。"
+    },
+    {
+      "symbol": "BLK",
+      "close": 1101.72,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 7752000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-11-04",
+        "prior": 6509000000
+      },
+      "operating_cash_flow": {
+        "val": 2953000000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-11-04",
+        "prior": 1650000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 35.31,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-25",
+        "prior": 42.01
+      },
+      "price_to_last_fiscal_eps": 31.201359388275275,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526447043/blk-20260930.htm",
+      "recent_8k": [
+        "2026-10-14",
+        "2.02,7.01,9.01",
+        "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-20261014.htm"
+      ],
+      "ir_source": "https://ir.blackrock.com/news-and-events/press-releases/default.aspx",
+      "outside_rth_quote": {
+        "last": {
+          "price": 1126.51,
+          "ts": 1795399660,
+          "halted": false,
+          "is_close": false
+        },
+        "avg-90d-usd-volume": {
+          "volume": 714146514
+        },
+        "bid-ask": {
+          "bid": 1121,
+          "bid_size": 14,
+          "ask": 1130,
+          "ask_size": 69
+        }
+      },
+      "conclusion": "本次不适合整股首仓。收盘 1,101.72 美元，超过单票首仓预算 833.36 美元。11/18 公布拟收购巴西资管业务，后续看净流入及整合。"
+    },
+    {
+      "symbol": "AMGN",
+      "close": 435.64,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 10365000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-11-04",
+        "prior": 9557000000
+      },
+      "operating_cash_flow": {
+        "val": 10432000000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-11-04",
+        "prior": 8355000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 14.23,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-13",
+        "prior": 7.56
+      },
+      "price_to_last_fiscal_eps": 30.614195361911452,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm",
+      "recent_8k": [
+        "2026-11-03",
+        "2.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20261103.htm"
+      ],
+      "ir_source": "https://investors.amgen.com/news-releases/news-release-details/amgen-reports-third-quarter-2026-financial-results",
+      "outside_rth_quote": {
+        "last": {
+          "price": 442.11,
+          "ts": 1795403640,
+          "halted": false,
+          "is_close": false
+        },
+        "avg-90d-usd-volume": {
+          "volume": 1245825264
+        },
+        "bid-ask": {
+          "bid": 428,
+          "bid_size": 208,
+          "ask": 446.3,
+          "ask_size": 89
+        }
+      },
+      "conclusion": "等待产品组合验证。全年营收指引 389–397 亿美元，下一季复核核心药物销量、药价和降债速度，再与 MRK、PFE 比较。"
+    },
+    {
+      "symbol": "PM",
+      "close": 184.09,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 11438000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-10-23",
+        "prior": 10845000000
+      },
+      "operating_cash_flow": {
+        "val": 10445000000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-23",
+        "prior": 7524000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 7.26,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-06",
+        "prior": 4.52
+      },
+      "price_to_last_fiscal_eps": 25.356749311294767,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066976/pm-20260930.htm",
+      "recent_8k": [
+        "2026-10-21",
+        "2.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/pm-20261021.htm"
+      ],
+      "ir_source": "https://www.pmi.com/investor-relations/press-releases-and-events/press-releases-overview/press-release-details?newsId=30486",
+      "outside_rth_quote": {
+        "last": {
+          "price": 184.35,
+          "ts": 1795400611,
+          "halted": false,
+          "is_close": false
+        },
+        "avg-90d-usd-volume": {
+          "volume": 877805044
+        },
+        "bid-ask": {
+          "bid": 183.1,
+          "bid_size": 140,
+          "ask": 188.34,
+          "ask_size": 254
+        }
+      },
+      "conclusion": "暂不作高成长配置。公司仅因汇率调整全年调整后 EPS 展望，继续看无烟产品数量增长与监管对利润的影响。"
+    },
+    {
+      "symbol": "WAT",
+      "close": 440.45,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 1767000000,
+        "start": "2026-07-05",
+        "end": "2026-10-03",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-11-10",
+        "prior": 800000000
+      },
+      "operating_cash_flow": {
+        "val": 315000000,
+        "start": "2026-01-01",
+        "end": "2026-10-03",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-11-10",
+        "prior": 488000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 10.76,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-23",
+        "prior": 10.71
+      },
+      "price_to_last_fiscal_eps": 40.93401486988848,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/1000697/000119312526455594/d56471d10q.htm",
+      "recent_8k": [
+        "2026-11-03",
+        "2.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/1000697/000119312526444400/d22941d8k.htm"
+      ],
+      "ir_source": "https://s205.q4cdn.com/962852172/files/doc_news/Waters-Corporation-NYSE-WAT-Reports-Third-Quarter-2026-Financial-Results-2026.pdf",
+      "outside_rth_quote": {
+        "last": {
+          "price": 440.45,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 364108132
+        },
+        "bid-ask": {
+          "bid": 403.13,
+          "bid_size": 66,
+          "ask": 479,
+          "ask_size": 66
+        }
+      },
+      "conclusion": "等待并购后可比业绩。并表后报告收入显著上升，同期经营现金流下降；跟踪有机增长、整合费用和偿债进度，再与 DHR、TMO 比较。"
+    },
+    {
+      "symbol": "GDDY",
+      "close": 99.53,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 1341800000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-10-30",
+        "prior": 1265300000
+      },
+      "operating_cash_flow": {
+        "val": 1401700000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-30",
+        "prior": 1228800000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 6.22,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-25",
+        "prior": 6.45
+      },
+      "price_to_last_fiscal_eps": 16.0016077170418,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/1609711/000160971126000120/gddy-20260930.htm",
+      "recent_8k": [
+        "2026-10-29",
+        "2.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/1609711/000160971126000117/gddy-20261029.htm"
+      ],
+      "ir_source": "https://s23.q4cdn.com/406380394/files/content_files/GDDY-Q3-2026-Earnings-Prepared-Remarks.pdf",
+      "outside_rth_quote": {
+        "last": {
+          "price": 99.53,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 194585327
+        },
+        "bid-ask": {
+          "bid": 90.69,
+          "bid_size": 127,
+          "ask": 117.03,
+          "ask_size": 123
+        }
+      },
+      "conclusion": "等待 12/1 投资者活动。11/19 的 4 股、98 美元 DAY 方案已过期，本次收盘 99.53 美元。重核现金流目标、股权激励与债务后再估值。"
+    },
+    {
+      "symbol": "EBAY",
+      "close": 115.59,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 3206000000,
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-10-29",
+        "prior": 2820000000
+      },
+      "operating_cash_flow": {
+        "val": 2367000000,
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-29",
+        "prior": 1277000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 4.34,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-19",
+        "prior": 3.94
+      },
+      "price_to_last_fiscal_eps": 26.633640552995395,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000212/ebay-20260930.htm",
+      "recent_8k": [
+        "2026-10-28",
+        "2.02,9.01",
+        "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000209/ebay-20261028.htm"
+      ],
+      "ir_source": "https://investors.ebayinc.com/investor-news/press-release-details/2026/eBay-Inc--Reports-Third-Quarter-2026-Results/default.aspx",
+      "outside_rth_quote": {
+        "last": {
+          "price": 115.59,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 504049251
+        },
+        "bid-ask": {
+          "bid": 109.17,
+          "bid_size": 197,
+          "ask": 125.34,
+          "ask_size": 184
+        }
+      },
+      "conclusion": "等待假日季。季度平台成交总额和收入增长，下一季核对利润率、广告变现和经营现金流，避免与 PYPL 重复押注线上消费。"
+    },
+    {
+      "symbol": "ACN",
+      "close": 221.17,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 74183445000,
+        "start": "2025-09-01",
+        "end": "2026-08-31",
+        "tag": "Revenues",
+        "filed": "2026-10-16",
+        "prior": 69672977000
+      },
+      "operating_cash_flow": {
+        "val": 12363346000,
+        "start": "2025-09-01",
+        "end": "2026-08-31",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-16",
+        "prior": 11474399000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 13.56,
+        "start": "2025-09-01",
+        "end": "2026-08-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-10-16",
+        "prior": 12.15
+      },
+      "price_to_last_fiscal_eps": 16.31047197640118,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
+      "recent_8k": [
+        "2026-10-14",
+        "7.01,9.01",
+        "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000042/acn-20261014.htm"
+      ],
+      "ir_source": "https://investor.accenture.com/investor-resources/investor-faqs",
+      "outside_rth_quote": {
+        "last": {
+          "price": 223.16,
+          "ts": 1795401890,
+          "halted": false,
+          "is_close": false
+        },
+        "avg-90d-usd-volume": {
+          "volume": 1357586964
+        },
+        "bid-ask": {
+          "bid": 223,
+          "bid_size": 215,
+          "ask": 230,
+          "ask_size": 266
+        }
+      },
+      "conclusion": "等待 12/17 美东 08:00 业绩电话会。核对新签订单转收入、咨询需求及 AI 对定价的影响，与现有科技敞口合并看。"
+    },
+    {
+      "symbol": "TMO",
+      "close": 669.54,
+      "suggested_shares": 0,
+      "revenue": {
+        "val": 12137000000,
+        "start": "2026-06-28",
+        "end": "2026-09-26",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "filed": "2026-10-30",
+        "prior": 11122000000
+      },
+      "operating_cash_flow": {
+        "val": 5867000000,
+        "start": "2026-01-01",
+        "end": "2026-09-26",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "filed": "2026-10-30",
+        "prior": 4361000000
+      },
+      "latest_fiscal_year_eps": {
+        "val": 17.74,
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "tag": "EarningsPerShareDiluted",
+        "filed": "2026-02-26",
+        "prior": 16.53
+      },
+      "price_to_last_fiscal_eps": 37.74182638105975,
+      "filing_source": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+      "recent_8k": [
+        "2026-10-30",
+        "5.02",
+        "https://www.sec.gov/Archives/edgar/data/97745/000009774526000181/tmo-20261027.htm"
+      ],
+      "ir_source": "https://ir.thermofisher.com/investors/news-events/news/default.aspx",
+      "outside_rth_quote": {
+        "last": {
+          "price": 669.54,
+          "is_close": true
+        },
+        "avg-90d-usd-volume": {
+          "volume": 1440656535
+        },
+        "bid-ask": {
+          "bid": 628.39,
+          "bid_size": 78,
+          "ask": 693.24,
+          "ask_size": 166
+        }
+      },
+      "conclusion": "等待有机增长与现金流。11 月获授权回购股票，先核对仪器订单、收购贡献和资本分配，再与 DHR、WAT 比较。"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "report_date": "2026-11-10",
+  "recorded_at_utc": "2026-11-10T06:09:58.923834+00:00",
+  "scan_source_sha": "2d5c4c6c9c3af4ed9e02460f86e5a28650b800c1",
+  "scan_as_of": "2026-11-09",
+  "scan_generated_at": "2026-11-10T05:51:32+00:00",
+  "candidate_count": 2,
+  "covered_count": 2,
+  "fundamental_reviews_completed": 2,
+  "execution_ready_count": 0,
+  "candidates": [
+    {
+      "symbol": "TEAM",
+      "conclusion": "等待条件",
+      "today_quantity": 0,
+      "close": 154.9,
+      "price_as_of": "2026-11-09",
+      "limit_price": null,
+      "price_condition": "154.90美元仅为收盘参考，不是买入限价；先恢复组合容量，补正常化全年估值与常规盘口，之后重新制定当日计划。",
+      "fundamentals": {
+        "period": "FY2027 Q1",
+        "released_on": "2026-11-05",
+        "revenue_million_usd": 1772,
+        "revenue_growth": 0.24,
+        "cloud_revenue_growth": 0.31,
+        "free_cash_flow_million_usd": 462.554,
+        "stock_comp_million_usd": 356.487,
+        "guidance_fy27_revenue_growth": 0.1375
+      },
+      "valuation": {
+        "basis": "Quarter EPS multiplied by 4, illustrative annualization only, not TTM or a forecast",
+        "adjusted_quarter_eps": 1.65,
+        "gaap_quarter_eps": 0.35,
+        "annualized_adjusted_pe": 23.469696969696972,
+        "annualized_gaap_pe": 110.64285714285715
+      },
+      "events": "11/5业绩及电话会、11/6 10-Q已核；SEC当前申报索引未见之后的8-K/10-Q。下一业绩精确日期未知；动态新闻索引未完整显示，不能证明没有其他公告。",
+      "liquidity": {
+        "ibkr_quote": {
+          "volume": {
+            "volume": 658
+          },
+          "last": {
+            "price": 154.9,
+            "is_close": true
+          },
+          "prior-close": {},
+          "avg-90d-usd-volume": {
+            "volume": 526002893
+          },
+          "bid-ask": {
+            "bid": 146.18,
+            "bid_size": 132,
+            "ask": 164.82,
+            "ask_size": 215
+          }
+        },
+        "session": "outside_regular_hours",
+        "spread_fraction_of_midpoint": 0.11987138263665587,
+        "quote_timestamp_and_delay_status": "not_returned",
+        "regular_session_execution_check_complete": false
+      },
+      "overlap": "新增直接企业软件/AI成长敞口；与FTNT、NVDA及QQQM成长主题重叠，基金穿透权重未取得。",
+      "reason": "云业务增长较强，但全年总收入增速指引13.75%、数据中心业务下滑与约20.1%收入的SBC需要消化；单季调整盈利年化23.5倍不能证明低估。",
+      "next": "下一季验证云增长、旧业务迁移、续约及SBC；任何新指引先复核；只有集中度、现金和常规盘口复核后才重新定价。",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000049/ex991q1fy27.htm",
+        "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000054/team-20260930.htm",
+        "https://data.sec.gov/submissions/CIK0001650372.json"
+      ],
+      "fundamental_review_completed": true,
+      "execution_ready": false
+    },
+    {
+      "symbol": "PM",
+      "conclusion": "等待条件",
+      "today_quantity": 0,
+      "close": 193.12,
+      "price_as_of": "2026-11-09",
+      "limit_price": null,
+      "price_condition": "193.12美元仅为收盘参考，不是买入限价；需复核全年利润、现金流正常化、监管事件和组合容量，再定价格。",
+      "fundamentals": {
+        "period": "2026 Q3 / nine months",
+        "released_on": "2026-10-21",
+        "revenue_billion_usd": 11.4,
+        "organic_revenue_growth": 0.071,
+        "adjusted_eps": 2.36,
+        "nine_month_ocf_million_usd": 10445,
+        "nine_month_capex_million_usd": 1115,
+        "ocf_less_capex_million_usd": 9330,
+        "guidance_adjusted_eps": [
+          8.29,
+          8.44
+        ]
+      },
+      "valuation": {
+        "basis": "11/9 close / management FY2026 adjusted EPS guidance; not GAAP or TTM",
+        "pe_range": [
+          22.881516587677726,
+          23.29553679131484
+        ]
+      },
+      "events": "10/21业绩及电话会、10/23 10-Q已核；SEC当前申报索引未见之后的8-K/10-Q。欧盟烟草监管修订是后续风险；官方动态事件页报错，下一财报精确日期未知。",
+      "liquidity": {
+        "ibkr_quote": {
+          "volume": {
+            "volume": 13
+          },
+          "last": {
+            "price": 193.12,
+            "is_close": true
+          },
+          "avg-90d-usd-volume": {
+            "volume": 890425400
+          },
+          "bid-ask": {
+            "bid": 193.75,
+            "bid_size": 150,
+            "ask": 207.15,
+            "ask_size": 231
+          }
+        },
+        "session": "outside_regular_hours",
+        "spread_fraction_of_midpoint": 0.06684958842604144,
+        "quote_timestamp_and_delay_status": "not_returned",
+        "regular_session_execution_check_complete": false
+      },
+      "overlap": "直接新增消费必需品/烟草主题，与直接科技仓的业务重叠较少；VOO已含大盘消费敞口，未取得最新穿透权重，不声称独立资产类别。",
+      "reason": "现金流改善，但指引盈利估值22.9—23.3倍未给出足够安全边际；经营现金流增长部分来自营运资金及养老金退款，不能全部外推。",
+      "next": "下一经营/监管更新复核无烟产品量价、税制、正常化现金流与净债务；补事件日历，容量恢复后再定价。",
+      "sources": [
+        "https://www.pmi.com/media-center/press-releases/press-details?newsId=30486",
+        "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066976/pm-20260930.htm",
+        "https://data.sec.gov/submissions/CIK0001413329.json"
+      ],
+      "fundamental_review_completed": true,
+      "execution_ready": false
+    }
+  ],
+  "remaining_gaps": [
+    "两只候选下一财报精确日期未知；动态新闻/日历页面未完整返回。已补查SEC申报索引，不能据此穷尽所有公告。",
+    "候选和期权报价在常规市场关闭时取得；期权盘口未返回行情时间戳或延迟标志，常规可执行性、深度及实际费用未完成。",
+    "FTNT实际交割清单、行权和结算细节及账户买Put权限未由独立合约资料确认；按现有成交乘数100作情景研究。",
+    "账户摘要与现金加逐仓市值相差9.41美元，尚未核平；估值来自相邻但不相同查询时点。",
+    "PA收益仅更新至11/6，YTD序列存在8月异常断点；缺完整资金流，不能核实年收益和峰值回撤，也不把旧收益当11/9日收益。",
+    "个人额外可承受亏损、Put保费预算与保本等待期限未知；不建立自动退出或续保参数。"
+  ]
+}

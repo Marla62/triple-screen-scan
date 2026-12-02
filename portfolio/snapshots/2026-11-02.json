@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "record_type": "real_brokerage_snapshot",
+  "observed_at_utc": "2026-11-02T02:33:27Z",
+  "query_window_singapore": "Queries completed by 2026-11-02 10:33:27 +08; interfaces queried sequentially and at different times.",
+  "report_date": "2026-11-02",
+  "market_as_of": "2026-10-30",
+  "source": "IBKR read-only queries; current account snapshot and dated regular-session historical close values kept separate. Position, balance and order retries succeeded.",
+  "account_summary": {
+    "currency": "USD",
+    "net_liquidation": 18116.4,
+    "equity_with_loan_value": 18113.18,
+    "buying_power": 70991.78,
+    "gross_position_value": 1391.37,
+    "total_cash_value": 16721.81,
+    "available_funds": 17747.95,
+    "initial_margin": 365.23,
+    "maintenance_margin": 347.84,
+    "excess_liquidity": 17765.34,
+    "dividends": 0,
+    "leverage": "0.08"
+  },
+  "balances": [
+    {
+      "currency": "BASE",
+      "cash_balance": 16721.81,
+      "settled_cash": 16721.81,
+      "net_liquidation_value": 18116.4,
+      "stock_market_value": 1391.37,
+      "unrealized_pnl": -88.79,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    },
+    {
+      "currency": "USD",
+      "cash_balance": 16721.81,
+      "settled_cash": 16721.81,
+      "net_liquidation_value": 18116.4,
+      "stock_market_value": 1391.37,
+      "unrealized_pnl": -88.79,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    }
+  ],
+  "positions": [
+    {
+      "contract_id": 4815747,
+      "contract_description": "NVDA",
+      "position": 2,
+      "market_price": 207.2100067,
+      "market_value": 414.4200134,
+      "currency": "USD",
+      "average_price": 236.47535,
+      "unrealized_pnl": -58.5306866,
+      "daily_pnl": 5.1400146,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 449738108,
+      "contract_description": "QQQM",
+      "position": 1,
+      "market_price": 286.769989,
+      "market_value": 286.769989,
+      "currency": "USD",
+      "average_price": 297.7392,
+      "unrealized_pnl": -10.969211,
+      "daily_pnl": 2.42999265,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 136155102,
+      "contract_description": "VOO",
+      "position": 1,
+      "market_price": 697.85998535,
+      "market_value": 697.85998535,
+      "currency": "USD",
+      "average_price": 709.47,
+      "unrealized_pnl": -11.61001465,
+      "daily_pnl": 3.0499878,
+      "asset_class": "STK"
+    }
+  ],
+  "orders": [],
+  "recent_trades": [
+    {
+      "executed_at": "2026-10-28T16:08:15Z",
+      "symbol": "VOO",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 709.1195,
+      "currency": "USD",
+      "commission": 0.35046,
+      "realized_pnl": 0,
+      "trade_id": "00030e5e.6f60c340.01.01"
+    },
+    {
+      "executed_at": "2026-10-28T16:06:45Z",
+      "symbol": "QQQM",
+      "side": "BUY",
+      "quantity": 1,
+      "price": 297.39,
+      "currency": "USD",
+      "commission": 0.34916,
+      "realized_pnl": 0,
+      "trade_id": "00010193.6ae24cc3.01.01"
+    },
+    {
+      "executed_at": "2026-10-27T01:19:05Z",
+      "symbol": "PANW",
+      "side": "SELL",
+      "quantity": 1,
+      "price": 391,
+      "currency": "USD",
+      "commission": 0.357915,
+      "realized_pnl": 44.498585,
+      "trade_id": "0000f9be.6adff829.01.01"
+    }
+  ],
+  "regular_session_close_valuation": {
+    "as_of": "2026-10-30",
+    "source": "IBKR daily OHLCV, outside_rth=false; costs from verified local trade plans.",
+    "positions": [
+      {
+        "symbol": "NVDA",
+        "quantity": 2,
+        "cost_per_share": 236.47535,
+        "close": 204.64,
+        "previous_close": 213.66,
+        "day_return": -0.04221660582233455,
+        "market_value": 409.28,
+        "unrealized_pnl": -63.67070000000001,
+        "friday_pnl": -18.04000000000002,
+        "nav_weight": 0.0225953485811513,
+        "latest_quote": 207.2100067
+      },
+      {
+        "symbol": "VOO",
+        "quantity": 1,
+        "cost_per_share": 709.46996025,
+        "close": 694.81,
+        "previous_close": 707.32,
+        "day_return": -0.017686478538709638,
+        "market_value": 694.81,
+        "unrealized_pnl": -14.65996025000004,
+        "friday_pnl": -12.510000000000105,
+        "nav_weight": 0.03835876208871612,
+        "latest_quote": 697.85998535
+      },
+      {
+        "symbol": "QQQM",
+        "quantity": 1,
+        "cost_per_share": 297.73916025,
+        "close": 284.34,
+        "previous_close": 294.53,
+        "day_return": -0.03459749431297321,
+        "market_value": 284.34,
+        "unrealized_pnl": -13.399160250000023,
+        "friday_pnl": -10.189999999999998,
+        "nav_weight": 0.015697716515746092,
+        "latest_quote": 286.769989
+      }
+    ],
+    "total_market_value": 1388.4299999999998,
+    "total_unrealized_pnl": -91.72982050000007,
+    "price_change_pnl": -40.74000000000012,
+    "historical_nav": 18113.462535444804
+  },
+  "performance": {
+    "method": "TWR",
+    "currency": "USD",
+    "as_of": "20261030",
+    "observed_at_utc": "2026-11-02T02:33:27Z",
+    "provider_last_successful_update": "2026-11-02 02:30:25",
+    "periods": {
+      "1D": {
+        "start_date": "20261029",
+        "end_date": "20261030",
+        "return_fraction": -0.002244109752316259,
+        "start_nav": 18154.2025354513,
+        "end_nav": 18113.462535444804,
+        "method": "Chain adjacent MTD cumulative TWR values; provider latest 1D ends 20261101 and is excluded."
+      },
+      "7D": {
+        "start_date": "20261023",
+        "end_date": "20261030",
+        "return_fraction": -0.00163076,
+        "start_nav": 18143.049571431802,
+        "end_nav": 18113.462535444804
+      },
+      "MTD": {
+        "start_date": "20260930",
+        "end_date": "20261030",
+        "return_fraction": -0.00993577,
+        "start_nav": 18295.239844454598,
+        "end_nav": 18113.462535444804
+      }
+    },
+    "historical_revision": {
+      "date": "20261029",
+      "previous_observed_nav": 18138.082000000002,
+      "current_reported_nav": 18154.2025354513,
+      "previous_snapshot_date": "2026-10-30"
+    },
+    "ytd": {
+      "accepted_for_reporting": false,
+      "reason": "Unresolved NAV and return discontinuity on 20260729; cash flows and revisions not independently audited.",
+      "anomalies": [
+        {
+          "date": "20260729",
+          "previous_date": "20260728",
+          "nav_before": 12248.680557422,
+          "nav_after": 26.50326443
+        }
+      ]
+    }
+  },
+  "scan": {
+    "source": "https://github.com/Marla62/triple-screen-scan/blob/2a92a11ac5718df52a5995640f3b987da71ade93/output/latest.json",
+    "source_branch": "main",
+    "source_sha": "2a92a11ac5718df52a5995640f3b987da71ade93",
+    "as_of": "2026-10-30",
+    "generated_at": "2026-11-02T02:15:00+00:00",
+    "strategy": "bb_revert",
+    "research_only": true,
+    "out_of_sample_validated": false,
+    "implementation_version": "2026-10-28-v1",
+    "market": {
+      "available": true,
+      "symbol": "SPY",
+      "date": "2026-10-30",
+      "close": 755.72,
+      "sma200": 728.85,
+      "above_sma": true
+    },
+    "candidates": [
+      "FTNT",
+      "TWLO",
+      "ILMN",
+      "AES",
+      "DDOG",
+      "ZBRA",
+      "BAX",
+      "SOLV",
+      "MRVL",
+      "SHOP"
+    ],
+    "status": {
+      "started_at": "2026-11-02T02:13:55+00:00",
+      "errors": [
+        "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
+        "纳斯达克 100 来源 invesco_qqq 失败: HTTPError('406 Client Error: Not Acceptable for url: https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ')",
+        "纳斯达克 100 名单全部来源失败，使用内置兜底名单",
+        "yfinance 缺 3 只，尝试 stooq 兜底"
+      ],
+      "missing": [
+        "EA",
+        "VYLR",
+        "WBD"
+      ],
+      "strategy": "bb_revert",
+      "mode": "daily",
+      "sp500_count": 503,
+      "ndx_wikipedia_bytes": 226026,
+      "ndx_wikipedia_tables": [
+        "11x2:0|1",
+        "2x3:Category|All-Time Hig|All-Time Hig",
+        "41x4:Year|Closing leve|Change in In|Change in In",
+        "31x3:Milestone (c|Date of Reco|Trading Days",
+        "3x3:Milestone (c|Date of Reco|Trading Days",
+        "1x2:vteList of N|vteList of N",
+        "4x3:vteNasdaq, I|vteNasdaq, I|vteNasdaq, I",
+        "34x2:vteStock mar|vteStock mar",
+        "2x2:0|1",
+        "4x2:0|1",
+        "5x2:0|1",
+        "5x2:0|1"
+      ],
+      "ndx_source": "fallback",
+      "ndx_count": 100,
+      "universe_size": 518,
+      "market_source": "SPY",
+      "priced": 515,
+      "as_of": "2026-10-30",
+      "elapsed_sec": 64.3
+    },
+    "backtest_tickers_with_data": 513
+  },
+  "allocation_confirmation": {
+    "date": "2026-10-29",
+    "NVDA": "long_term_growth",
+    "VOO": "long_term_core",
+    "QQQM": "long_term_growth",
+    "unclassified_positions": []
+  },
+  "notes": [
+    "Current and Friday close valuations are different observation periods.",
+    "Current per-position values sum to 1399.05, summary equity value is 1391.37; asynchronous difference is 7.68 USD.",
+    "Current cash is verified; Friday historical cash statement not independently obtained.",
+    "BASE and USD balances are duplicate presentations; do not sum.",
+    "No new executions after deduplication; trades.jsonl unchanged.",
+    "No orders placed, no commit or push, no local scanner run, no risk or staged plan changes.",
+    "Historical NAV was revised; use date-indexed current TWR series, not differences against a prior report snapshot."
+  ]
+}

@@ -1,0 +1,499 @@
+{
+  "date": "2026-11-24",
+  "observed_at_utc": "2026-11-24T06:25:54Z",
+  "observation_note": "新加坡 14:25–14:26 IBKR 只读查询。摘要、余额、逐仓、有效订单、已保存指令和成交已刷新。PA 两次返回的收益序列均停在 11/20，11/23 收益采用本日 10:31 SGT 较新的已核对收益序列。",
+  "summary": {
+    "currency": "USD",
+    "net_liquidation": 17114.03,
+    "equity_with_loan_value": 17114.03,
+    "buying_power": 65974.56,
+    "gross_position_value": 2363.39,
+    "total_cash_value": 14750.64,
+    "available_funds": 16493.64,
+    "initial_margin": 620.39,
+    "maintenance_margin": 590.85,
+    "excess_liquidity": 16523.18,
+    "dividends": 0,
+    "leverage": "0.14"
+  },
+  "balances": [
+    {
+      "currency": "BASE",
+      "cash_balance": 14750.6375,
+      "settled_cash": 14750.6375,
+      "net_liquidation_value": 17114.0298,
+      "stock_market_value": 2363.39,
+      "unrealized_pnl": -224.93,
+      "realized_pnl": 251.55,
+      "exchange_rate": 1
+    },
+    {
+      "currency": "USD",
+      "cash_balance": 14750.6375,
+      "settled_cash": 14750.6375,
+      "net_liquidation_value": 17114.0298,
+      "stock_market_value": 2363.39,
+      "unrealized_pnl": -224.93,
+      "realized_pnl": 251.55,
+      "exchange_rate": 1
+    }
+  ],
+  "positions": [
+    {
+      "contract_id": 70236214,
+      "contract_description": "FTNT",
+      "position": 2,
+      "market_price": 131.30999755,
+      "market_value": 262.6199951,
+      "currency": "USD",
+      "average_price": 124.9865423,
+      "unrealized_pnl": 12.6469105,
+      "daily_pnl": 0.4199829,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 4815747,
+      "contract_description": "NVDA",
+      "position": 3,
+      "market_price": 162.1399994,
+      "market_value": 486.4199982,
+      "currency": "USD",
+      "average_price": 210.74993333,
+      "unrealized_pnl": -145.8298018,
+      "daily_pnl": -8.73001095,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 449738108,
+      "contract_description": "QQQM",
+      "position": 1,
+      "market_price": 268.17001345,
+      "market_value": 268.17001345,
+      "currency": "USD",
+      "average_price": 297.7392,
+      "unrealized_pnl": -29.56918655,
+      "daily_pnl": 0.20001225,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 136155102,
+      "contract_description": "VOO",
+      "position": 2,
+      "market_price": 664.8200073,
+      "market_value": 1329.6400146,
+      "currency": "USD",
+      "average_price": 704.17995,
+      "unrealized_pnl": -78.7198854,
+      "daily_pnl": 1.8200683,
+      "asset_class": "STK"
+    }
+  ],
+  "orders": [],
+  "saved_instruction_count": 0,
+  "query_times": {
+    "positions": "2026-11-24T06:25:54Z",
+    "summary": "2026-11-24T06:25:55Z",
+    "balances": "2026-11-24T06:25:24Z",
+    "orders": "2026-11-24T06:26:35Z",
+    "working_orders": "2026-11-24T06:26:05Z",
+    "saved_instructions": "2026-11-24T06:26:11Z",
+    "trades_month": "2026-11-24T06:25:28Z",
+    "trades_days7": "2026-11-24T06:26:02Z",
+    "performance_attempt_utc": "2026-11-24T06:25:31Z",
+    "performance_retry_utc": "2026-11-24T06:26:39Z",
+    "performance_utc": "2026-11-24 02:31:23",
+    "report_generated_at_utc": "2026-11-24T06:31:24+00:00"
+  },
+  "trades_query": {
+    "period": "MONTH_TO_DATE",
+    "returned_count": 10,
+    "new_records_appended": 0,
+    "days7_count": 6,
+    "prior_record_discrepancy": {
+      "symbol": "FTNT",
+      "side": "BUY",
+      "quantity": 100,
+      "date": "2026-11-02",
+      "local_utc": "2026-11-02T14:30:04Z",
+      "broker_utc": "2026-11-02T14:30:02Z",
+      "identical_trade_id": true,
+      "identical_price_and_rounded_fee": true,
+      "action": "同一成交既已入账，既有历史保留。"
+    },
+    "same_day_previously_recorded": 3,
+    "matched_records": 10
+  },
+  "new_trades": [],
+  "quotes": {
+    "FTNT": {
+      "rth_date": "2026-11-23",
+      "rth_close": 131.1,
+      "rth_open": 131.02,
+      "rth_high": 132.02,
+      "rth_low": 128.43,
+      "rth_volume": 2537874,
+      "last": 131.31,
+      "last_trade_utc": "2026-11-24T01:57:11.000Z",
+      "bid": 131,
+      "ask": 135.5,
+      "status": "REALTIME",
+      "rth_observation_note": "11/23 常规历史收盘沿用今早独立核验，14:25 SGT 刷新隔夜报价。"
+    },
+    "NVDA": {
+      "rth_date": "2026-11-23",
+      "rth_close": 165.05,
+      "rth_open": 167.04,
+      "rth_high": 171.5,
+      "rth_low": 156.93,
+      "rth_volume": 503580530,
+      "last": 162.12,
+      "last_trade_utc": "2026-11-24T06:25:34.000Z",
+      "bid": 162,
+      "ask": 162.13,
+      "status": "REALTIME",
+      "rth_observation_note": "11/23 常规历史收盘沿用今早独立核验，14:25 SGT 刷新隔夜报价。"
+    },
+    "QQQM": {
+      "rth_date": "2026-11-23",
+      "rth_close": 267.97,
+      "rth_open": 270.29,
+      "rth_high": 270.73,
+      "rth_low": 264.41,
+      "rth_volume": 9241801,
+      "last": 268.1,
+      "last_trade_utc": "2026-11-24T06:24:00.000Z",
+      "bid": 268.15,
+      "ask": 268.2,
+      "status": "REALTIME",
+      "rth_observation_note": "11/23 常规历史收盘沿用今早独立核验，14:25 SGT 刷新隔夜报价。"
+    },
+    "VOO": {
+      "rth_date": "2026-11-23",
+      "rth_close": 663.91,
+      "rth_open": 665.87,
+      "rth_high": 669.17,
+      "rth_low": 655.86,
+      "rth_volume": 11290293,
+      "last": 664.75,
+      "last_trade_utc": "2026-11-24T06:24:01.000Z",
+      "bid": 664.75,
+      "ask": 664.85,
+      "status": "REALTIME",
+      "rth_observation_note": "11/23 常规历史收盘沿用今早独立核验，14:25 SGT 刷新隔夜报价。"
+    }
+  },
+  "performance": {
+    "method": "TWR",
+    "period_summaries": {
+      "1D": {
+        "start_date": "20261120",
+        "last_date": "20261123",
+        "last_return_pct": 2.9366920000000003,
+        "last_nav": 17114.02984
+      },
+      "7D": {
+        "start_date": "20261116",
+        "last_date": "20261123",
+        "last_return_pct": 0.176089,
+        "last_nav": 17114.02984
+      },
+      "MTD": {
+        "start_date": "20261030",
+        "last_date": "20261123",
+        "last_return_pct": -5.5176240000000005,
+        "last_nav": 17114.02984
+      },
+      "1M": {
+        "start_date": "20261022",
+        "last_date": "20261123",
+        "last_return_pct": -5.551292,
+        "last_nav": 17114.02984
+      },
+      "YTD": {
+        "start_date": "20251231",
+        "last_date": "20261123",
+        "last_return_pct": -94.27478500000001,
+        "last_nav": 17114.02984
+      },
+      "1Y": {
+        "start_date": "20251202",
+        "last_date": "20261123",
+        "last_return_pct": -94.340746,
+        "last_nav": 17114.02984
+      }
+    },
+    "peak_1m_date": "20261027",
+    "drawdown_since_1m_peak_pct": -5.796586384644742,
+    "max_drawdown_1m_pct": -8.484126353071753,
+    "max_drawdown_1m_peak_date": "20261027",
+    "max_drawdown_1m_trough_date": "20261120",
+    "raw_1m": {
+      "start_date": "20261022",
+      "start_nav": 18119.9195713992,
+      "cps": [
+        0.0012765,
+        0.0023797,
+        0.00260388,
+        0.00245492,
+        0.001892,
+        -0.00035635,
+        -0.04720261,
+        -0.0359476,
+        -0.02821853,
+        -0.07263098,
+        -0.07404136,
+        -0.05711966,
+        -0.05367428,
+        -0.03720842,
+        -0.03404004,
+        -0.04164603,
+        -0.05717314,
+        -0.05456551,
+        -0.03811235,
+        -0.03777986,
+        -0.0824583,
+        -0.05551292
+      ],
+      "nav": [
+        18143.049571431802,
+        18163.039571448102,
+        18167.101656444804,
+        18164.402535448102,
+        18154.2025354513,
+        18113.462535444804,
+        17264.6120184546,
+        17468.5520184546,
+        17608.602018448102,
+        16803.8520184253,
+        16778.295998415502,
+        17084.9159984285,
+        17147.3459984481,
+        17445.7059984448,
+        17503.1168384448,
+        17365.2968384481,
+        17083.9468384513,
+        17131.1968384513,
+        17429.326838448098,
+        17435.351538435,
+        16625.7818374122,
+        17114.02984
+      ],
+      "dates": [
+        "20261023",
+        "20261026",
+        "20261027",
+        "20261028",
+        "20261029",
+        "20261030",
+        "20261102",
+        "20261103",
+        "20261104",
+        "20261105",
+        "20261106",
+        "20261109",
+        "20261110",
+        "20261111",
+        "20261112",
+        "20261113",
+        "20261116",
+        "20261117",
+        "20261118",
+        "20261119",
+        "20261120",
+        "20261123"
+      ],
+      "frequency": "D"
+    },
+    "source_observed_at_utc": "2026-11-24 02:31:23",
+    "refresh_note": "新加坡14:25和14:26两次 PA 重查均止于11/20，保留10:31核实的11/23序列。"
+  },
+  "reconciliation": {
+    "position_value_sum": 2346.85002135,
+    "net_liquidation_less_cash_and_positions": 16.539978649999284,
+    "summary_implied_investments": 2363.39
+  },
+  "broker_mutations": {
+    "orders_submitted": 0,
+    "orders_modified": 0,
+    "orders_cancelled": 0
+  },
+  "scan": {
+    "source": "https://github.com/Marla62/triple-screen-scan/blob/b2f25063261ec406dabc5e044451d6d892fff5f2/output/latest.json",
+    "main_sha": "b2f25063261ec406dabc5e044451d6d892fff5f2",
+    "as_of": "2026-11-23",
+    "generated_at": "2026-11-24T06:16:24+00:00",
+    "strategy": "bb_revert",
+    "fresh_for_latest_completed_session": true,
+    "last_completed_session": "2026-11-23",
+    "candidate_count": 2,
+    "candidate_tickers": [
+      "ELV",
+      "AMT"
+    ],
+    "current_session_candidate_count": 2,
+    "market": {
+      "available": true,
+      "symbol": "SPY",
+      "date": "2026-11-23",
+      "close": 722.29,
+      "sma200": 732.91,
+      "above_sma": false
+    },
+    "health": {
+      "started_at": "2026-11-24T06:15:34+00:00",
+      "errors": [
+        "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
+        "纳斯达克 100 来源 invesco_qqq 失败: HTTPError('406 Client Error: Not Acceptable for url: https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ')",
+        "纳斯达克 100 名单全部来源失败，使用内置兜底名单",
+        "yfinance 缺 4 只，尝试 stooq 兜底",
+        "1 只数据日期 ≠ 2026-11-23，已排除候选: SNDK"
+      ],
+      "missing": [
+        "ABBV",
+        "EA",
+        "VYLR",
+        "WBD"
+      ],
+      "strategy": "bb_revert",
+      "mode": "daily",
+      "sp500_count": 503,
+      "ndx_wikipedia_bytes": 227715,
+      "ndx_wikipedia_tables": [
+        "11x2:0|1",
+        "2x3:Category|All-Time Hig|All-Time Hig",
+        "41x4:Year|Closing leve|Change in In|Change in In",
+        "31x3:Milestone (c|Date of Reco|Trading Days",
+        "3x3:Milestone (c|Date of Reco|Trading Days",
+        "1x2:vteList of N|vteList of N",
+        "4x3:vteNasdaq, I|vteNasdaq, I|vteNasdaq, I",
+        "34x2:vteStock mar|vteStock mar",
+        "2x2:0|1",
+        "4x2:0|1",
+        "5x2:0|1",
+        "5x2:0|1"
+      ],
+      "ndx_source": "fallback",
+      "ndx_count": 100,
+      "universe_size": 518,
+      "market_source": "SPY",
+      "priced": 514,
+      "as_of": "2026-11-23",
+      "elapsed_sec": 49.8,
+      "stale_excluded": [
+        "SNDK"
+      ]
+    },
+    "tickers_with_data": 512
+  },
+  "scan_main_sha_observed": "b2f25063261ec406dabc5e044451d6d892fff5f2",
+  "independent_market": {
+    "source": "IBKR SMART regular-hours daily closes",
+    "date": "2026-11-23",
+    "symbol": "SPY",
+    "close": 722.29,
+    "sma200": 732.91365,
+    "sessions": 200,
+    "first_date": "2026-02-09",
+    "previous_close": 689.81
+  },
+  "realized_month_review": {
+    "as_of": "2026-11-23",
+    "source": "IBKR MONTH_TO_DATE 10条（含开仓零值）；不重复扣费。",
+    "stock_pnl": -719.379662,
+    "option_pnl": -145.8113,
+    "pnl": -865.1909619999999,
+    "month_opening_nav": 18113.462535444804,
+    "pnl_to_opening_nav_pct": -4.776507861525515
+  },
+  "allocation_review": {
+    "long_term_marked": 2346.85002135,
+    "unclassified_stock_marked": 0,
+    "order_entry_risk_usd": 0,
+    "cash_usd": 14750.64,
+    "basis": "FTNT余2股按已确认的经济目标管理；税务批次未核实。 11/24用户确认NVDA的11/12批次1股归长期，NVDA共3股计入长期成长。"
+  },
+  "report_completeness": "已逐只核对 ELV、AMT 的财报、估值、重大事件、隔夜盘口和同业走势。两家公司下次财报确切日期及下一常规时段可成交价待确认。PA 重查序列只到 11/20，采用今早已核实的 11/23 期末值。",
+  "performance_refresh": {
+    "latest_query_utc": "2026-11-24T06:26:39Z",
+    "served_end_date": "20261120",
+    "method": "TWR",
+    "reported_period_summaries": {
+      "1D": {
+        "start_date": "20261120",
+        "last_date": "20261120",
+        "last_return_pct": -4.643266,
+        "last_nav": 16625.7818374122
+      },
+      "7D": {
+        "start_date": "20261116",
+        "last_date": "20261120",
+        "last_return_pct": -2.681845,
+        "last_nav": 16625.7818374122
+      },
+      "MTD": {
+        "start_date": "20261030",
+        "last_date": "20261120",
+        "last_return_pct": -8.213122,
+        "last_nav": 16625.7818374122
+      },
+      "1M": {
+        "start_date": "20261022",
+        "last_date": "20261120",
+        "last_return_pct": -8.24583,
+        "last_nav": 16625.7818374122
+      },
+      "YTD": {
+        "start_date": "20251231",
+        "last_date": "20261120",
+        "last_return_pct": -94.43812,
+        "last_nav": 16625.7818374122
+      },
+      "1Y": {
+        "start_date": "20251202",
+        "last_date": "20261120",
+        "last_return_pct": -94.502199,
+        "last_nav": 16625.7818374122
+      }
+    },
+    "previous_verified_end_date": "20261123",
+    "selected_source": "same_day_prior_more_recent_period_end"
+  },
+  "same_day_earlier_verified_trades": [
+    {
+      "executed_at": "2026-11-23T09:00:00Z",
+      "symbol": "FTNT",
+      "side": "SELL",
+      "quantity": 26,
+      "price": 128.94,
+      "currency": "USD",
+      "commission": 0.440196,
+      "realized_pnl": 102.349704,
+      "security_type": "STK",
+      "source": "IBKR 本月及近7日成交交叉核实，2026-11-24。"
+    },
+    {
+      "executed_at": "2026-11-23T13:56:30Z",
+      "symbol": "FTNT",
+      "side": "SELL",
+      "quantity": 14,
+      "price": 130.4,
+      "currency": "USD",
+      "commission": 0.362707,
+      "realized_pnl": 75.425701,
+      "security_type": "STK",
+      "source": "IBKR 本月及近7日成交交叉核实，2026-11-24。"
+    },
+    {
+      "executed_at": "2026-11-23T14:08:11Z",
+      "symbol": "FTNT",
+      "side": "SELL",
+      "quantity": 10,
+      "price": 132.4,
+      "currency": "USD",
+      "commission": 0.359562,
+      "realized_pnl": 73.775015,
+      "security_type": "STK",
+      "source": "IBKR 本月及近7日成交交叉核实，2026-11-24。"
+    }
+  ]
+}

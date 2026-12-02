@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-16",
+  "observed_at_utc": "2026-11-16T06:07:35.372985+00:00",
+  "observation_note": "IBKR queried approximately 06:03–06:05 UTC; exact tool timestamps unavailable",
+  "summary": {
+    "currency": "USD",
+    "net_liquidation": 17425.85,
+    "equity_with_loan_value": 17955.57,
+    "buying_power": 54042.52,
+    "gross_position_value": 15635.03,
+    "total_cash_value": 3080.52,
+    "available_funds": 13510.63,
+    "initial_margin": 4444.94,
+    "maintenance_margin": 4049.72,
+    "excess_liquidity": 14020.98,
+    "dividends": 0,
+    "leverage": "0.9"
+  },
+  "balances": {
+    "balances": [
+      {
+        "currency": "BASE",
+        "cash_balance": 3080.52,
+        "settled_cash": 3080.52,
+        "net_liquidation_value": 17425.8493,
+        "stock_market_value": 14990.18,
+        "unrealized_pnl": -778.31,
+        "realized_pnl": 0,
+        "exchange_rate": 1
+      },
+      {
+        "currency": "USD",
+        "cash_balance": 3080.52,
+        "settled_cash": 3080.52,
+        "net_liquidation_value": 17425.8493,
+        "stock_market_value": 14990.18,
+        "unrealized_pnl": -778.31,
+        "realized_pnl": 0,
+        "exchange_rate": 1
+      }
+    ]
+  },
+  "positions": [
+    {
+      "contract_id": 70236214,
+      "contract_description": "FTNT",
+      "position": 100,
+      "market_price": 128.6100006,
+      "market_value": 12861.00006,
+      "currency": "USD",
+      "average_price": 134.502406,
+      "unrealized_pnl": -589.24054,
+      "daily_pnl": 138.99993795,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 740967224,
+      "contract_description": "FTNT Dec18'26 130 CALL @AMEX",
+      "position": -1,
+      "market_price": 6.44852115,
+      "market_value": -644.852115,
+      "currency": "USD",
+      "average_price": 6.64954,
+      "unrealized_pnl": 20.101885,
+      "daily_pnl": -52.35209595,
+      "asset_class": "OPT"
+    },
+    {
+      "contract_id": 4815747,
+      "contract_description": "NVDA",
+      "position": 3,
+      "market_price": 160.30999755,
+      "market_value": 480.92999265,
+      "currency": "USD",
+      "average_price": 210.74993333,
+      "unrealized_pnl": -151.31980735,
+      "daily_pnl": -7.62002565,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 449738108,
+      "contract_description": "QQQM",
+      "position": 1,
+      "market_price": 277.0299988,
+      "market_value": 277.0299988,
+      "currency": "USD",
+      "average_price": 297.7392,
+      "unrealized_pnl": -20.7092012,
+      "daily_pnl": -2.9400024,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 136155102,
+      "contract_description": "VOO",
+      "position": 2,
+      "market_price": 690.14001465,
+      "market_value": 1380.2800293,
+      "currency": "USD",
+      "average_price": 704.17995,
+      "unrealized_pnl": -28.0798707,
+      "daily_pnl": -6.47998045,
+      "asset_class": "STK"
+    }
+  ],
+  "orders": [],
+  "trades_query": {
+    "trades": [
+      {
+        "trade_id": "00010168.6af774de.01.01",
+        "symbol": "NVDA",
+        "company_name": "NVIDIA CORP",
+        "sec_type": "STK",
+        "currency": "USD",
+        "side": "BUY",
+        "size": 1,
+        "price": 158.95,
+        "stop_price": 0,
+        "formatted_price": "158.95",
+        "order_type": "LIMIT",
+        "tif": "DAY",
+        "description": "158.95 Limit, Day",
+        "trade_time": "2026-11-12T14:37:58Z",
+        "exchange": "NASDAQ",
+        "commission": 0.34916,
+        "net_amount": 158.95,
+        "realized_pnl": 0,
+        "order_id": 1940612351
+      }
+    ]
+  },
+  "scan": {
+    "implementation_version": "2026-10-28-v1",
+    "as_of": "2026-11-13",
+    "generated_at": "2026-11-16T06:01:50+00:00",
+    "strategy": "bb_revert",
+    "strategy_label": "布林带回归",
+    "strategy_desc": "收盘 > 200 日均线 且 收盘 < 布林下轨(20,2) → 次日开盘买入；收盘 ≥ 中轨(20 日均线) → 次日开盘卖出；3×ATR 保护止损；最多持 15 天",
+    "entry_mode": "next_open",
+    "exit_rule": "止损 = 入场价 − 3×ATR；收盘 ≥ 20 日均线(中轨) → 次日开盘卖出；最多持有 15 个交易日",
+    "regime_filter": false,
+    "research_only": true,
+    "out_of_sample_validated": false,
+    "market": {
+      "available": true,
+      "symbol": "SPY",
+      "date": "2026-11-13",
+      "close": 754.37,
+      "sma200": 731.92,
+      "above_sma": true
+    },
+    "rules": {
+      "ranking": "按信号强度降序、代码升序；延续挂单保留原信号强度；历史胜率仅作诊断",
+      "sizing": "单笔初始风险0.5%、单票金额10%、合计初始风险2%；风险含预计买卖费用，现金含买入费，按最严约束取整股；持仓不因浮盈释放原始风险",
+      "example": "每 $10,000 全现金无其他持仓账户的研究示例，非实盘建议；实际须扣除已有仓位及挂单占用",
+      "cost": "每端按实际成交额扣0.025%的简化成本；未平仓仅扣买入端，不能保证覆盖真实IBKR费用、滑点或跳空",
+      "validation": "未作样本外验证；当前成分股名单缺历史剔除及退市股票，仍有幸存者偏差"
+    },
+    "system_stats": {
+      "trades": 3733,
+      "wins": 2406,
+      "win_rate": 0.644521832306456,
+      "win_rate_lb": 0.6290253448688388,
+      "avg_win": 0.04558587257726501,
+      "avg_loss": -0.061167517866492126,
+      "payoff": 0.7452627500230344,
+      "expectancy": 0.007637372947244721,
+      "profit_factor": 1.3512450463869035,
+      "avg_days": 9.191534958478435,
+      "exp_per_day": 0.0008307927036764444,
+      "reasons": {
+        "cond": 2443,
+        "stop": 752,
+        "time": 538
+      },
+      "tickers_with_data": 513
+    },
+    "candidate_count": 0,
+    "candidates": [],
+    "status": {
+      "started_at": "2026-11-16T05:59:00+00:00",
+      "errors": [
+        "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
+        "纳斯达克 100 来源 invesco_qqq 失败: ParserError('Error tokenizing data. C error: Expected 1 fields in line 11, saw 13\\n')",
+        "纳斯达克 100 名单全部来源失败，使用内置兜底名单",
+        "yfinance 缺 3 只，尝试 stooq 兜底",
+        "stooq EA: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=ea.us&i=d&d1=20221116 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x702e01e7ab70>, 'Connection to stooq.com timed out. (connect timeout=20)'))\"))",
+        "stooq VYLR: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=vylr.us&i=d&d1=20221116 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x702dfc35b800>, 'Connection to stooq.com timed out. (connect timeout=20)'))\"))",
+        "stooq WBD: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=wbd.us&i=d&d1=20221116 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x702dfc655940>, 'Connection to stooq.com timed out. (connect timeout=20)'))\"))"
+      ],
+      "missing": [
+        "EA",
+        "VYLR",
+        "WBD"
+      ],
+      "strategy": "bb_revert",
+      "mode": "daily",
+      "sp500_count": 503,
+      "ndx_wikipedia_bytes": 227757,
+      "ndx_wikipedia_tables": [
+        "11x2:0|1",
+        "2x3:Category|All-Time Hig|All-Time Hig",
+        "41x4:Year|Closing leve|Change in In|Change in In",
+        "31x3:Milestone (c|Date of Reco|Trading Days",
+        "3x3:Milestone (c|Date of Reco|Trading Days",
+        "1x2:vteList of N|vteList of N",
+        "4x3:vteNasdaq, I|vteNasdaq, I|vteNasdaq, I",
+        "34x2:vteStock mar|vteStock mar",
+        "2x2:0|1",
+        "4x2:0|1",
+        "5x2:0|1",
+        "5x2:0|1"
+      ],
+      "ndx_source": "fallback",
+      "ndx_count": 100,
+      "universe_size": 518,
+      "market_source": "SPY",
+      "priced": 515,
+      "as_of": "2026-11-13",
+      "elapsed_sec": 169.9
+    }
+  },
+  "scan_main_sha_observed": "2f2e932a8ba6893c600fb77d0c446af8c2614eac",
+  "broker_mutations": [],
+  "report_completeness": "account_and_scan_verified_execution_and_performance_partial"
+}

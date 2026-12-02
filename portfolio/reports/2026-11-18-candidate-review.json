@@ -1,0 +1,497 @@
+{
+  "report_date": "2026-11-18",
+  "recorded_at_utc": "2026-11-18T03:59:18.832000+00:00",
+  "source_sha": "a0fae1a27c83e494578aeb903c012550ec7a1eaa",
+  "scan_as_of": "2026-11-17",
+  "candidate_count": 6,
+  "covered_count": 6,
+  "fundamental_reviews_completed": 6,
+  "complete_candidate_reviews": 0,
+  "completion_scope": "全部候选逐票记录证据、缺口与判断；执行条件未齐，不称完整执行核查。",
+  "execution_ready_count": 0,
+  "new_buy_recommendations": 0,
+  "candidates": [
+    {
+      "symbol": "VEEV",
+      "rank": 1,
+      "scan_as_of": "2026-11-17",
+      "scan_close": 288.41,
+      "ATR14_project_EWM": 8.908,
+      "research_reference_stop": 261.69,
+      "fundamentals": {
+        "published": "2026-08-26",
+        "period": "FY2027 Q2 ended 2026-07-31",
+        "revenue_million": 927.963,
+        "revenue_growth": 0.18,
+        "subscription_growth": 0.16,
+        "GAAP_EPS": 1.66,
+        "adjusted_EPS": 2.35,
+        "half_year_OCF_million": 1365.825,
+        "half_year_SBC_million": 256.062,
+        "FY2027_adjusted_EPS_guidance": 9.21,
+        "latest_8k_date": "2026-11-05",
+        "latest_8k_note": "CFO expects Q3 results to meet or exceed previously announced guidance."
+      },
+      "valuation": {
+        "price": 288.41,
+        "EPS": 9.21,
+        "PE": 31.31487513572204
+      },
+      "liquidity": {
+        "query_started_at_utc": "2026-11-18T03:44:43.841Z",
+        "received_at_utc": "2026-11-18T03:44:55.567Z",
+        "quote": {
+          "volume": {
+            "volume": 110
+          },
+          "last": {
+            "price": 286.71,
+            "ts": 1794967519,
+            "halted": false,
+            "is_close": false
+          },
+          "prior-close": {},
+          "avg-90d-usd-volume": {
+            "volume": 457027768
+          },
+          "bid-ask": {
+            "bid": 269.01,
+            "bid_size": 81,
+            "ask": 301,
+            "ask_size": 71
+          }
+        },
+        "spread": 31.99000000000001,
+        "spread_midpoint_percent": 11.224364484833602,
+        "bid_ask_timestamp": null,
+        "delay_status": null,
+        "execution_verified": false
+      },
+      "conclusion": "等待条件",
+      "reason": "增长及现金流值得长期复核，但31.3倍全年调整盈利指引未证明价格有足够余地；先核查12/3业绩及Vault CRM/AI兑现，账户集中度与现金条件也未恢复。",
+      "next": "12/3业绩；官网确认日期，精确发布时间及电话会时间本次未核实。恢复账户条件后重核估值及DAY价格，不自动把技术信号改为长期。",
+      "event_date": "2026-12-03",
+      "event_time": null,
+      "overlap": "生命科学垂直软件与FTNT业务不同，但企业软件/AI估值主题有重叠；VOO潜在成分穿透未量化。",
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "entry_limit": null,
+      "today_budget_including_fees": 0,
+      "actual_position_quantity": 0,
+      "working_orders": [],
+      "fundamental_review_completed": true,
+      "all_execution_conditions_verified": false,
+      "sources": [
+        "https://ir.veeva.com/news/news-details/2026/Veeva-Announces-Fiscal-2027-Second-Quarter-Results/default.aspx",
+        "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000039/veev-20261105.htm",
+        "https://ir.veeva.com/overview/default.aspx",
+        "https://github.com/Marla62/triple-screen-scan/blob/a0fae1a27c83e494578aeb903c012550ec7a1eaa/output/latest.json"
+      ]
+    },
+    {
+      "symbol": "PNW",
+      "rank": 2,
+      "scan_as_of": "2026-11-17",
+      "scan_close": 102.87,
+      "ATR14_project_EWM": 2.247,
+      "research_reference_stop": 96.13,
+      "fundamentals": {
+        "published": "2026-11-03",
+        "period": "Q3 2026",
+        "GAAP_EPS": 3.49,
+        "prior_EPS": 3.39,
+        "FY2026_GAAP_EPS_guidance": [
+          5.05,
+          5.25
+        ],
+        "nine_month_OCF_million": 1352.441,
+        "nine_month_capex_million": 2091.631,
+        "cashflow_scope": "Pinnacle West consolidated, not APS; OCF less capex is a simple calculation and excludes construction contributions/other investing flows."
+      },
+      "valuation": {
+        "price": 102.87,
+        "EPS_range": [
+          5.05,
+          5.25
+        ],
+        "PE_low": 19.594285714285714,
+        "PE_high": 20.37029702970297
+      },
+      "liquidity": {
+        "query_started_at_utc": "2026-11-18T03:41:26.014Z",
+        "received_at_utc": "2026-11-18T03:41:32.921Z",
+        "quote": {
+          "volume": {
+            "volume": 0
+          },
+          "last": {
+            "price": 102.83,
+            "ts": 1794949191,
+            "halted": false,
+            "is_close": false
+          },
+          "prior-close": {
+            "priorClose": 102.87
+          },
+          "avg-90d-usd-volume": {
+            "volume": 141058742
+          },
+          "bid-ask": {
+            "bid": 87.32000000000001,
+            "bid_size": 137,
+            "ask": 119,
+            "ask_size": 139
+          }
+        },
+        "spread": 31.679999999999993,
+        "spread_midpoint_percent": 30.709577355564164,
+        "bid_ask_timestamp": null,
+        "delay_status": null,
+        "execution_verified": false
+      },
+      "conclusion": "不适合本次建仓",
+      "reason": "本次偏好高成长；公用事业EPS增长约3%、指引估值19.6–20.4倍，资本开支高于经营现金流，未建立与偏好匹配的低估依据。",
+      "next": "后续正式业绩及费率/融资更新；下一财报官方日期未确认。",
+      "event_date": null,
+      "event_time": null,
+      "overlap": "公用事业，与FTNT/NVDA直接业务重叠低，但利率和大盘风险仍存在。",
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "entry_limit": null,
+      "today_budget_including_fees": 0,
+      "actual_position_quantity": 0,
+      "working_orders": [],
+      "fundamental_review_completed": true,
+      "all_execution_conditions_verified": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/764622/000076462226000051/a8-kpnw093026exhibit991.htm",
+        "https://www.sec.gov/Archives/edgar/data/764622/000076462226000050/pnw-20260930.htm",
+        "https://github.com/Marla62/triple-screen-scan/blob/a0fae1a27c83e494578aeb903c012550ec7a1eaa/output/latest.json"
+      ]
+    },
+    {
+      "symbol": "WDAY",
+      "rank": 3,
+      "scan_as_of": "2026-11-17",
+      "scan_close": 182.8,
+      "ATR14_project_EWM": 7.38,
+      "research_reference_stop": 160.66,
+      "fundamentals": {
+        "published": "2026-08-27",
+        "period": "FY2027 Q2 ended 2026-07-31",
+        "revenue_million": 2649,
+        "revenue_growth": 0.128,
+        "subscription_growth": 0.139,
+        "quarter_OCF_million": 520,
+        "prior_quarter_comparable_OCF_million": 616,
+        "quarter_FCF_million": 460,
+        "prior_comparable_FCF_million": 588,
+        "GAAP_EPS": 2.57,
+        "GAAP_EPS_includes_tax_benefit": 1.52,
+        "adjusted_EPS": 2.75,
+        "Q3_subscription_growth_guidance": 0.12,
+        "FY2027_subscription_growth_guidance": 0.13,
+        "valuation_scope": "Single-quarter adjusted EPS annualized for a rough comparison, not TTM, forward annual guidance, or fair value."
+      },
+      "valuation": {
+        "price": 182.8,
+        "single_quarter_adjusted_EPS": 2.75,
+        "quarter_annualized_PE": 16.61818181818182,
+        "single_quarter_GAAP_EPS": 2.57,
+        "tax_benefit": 1.52
+      },
+      "liquidity": {
+        "query_started_at_utc": "2026-11-18T03:43:10.427Z",
+        "received_at_utc": "2026-11-18T03:43:20.832Z",
+        "quote": {
+          "volume": {
+            "volume": 0
+          },
+          "last": {
+            "price": 182.76,
+            "ts": 1794949192,
+            "halted": false,
+            "is_close": false
+          },
+          "prior-close": {},
+          "avg-90d-usd-volume": {
+            "volume": 490790854
+          },
+          "bid-ask": {
+            "bid": 181.1,
+            "bid_size": 107,
+            "ask": 195.37,
+            "ask_size": 142
+          }
+        },
+        "spread": 14.27000000000001,
+        "spread_midpoint_percent": 7.580949345233357,
+        "bid_ask_timestamp": null,
+        "delay_status": null,
+        "execution_verified": false
+      },
+      "conclusion": "等待条件",
+      "reason": "订阅增长仍在，但Q3指引放缓至12%，现金流下降；16.6倍是单季调整EPS简单年化，不能据此宣称便宜。财报临近，先等11/24盘后。",
+      "next": "11/24盘后财报，16:30 ET电话会＝11/25 05:30新加坡；复核订阅积压、FCF、SBC及发债后资金用途。",
+      "event_date": "2026-11-24",
+      "event_time": "16:30 America/New_York conference call; results after close",
+      "overlap": "企业软件和AI估值主题，与FTNT及NVDA/QQQM主题存在相关性，未量化相关系数。",
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "entry_limit": null,
+      "today_budget_including_fees": 0,
+      "actual_position_quantity": 0,
+      "working_orders": [],
+      "fundamental_review_completed": true,
+      "all_execution_conditions_verified": false,
+      "sources": [
+        "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-Fiscal-2027-Second-Quarter-Financial-Results/default.aspx",
+        "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-to-Announce-Fiscal-2027-Third-Quarter-Financial-Results-on-November-24-2026/default.aspx",
+        "https://github.com/Marla62/triple-screen-scan/blob/a0fae1a27c83e494578aeb903c012550ec7a1eaa/output/latest.json"
+      ]
+    },
+    {
+      "symbol": "FITB",
+      "rank": 4,
+      "scan_as_of": "2026-11-17",
+      "scan_close": 52.27,
+      "ATR14_project_EWM": 1.246,
+      "research_reference_stop": 48.53,
+      "fundamentals": {
+        "published": "2026-10-19",
+        "period": "Q3 2026",
+        "GAAP_EPS": 0.9,
+        "prior_GAAP_EPS": 0.91,
+        "adjusted_EPS": 1.13,
+        "net_interest_income_growth": 0.49,
+        "NII_growth_note": "Primarily reflects Comerica acquisition, not organic growth.",
+        "CET1": 0.1002,
+        "net_chargeoff_ratio": 0.0031,
+        "tangible_book_per_share_including_AOCI": 22.01,
+        "bank_cashflow_scope": "Bank assessed through CET1, deposits, funding and credit quality rather than industrial free cash flow."
+      },
+      "valuation": {
+        "price": 52.27,
+        "tangible_book_inc_AOCI": 22.01,
+        "PTBV": 2.3748296228986825,
+        "quarterly_adjusted_EPS": 1.13,
+        "quarter_annualized_PE": 11.5641592920354
+      },
+      "liquidity": {
+        "query_started_at_utc": "2026-11-18T03:43:10.427Z",
+        "received_at_utc": "2026-11-18T03:43:18.746Z",
+        "quote": {
+          "volume": {
+            "volume": 0
+          },
+          "last": {
+            "price": 52.45,
+            "ts": 1794960319,
+            "halted": false,
+            "is_close": false
+          },
+          "prior-close": {
+            "priorClose": 52.27
+          },
+          "avg-90d-usd-volume": {
+            "volume": 332935873
+          },
+          "bid-ask": {
+            "bid": 44.5,
+            "bid_size": 194,
+            "ask": 57.68,
+            "ask_size": 136
+          }
+        },
+        "spread": 13.18,
+        "spread_midpoint_percent": 25.79761205715404,
+        "bid_ask_timestamp": null,
+        "delay_status": null,
+        "execution_verified": false
+      },
+      "conclusion": "等待条件",
+      "reason": "NII同比+49%主要由并购贡献，EPS0.90较上年0.91未增长；2.37倍含AOCI有形账面值不构成明显低估依据，先看整合后每股回报与存款成本。",
+      "next": "后续资本、信贷质量和整合收益更新；下一财报官方日期未确认，不拿2027年度日程代替2026Q4日期。",
+      "event_date": null,
+      "event_time": null,
+      "overlap": "银行，和科技业务直接重叠较低；新增利率与信贷周期敞口。",
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "entry_limit": null,
+      "today_budget_including_fees": 0,
+      "actual_position_quantity": 0,
+      "working_orders": [],
+      "fundamental_review_completed": true,
+      "all_execution_conditions_verified": false,
+      "sources": [
+        "https://ir.53.com/news/news-details/2026/Fifth-Third-Bancorp-Reports-Third-Quarter-2026-Earnings/default.aspx",
+        "https://ir.53.com/news/default.aspx",
+        "https://ir.53.com/events/default.aspx",
+        "https://github.com/Marla62/triple-screen-scan/blob/a0fae1a27c83e494578aeb903c012550ec7a1eaa/output/latest.json"
+      ]
+    },
+    {
+      "symbol": "UNH",
+      "rank": 5,
+      "scan_as_of": "2026-11-17",
+      "scan_close": 389.68,
+      "ATR14_project_EWM": 11.621,
+      "research_reference_stop": 354.82,
+      "fundamentals": {
+        "published": "2026-10-13",
+        "period": "Q3 2026",
+        "revenue_billion": 112.7,
+        "adjusted_EPS": 4.69,
+        "OCF_billion": 5.1,
+        "medical_cost_ratio": 0.884,
+        "FY2026_adjusted_EPS_minimum": 20.5,
+        "valuation_scope": "Price divided by minimum full-year adjusted EPS guidance; <=19.01x only if EPS reaches at least the guidance floor, not an exact TTM PE."
+      },
+      "valuation": {
+        "price": 389.68,
+        "minimum_adjusted_guidance": 20.5,
+        "PE_using_floor": 19.008780487804877
+      },
+      "liquidity": {
+        "query_started_at_utc": "2026-11-18T03:44:05.784Z",
+        "received_at_utc": "2026-11-18T03:44:13.093Z",
+        "quote": {
+          "volume": {
+            "volume": 717
+          },
+          "last": {
+            "price": 388.5,
+            "ts": 1794968145,
+            "halted": false,
+            "is_close": false
+          },
+          "prior-close": {},
+          "avg-90d-usd-volume": {
+            "volume": 2038741693
+          },
+          "bid-ask": {
+            "bid": 388.07,
+            "bid_size": 83,
+            "ask": 389.5,
+            "ask_size": 101
+          }
+        },
+        "spread": 1.4300000000000068,
+        "spread_midpoint_percent": 0.3678125442082403,
+        "bid_ask_timestamp": null,
+        "delay_status": null,
+        "execution_verified": false
+      },
+      "conclusion": "等待条件",
+      "reason": "全年调整EPS指引底线对应不高于19.0倍（须实现指引），但医疗赔付率88.4%、监管及Medicare风险仍需观察；不凭超卖信号建立修复仓。",
+      "next": "2027正式指引、医疗成本及监管披露；官网未列下一财报日期，本次未确认。",
+      "event_date": null,
+      "event_time": null,
+      "overlap": "医疗保险/服务，与FTNT/NVDA直接业务重叠低，VOO穿透未量化。",
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "entry_limit": null,
+      "today_budget_including_fees": 0,
+      "actual_position_quantity": 0,
+      "working_orders": [],
+      "fundamental_review_completed": true,
+      "all_execution_conditions_verified": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm",
+        "https://www.unitedhealthgroup.com/investors.html",
+        "https://github.com/Marla62/triple-screen-scan/blob/a0fae1a27c83e494578aeb903c012550ec7a1eaa/output/latest.json"
+      ]
+    },
+    {
+      "symbol": "DHR",
+      "rank": 6,
+      "scan_as_of": "2026-11-17",
+      "scan_close": 225.77,
+      "ATR14_project_EWM": 6.225,
+      "research_reference_stop": 207.09,
+      "fundamentals": {
+        "published": "2026-10-21",
+        "period": "Q3 2026 continuing operations",
+        "revenue_million": 6554,
+        "revenue_growth": 0.085,
+        "core_growth": 0.03,
+        "core_growth_excluding_respiratory": 0.055,
+        "adjusted_EPS": 2.11,
+        "OCF_million": 1886,
+        "FCF_million": 1632,
+        "FY2026_adjusted_EPS_guidance": [
+          8.57,
+          8.62
+        ],
+        "Q4_core_growth_guidance": 0.03,
+        "acquisition_note": "Masimo acquisition and integration affect financing and adjusted/GAAP comparison."
+      },
+      "valuation": {
+        "price": 225.77,
+        "EPS_range": [
+          8.57,
+          8.62
+        ],
+        "PE_low": 26.19141531322506,
+        "PE_high": 26.344224037339558
+      },
+      "liquidity": {
+        "query_started_at_utc": "2026-11-18T03:44:43.841Z",
+        "received_at_utc": "2026-11-18T03:44:54.277Z",
+        "quote": {
+          "volume": {
+            "volume": 0
+          },
+          "last": {
+            "price": 225.68,
+            "ts": 1794949198,
+            "halted": false,
+            "is_close": false
+          },
+          "prior-close": {},
+          "avg-90d-usd-volume": {
+            "volume": 914334975
+          },
+          "bid-ask": {
+            "bid": 210.18,
+            "bid_size": 142,
+            "ask": 241,
+            "ask_size": 273
+          }
+        },
+        "spread": 30.819999999999993,
+        "spread_midpoint_percent": 13.661953100758009,
+        "bid_ask_timestamp": null,
+        "delay_status": null,
+        "execution_verified": false
+      },
+      "conclusion": "等待条件",
+      "reason": "现金流改善，但总收入8.5%与核心收入3%须分开；26.2–26.3倍全年调整盈利指引未显示足够价格优势，并购整合需要后续验证。",
+      "next": "下一业绩/2027指引，核对核心增长、Masimo整合、现金流及融资成本；下一财报官方日期未确认。",
+      "event_date": null,
+      "event_time": null,
+      "overlap": "生命科学/诊断设备，与FTNT/NVDA直接重叠低；与VEEV同属生命科学客户链，拟新增均0。",
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "entry_limit": null,
+      "today_budget_including_fees": 0,
+      "actual_position_quantity": 0,
+      "working_orders": [],
+      "fundamental_review_completed": true,
+      "all_execution_conditions_verified": false,
+      "sources": [
+        "https://investors.danaher.com/2026-10-21-Danaher-Reports-Third-Quarter-2026-Results",
+        "https://github.com/Marla62/triple-screen-scan/blob/a0fae1a27c83e494578aeb903c012550ec7a1eaa/output/latest.json"
+      ]
+    }
+  ],
+  "remaining_gaps": [
+    "PNW/FITB/UNH/DHR下一财报官方日期未确认；VEEV已核12/3日期，精确发布/电话会时刻未确认。",
+    "股票盘口为非常规时段，bid/ask无独立时间戳、延迟状态未知；期权为FROZEN，不能视为当前可成交报价。",
+    "净值减现金及逐仓标记仍差-44.67美元，复查未核平，原因未知。",
+    "11/12新增NVDA 1股的原始理由、归属与退出条件未知。",
+    "个人最大额外亏损、等待期限、保费预算、买Put权限、合约专属交割清单及未来费用未知。",
+    "PA年度序列7/28到7/29有异常断点，完整资金流未独立对账。",
+    "同一FTNT股票成交在IBKR与台账相差2秒，部分佣金有精度差；保留原记录，不重复追加。"
+  ]
+}

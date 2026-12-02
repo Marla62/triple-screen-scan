@@ -1,0 +1,92 @@
+{
+  "report_date": "2026-11-11",
+  "recorded_at_utc": "2026-11-11T03:24:32.161665+00:00",
+  "source_sha": "53cf368d8926144bfed415a0f16294f72d9a5278",
+  "scan_as_of": "2026-11-10",
+  "candidate_count": 2,
+  "covered_count": 2,
+  "fundamental_reviews_completed": 2,
+  "complete_candidate_reviews": 0,
+  "execution_ready_count": 0,
+  "new_buy_recommendations": 0,
+  "candidate_conclusions": [
+    {
+      "symbol": "TEAM",
+      "conclusion": "资料不足（执行核查未完成；基本面判断为等待条件）",
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "entry_limit": null,
+      "fundamental_source": "https://investors.atlassian.com/news/news-details/2026/Atlassian-Announces-First-Quarter-Fiscal-Year-2027-Results/default.aspx",
+      "financial_release_date": "2026-11-05",
+      "fundamentals": {
+        "revenue_million": 1772,
+        "revenue_yoy": 0.24,
+        "cloud_revenue_yoy": 0.31,
+        "free_cash_flow_million": 463,
+        "GAAP_EPS": 0.35,
+        "adjusted_EPS": 1.65,
+        "SBC_million": 356.487,
+        "FY2027_revenue_growth_guidance": 0.1375,
+        "FY2027_Data_Center_growth_guidance": -0.16
+      },
+      "valuation": {
+        "price_source": "https://github.com/Marla62/triple-screen-scan/blob/53cf368d8926144bfed415a0f16294f72d9a5278/output/latest.json",
+        "price_as_of": "2026-11-10",
+        "price": 148.6,
+        "quarterly_adjusted_EPS_times_4_multiple": 22.515151515151516,
+        "quarterly_GAAP_EPS_times_4_multiple": 106.14285714285714,
+        "assumption": "简单单季乘4情景，非TTM、非盈利预测或公允价值。"
+      },
+      "reason": "云业务增长较强，但全年总收入增长指引13.75%、数据中心业务下滑及约20.1%收入的SBC仍需消化；单季年化调整盈利22.5倍不能单独证明低估。",
+      "next": "下一次核查先补官方公告、SEC事件和常规盘口；下一季检验云迁移、续约、增速及SBC。账户约束恢复后另定数量和价格。",
+      "liquidity": "当日可执行bid/ask、深度及费用未知；旧日成交量不替代当日可成交性。",
+      "overlap": "与已有QQQM/VOO中的大型成长及软件主题有重叠；本次拟新增为0，未量化ETF穿透权重。",
+      "next_earnings_date": null
+    },
+    {
+      "symbol": "IFF",
+      "conclusion": "资料不足（执行核查未完成；基本面判断为等待条件）",
+      "today_quantity": 0,
+      "conditional_quantity": null,
+      "entry_limit": null,
+      "fundamental_source": "https://ir.iff.com/news-releases/news-release-details/iff-reports-third-quarter-2026-results",
+      "financial_release_date": "2026-11-03",
+      "fundamentals": {
+        "continuing_Q3_sales_billion": 1.94,
+        "reported_sales_yoy": 0.04,
+        "continuing_GAAP_EPS": -0.5,
+        "adjusted_EPS_ex_amortization": 0.83,
+        "nine_month_operating_cash_flow_million": 820,
+        "nine_month_free_cash_flow_million": 371,
+        "cash_flow_scope": "含持续与终止经营",
+        "food_ingredients_divestiture_expected_close": "2027-Q2-end"
+      },
+      "valuation": {
+        "price_source": "https://github.com/Marla62/triple-screen-scan/blob/53cf368d8926144bfed415a0f16294f72d9a5278/output/latest.json",
+        "price_as_of": "2026-11-10",
+        "price": 83.17,
+        "quarterly_adjusted_EPS_times_4_multiple": 25.05120481927711,
+        "assumption": "简单单季乘4情景，非TTM、非全年指引；出售业务后须重建可比盈利口径。"
+      },
+      "reason": "现金流改善，但当季持续经营GAAP亏损、单季年化调整盈利约25.1倍；出售业务尚待完成，含终止经营现金流不能直接外推给未来持续经营。",
+      "next": "补完整公告、下一财报官方日期与常规盘口；下一经营更新检查Q4盈利转弱、剥离进度及正常化现金流。账户约束恢复后重新估值。",
+      "liquidity": "当日可执行bid/ask、深度及费用未知；网页数据存在日期不一致。",
+      "overlap": "香精香料/材料消费链，相比FTNT和NVDA直接业务重叠较低；已有VOO可能持有，未量化穿透权重。",
+      "next_earnings_date": null
+    }
+  ],
+  "new_trades_appended": 0,
+  "orders_submitted": false,
+  "new_option_contracts_today": 0,
+  "hedging_conclusion": "优先处理FTNT超额敞口并保留现金；新增Put、Call和滚仓均0张。已有Call与100股合并复核，减少股票须先处理覆盖；盘口和保费预算不足，不能形成可执行新方案。",
+  "report_completeness": "partial",
+  "remaining_gaps": [
+    "今日有效订单、分币种及已结算现金、PA收益接口三次读取均失败（首次Internal error，其后Transport send error）；保留11/10旧观测但不视为当前状态。",
+    "当次摘要净值与摘要现金加逐仓市值相差-48.11美元，原因未核平；相邻接口并非同步估值，不能据此推断漏仓或资金流。",
+    "股票和期权持仓估值未附行情时间戳；常规收盘历史与期权盘口查询失败，估值不是可成交价。成功查询在03:17:49 UTC前返回，未独立记录逐接口精确返回时间。",
+    "TEAM、IFF基本面和估值已复核；下一财报官方日期、最新完整公告/SEC事件核查和当日常规盘口未完成，逐票执行核查仍不完整。",
+    "候选市场数据检索出现搜索摘要与打开页面日期不一致；未使用其11/10成交量或旧盘口作为当日报价依据。",
+    "FTNT期权乘数100由已核实成交金额支持，实际交割清单、行权结算细节及买Put权限未独立补齐；新增保费预算、额外可承受亏损、等保本期限未知。",
+    "今日PA不可得；旧序列仅至11/6且YTD有异常断点，完整资金流不足，无法核实今日/月/年收益或资金流调整后峰值回撤。"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "record_type": "real_brokerage_snapshot",
+  "observed_at_utc": "2026-10-29T02:41:43Z",
+  "report_date": "2026-10-29",
+  "source": "IBKR read-only queries around 10:41-10:42 Asia/Singapore; quote timestamps not supplied",
+  "account_summary": {
+    "currency": "USD",
+    "net_liquidation": 18154.7,
+    "equity_with_loan_value": 18152.5,
+    "buying_power": 71107.79,
+    "gross_position_value": 1430.69,
+    "total_cash_value": 16721.81,
+    "available_funds": 17776.95,
+    "initial_margin": 375.56,
+    "maintenance_margin": 357.67,
+    "excess_liquidity": 17794.83,
+    "dividends": 0,
+    "leverage": "0.08"
+  },
+  "balances": [
+    {
+      "currency": "BASE",
+      "cash_balance": 16721.8109,
+      "settled_cash": 16721.8109,
+      "net_liquidation_value": 18154.7031,
+      "stock_market_value": 1430.69,
+      "unrealized_pnl": -49.47,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    },
+    {
+      "currency": "USD",
+      "cash_balance": 16721.8109,
+      "settled_cash": 16721.8109,
+      "net_liquidation_value": 18154.7031,
+      "stock_market_value": 1430.69,
+      "unrealized_pnl": -49.47,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    }
+  ],
+  "positions": [
+    {
+      "contract_id": 4815747,
+      "contract_description": "NVDA",
+      "position": 2,
+      "market_price": 212.5399933,
+      "market_value": 425.0799866,
+      "currency": "USD",
+      "average_price": 236.47535,
+      "unrealized_pnl": -47.8707134,
+      "daily_pnl": -5.68002315,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 449738108,
+      "contract_description": "QQQM",
+      "position": 1,
+      "market_price": 294.01000975,
+      "market_value": 294.01000975,
+      "currency": "USD",
+      "average_price": 297.73916025,
+      "unrealized_pnl": -3.7291505,
+      "daily_pnl": -4.6999817,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 136155102,
+      "contract_description": "VOO",
+      "position": 1,
+      "market_price": 706.39001465,
+      "market_value": 706.39001465,
+      "currency": "USD",
+      "average_price": 709.46996025,
+      "unrealized_pnl": -3.0799456,
+      "daily_pnl": -3.51000975,
+      "asset_class": "STK"
+    }
+  ],
+  "orders": [],
+  "recent_trades": [
+    {
+      "trade_id": "00030e5e.6f60c340.01.01",
+      "symbol": "VOO",
+      "company_name": "VANGUARD S&P 500 ETF",
+      "sec_type": "STK",
+      "currency": "USD",
+      "side": "BUY",
+      "size": 1,
+      "price": 709.1195,
+      "stop_price": 0,
+      "formatted_price": "709.12",
+      "order_type": "LIMIT",
+      "tif": "DAY",
+      "description": "709.12 Limit, Day",
+      "trade_time": "2026-10-28T16:08:15Z",
+      "exchange": "DARK",
+      "commission": 0.35046,
+      "net_amount": 709.1195,
+      "realized_pnl": 0,
+      "order_id": 555812197
+    },
+    {
+      "trade_id": "00010193.6ae24cc3.01.01",
+      "symbol": "QQQM",
+      "company_name": "INVESCO NASDAQ 100 ETF",
+      "sec_type": "STK",
+      "currency": "USD",
+      "side": "BUY",
+      "size": 1,
+      "price": 297.39,
+      "stop_price": 0,
+      "formatted_price": "297.39",
+      "order_type": "LIMIT",
+      "tif": "DAY",
+      "description": "297.39 Limit, Day",
+      "trade_time": "2026-10-28T16:06:45Z",
+      "exchange": "NASDAQ",
+      "commission": 0.34916,
+      "net_amount": 297.39,
+      "realized_pnl": 0,
+      "order_id": 555812122
+    },
+    {
+      "trade_id": "0000f9be.6adff829.01.01",
+      "symbol": "PANW",
+      "company_name": "PALO ALTO NETWORKS INC",
+      "sec_type": "STK",
+      "currency": "USD",
+      "side": "SELL",
+      "size": 1,
+      "price": 391,
+      "stop_price": 0,
+      "formatted_price": "391",
+      "order_type": "LIMIT",
+      "tif": "OVT",
+      "description": "391 Limit, Ovt",
+      "trade_time": "2026-10-27T01:19:05Z",
+      "exchange": "OVERNIGHT",
+      "commission": 0.357915,
+      "net_amount": 391,
+      "realized_pnl": 44.498585,
+      "order_id": 1537237905
+    }
+  ],
+  "scan": {
+    "source": "https://github.com/Marla62/triple-screen-scan/blob/main/output/latest.json",
+    "as_of": "2026-10-28",
+    "generated_at": "2026-10-29T02:31:52+00:00",
+    "strategy": "bb_revert",
+    "research_only": true,
+    "candidates": [
+      "FFIV",
+      "SOLV",
+      "ADM",
+      "VLO"
+    ],
+    "market": {
+      "symbol": "SPY",
+      "close": 772.31,
+      "sma200": 728.15
+    },
+    "warnings": [
+      "NDX fallback list",
+      "Missing EA/VYLR/WBD",
+      "HUBB stale excluded"
+    ]
+  },
+  "notes": [
+    "Summary stock value 1430.69 differs from per-position sum 1425.480011; sources not synchronized.",
+    "NAV minus cash minus summary stocks = 2.20 USD unexplained residual.",
+    "No orders placed; no commit or push.",
+    "2026-10-29 follow-up: user explicitly confirmed both ETFs as long-term; original broker snapshot time retained."
+  ],
+  "allocation_confirmation": {
+    "date": "2026-10-29",
+    "VOO": "long_term_core",
+    "QQQM": "long_term_growth",
+    "source": "用户明确：VOO和QQQM都按长期持有，帮我更新台账，再看看后续怎么分批加仓。",
+    "unclassified_positions": []
+  }
+}

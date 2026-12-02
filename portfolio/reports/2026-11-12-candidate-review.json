@@ -1,0 +1,18 @@
+{
+  "report_date": "2026-11-12",
+  "recorded_at_utc": "2026-11-12T03:03:30.387424+00:00",
+  "source_sha": "12106ad7778928756428764a9c5bce0194d45f7c",
+  "scan_as_of": "2026-11-11",
+  "candidate_count": 0,
+  "covered_count": 0,
+  "fundamental_reviews_completed": 0,
+  "complete_candidate_reviews": 0,
+  "candidate_conclusions": [],
+  "new_buy_recommendations": 0,
+  "reason": "最新有效扫描确为0候选；不沿用昨日TEAM/IFF信号。现有FTNT集中度和现金约束仍阻止新增长期资金部署。",
+  "scope": "完整覆盖本次扫描的空候选集合，不代表全市场没有投资机会。",
+  "today_quantity": 0,
+  "entry_limit": null,
+  "conditional_quantity": null,
+  "orders_submitted": false
+}

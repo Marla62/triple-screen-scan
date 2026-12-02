@@ -1,0 +1,202 @@
+{
+  "report_date": "2026-11-18",
+  "recorded_at_utc": "2026-11-18T03:59:18.832000+00:00",
+  "conclusion": "优先复核FTNT超额98股与现有Call的组合退出并保留现金；新增Put、Call、滚仓均0张，减股前处理Call覆盖。",
+  "today_new_option_contracts": 0,
+  "orders_submitted": false,
+  "baseline": {
+    "stock_quantity": 100,
+    "call_quantity": -1,
+    "stock_mark": 125.98999785,
+    "call_mark": 4.7922182,
+    "net_mark_value": 12119.777965,
+    "combined_unrealized_pnl": -665.508635,
+    "net_liquidation": 17249.27
+  },
+  "contract_evidence": {
+    "existing_call": "FTNT 2026-12-18 130 Call short 1",
+    "research_put": "FTNT 2026-12-18 120 Put long 1 for comparison, recommended 0",
+    "trading_class": "FTNT",
+    "multiplier": 100,
+    "multiplier_source": "IBKR本月成交666美元/6.66/1张=100，与台账及标准类别一致。",
+    "deliverable_independently_verified": false,
+    "standard_contract_reference": "https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications",
+    "style_and_settlement": "American and physical for standard contracts; specific deliverable not independently confirmed"
+  },
+  "quote_reference": {
+    "FTNT": {
+      "query_started_at_utc": "2026-11-18T03:40:17.638Z",
+      "received_at_utc": null,
+      "quote": {
+        "volume": {
+          "volume": 519
+        },
+        "last": {
+          "price": 124.46000000000001,
+          "ts": 1794949193,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 602757694
+        },
+        "option-open-interest": {
+          "callInterest": 41442,
+          "putInterest": 24134
+        },
+        "bid-ask": {
+          "bid": 124,
+          "bid_size": 155,
+          "ask": 127.2,
+          "ask_size": 113
+        }
+      }
+    },
+    "FTNT_call": {
+      "query_started_at_utc": "2026-11-18T03:44:05.784Z",
+      "received_at_utc": "2026-11-18T03:44:21.425Z",
+      "quote": {
+        "last": {
+          "price": 4.75,
+          "ts": 1794948900,
+          "halted": false,
+          "is_close": false
+        },
+        "top-status": {
+          "status": "FROZEN"
+        },
+        "prior-close": {},
+        "option-open-interest": {
+          "callInterest": 315,
+          "putInterest": 0
+        },
+        "bid-ask": {
+          "bid": 4.05,
+          "bid_size": 1346,
+          "ask": 5.6000000000000005,
+          "ask_size": 2211
+        }
+      }
+    },
+    "FTNT_put120": {
+      "query_started_at_utc": "2026-11-18T03:44:05.784Z",
+      "received_at_utc": "2026-11-18T03:44:18.852Z",
+      "quote": {
+        "last": {
+          "price": 5.2,
+          "ts": 1794948666,
+          "halted": false,
+          "is_close": false
+        },
+        "option-midpoint-iv": {
+          "dailyIv": 0.03150364080662343,
+          "annualIv": 0.5001047938045913,
+          "isValid": true
+        },
+        "top-status": {
+          "status": "FROZEN"
+        },
+        "option-open-interest": {
+          "callInterest": 0,
+          "putInterest": 929
+        },
+        "bid-ask": {
+          "bid": 4.4,
+          "bid_size": 527,
+          "ask": 5.45,
+          "ask_size": 1346
+        }
+      }
+    }
+  },
+  "cashflows": {
+    "today_proposed_premium": 0,
+    "research_put_ask_cost_ex_fees": 545,
+    "call_close_ask_cost_ex_fees": 560,
+    "call_close_plus_put_ex_fees": 1105,
+    "verified_call_opening_net_credit": 664.95398,
+    "cumulative_insurance_paid": null,
+    "future_fees": null,
+    "put_cost_nav_pct": 3.1595539985170387,
+    "put_cost_stock_pct": 4.325740211924291
+  },
+  "comparison": {
+    "collar_worst_from_current_mark": -664.7779649999993,
+    "collar_best_from_current_mark": 335.2220350000007,
+    "collar_best_from_original_cost": -330.28657699999917
+  },
+  "expiry_scenarios": [
+    {
+      "change": 0.2,
+      "ST": 151.19,
+      "covered_call": 880.2220350000007,
+      "reduce98_closecall": -30.37817570000152,
+      "protective_put_after_call_close": 1894.2220350000007,
+      "add_put_to_existing_collar": 335.2220350000007,
+      "account_pct": {
+        "covered_call": 5.102952385811114,
+        "reduce98_closecall": -0.176112819267143,
+        "protective_put_after_call_close": 10.981462027088686,
+        "add_put_to_existing_collar": 1.943398387294075
+      }
+    },
+    {
+      "change": 0,
+      "ST": 125.99,
+      "covered_call": 479.2220350000007,
+      "reduce98_closecall": -80.77817570000116,
+      "protective_put_after_call_close": -625.7779649999993,
+      "add_put_to_existing_collar": -65.77796499999931,
+      "account_pct": {
+        "covered_call": 2.7782163245169254,
+        "reduce98_closecall": -0.4682990972951386,
+        "protective_put_after_call_close": -3.6278518743111983,
+        "add_put_to_existing_collar": -0.3813376740001131
+      }
+    },
+    {
+      "change": -0.1,
+      "ST": 113.39,
+      "covered_call": -780.7779649999993,
+      "reduce98_closecall": -105.97817570000007,
+      "protective_put_after_call_close": -1224.7779649999993,
+      "add_put_to_existing_collar": -664.7779649999993,
+      "account_pct": {
+        "covered_call": -4.526440626183017,
+        "reduce98_closecall": -0.6143922363091311,
+        "protective_put_after_call_close": -7.100462599286807,
+        "add_put_to_existing_collar": -3.853948398975721
+      }
+    },
+    {
+      "change": -0.3,
+      "ST": 88.19,
+      "covered_call": -3300.7779649999993,
+      "reduce98_closecall": -156.37817570000152,
+      "protective_put_after_call_close": -1224.7779649999993,
+      "add_put_to_existing_collar": -664.7779649999993,
+      "account_pct": {
+        "covered_call": -19.1357545275829,
+        "reduce98_closecall": -0.9065785143371372,
+        "protective_put_after_call_close": -7.100462599286807,
+        "add_put_to_existing_collar": -3.853948398975721
+      }
+    }
+  ],
+  "scenario_method": "到2026-12-18到期，其他资产不变，基准为当前股票减Call标记12119.777965。假设股票按125.98999785标记成交，买平Call用冻结ask5.60，买Put用冻结ask5.45，非同步可成交报价。情景为参考股价+20%、0%、-10%、-30%，不代表预测。减98股方案先买平Call；保护Put方案先买平Call保留100股；领口保留现有Call并买1张Put，不重复卖Call。排除未来费用、税、股息、利息和提前指派。",
+  "original_cost_reference": {
+    "stock_total_with_entry_fee": 13450.240557,
+    "call_net_credit": 664.95398,
+    "expiry_break_even": 127.85286577,
+    "expiry_max_profit_ex_future_fees": 214.71342300000083
+  },
+  "next_review": "下一常规时段重查报价、权限、费用及覆盖；每天复核集中度，最迟12/11复核12/18到期处理，不自动滚仓。",
+  "remaining_gaps": [
+    "股票盘口为非常规时段，bid/ask无独立时间戳、延迟状态未知；期权为FROZEN，不能视为当前可成交报价。",
+    "净值减现金及逐仓标记仍差-44.67美元，复查未核平，原因未知。",
+    "11/12新增NVDA 1股的原始理由、归属与退出条件未知。",
+    "个人最大额外亏损、等待期限、保费预算、买Put权限、合约专属交割清单及未来费用未知。",
+    "PA年度序列7/28到7/29有异常断点，完整资金流未独立对账。"
+  ]
+}

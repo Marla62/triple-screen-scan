@@ -1,0 +1,340 @@
+{
+  "report_date": "2026-11-05",
+  "scope": "All seven candidates in freshly retrieved GitHub main scan; official filings/releases, valuation proxies and IBKR overnight liquidity checked. Regular-session execution readiness is not established.",
+  "candidate_count": 7,
+  "covered_count": 7,
+  "new_buy_recommendations": 0,
+  "today_total_quantity": 0,
+  "budget_including_fees": 0,
+  "price_conditions": "无当日有效买入价。先恢复账户集中度、现金目标与对账，之后按最新财报、估值及常规报价重新制定计划；不得直接用扫描参考价、3×ATR线或旧350美元框架下单。",
+  "review_records": [
+    {
+      "symbol": "MPC",
+      "conclusion": "不适合本次建仓",
+      "today_quantity": 0,
+      "reason": "炼油裂解价差和营运资金推动本季高利润；低单季年化倍数不能证明长期便宜，当前也没有新增现金容量。",
+      "next_review": "下次经营更新核对正常化炼油利润、营运资金回吐与年底资产出售进度；组合约束恢复后重做估值。",
+      "financial_date": "2026-11-03",
+      "facts": "Q3调整EPS26.93美元；前9月合并经营现金流221.80亿美元，其中营运资金贡献54.5亿美元；MPC拟出售中部炼厂及相关资产，预计年底完成。",
+      "valuation_basis": "392.68/(26.93*4)=3.65倍；仅单季年化假设，非TTM、非全年预测、非正常化盈利估值。",
+      "theme": "炼油/中游；与PSX同主题，与OXY共同受能源价格周期影响；现有ETF存在间接行业敞口，未量化穿透权重。",
+      "sources": [
+        "https://ir.marathonpetroleum.com/investor/news-releases/news-details/2026/Marathon-Petroleum-Corp--Reports-Third-Quarter-2026-Results/default.aspx",
+        "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000071/mpc-20260930.htm"
+      ],
+      "scan_close": 392.68,
+      "liquidity": {
+        "volume": {
+          "volume": 189
+        },
+        "last": {
+          "price": 388.27,
+          "ts": 1793844270,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 986494644
+        },
+        "bid-ask": {
+          "bid": 378,
+          "bid_size": 149,
+          "ask": 405,
+          "ask_size": 65
+        }
+      },
+      "entry": {
+        "today_quantity": 0,
+        "budget_including_fees": 0,
+        "limit_price": null,
+        "valid_date": "2026-11-05",
+        "ready_to_submit": false,
+        "reason": "炼油裂解价差和营运资金推动本季高利润；低单季年化倍数不能证明长期便宜，当前也没有新增现金容量。"
+      }
+    },
+    {
+      "symbol": "OXY",
+      "conclusion": "等待条件",
+      "today_quantity": 0,
+      "reason": "降债与现金流改善值得观察，但Q2高油价盈利不能外推，11/9盘后财报将更新产量、油价及降债信息。",
+      "next_review": "美东11/9盘后财报及11/10 13:00 ET电话会后，检查实际油价、FCF、债务与资本开支；账户约束恢复后再定价格和股数。",
+      "financial_date": "2026-08-05",
+      "facts": "Q2持续经营调整EPS2.40美元，经营现金流51亿美元、营运资金前FCF30亿美元；本金债务降至118亿美元。",
+      "valuation_basis": "57.33/(2.40*4)=5.97倍；仅Q2年化假设，不能代表Q3或中周期盈利。",
+      "theme": "上游油气；与MPC、PSX非相同商业模式，但能源商品与宏观风险重叠。",
+      "sources": [
+        "https://www.oxy.com/news/news-releases/occidental-announces-2nd-quarter-2026-results/",
+        "https://www.oxy.com/news/news-releases/occidental-to-announce-third-quarter-results-monday-november-9-2026--hold-conference-call-tuesday-november-10-2026/"
+      ],
+      "scan_close": 57.33,
+      "liquidity": {
+        "volume": {
+          "volume": 3559
+        },
+        "last": {
+          "price": 57.28,
+          "ts": 1793848561,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {
+          "priorClose": 57.33
+        },
+        "avg-90d-usd-volume": {
+          "volume": 488567569
+        },
+        "bid-ask": {
+          "bid": 57.11,
+          "bid_size": 101,
+          "ask": 57.24,
+          "ask_size": 193
+        }
+      },
+      "entry": {
+        "today_quantity": 0,
+        "budget_including_fees": 0,
+        "limit_price": null,
+        "valid_date": "2026-11-05",
+        "ready_to_submit": false,
+        "reason": "降债与现金流改善值得观察，但Q2高油价盈利不能外推，11/9盘后财报将更新产量、油价及降债信息。"
+      }
+    },
+    {
+      "symbol": "ZBRA",
+      "conclusion": "等待条件",
+      "today_quantity": 0,
+      "reason": "有机需求及现金流支持长期复核；毛利受存储器成本影响，债务与并购整合仍需评估；当前组合及现金约束未恢复。",
+      "next_review": "优先在FTNT集中度与现金恢复后核对正常化利润、毛利与净债务，再定首仓估值和DAY价格；旧350美元框架不自动恢复。",
+      "financial_date": "2026-11-03",
+      "facts": "Q3收入16.14亿美元、同比+22.3%、有机+11.3%；调整EPS4.95美元；调整毛利率46.0%，同比降220bp；前9个月FCF6.61亿美元，总债务25.78亿美元，全年FCF预期至少10亿美元。",
+      "valuation_basis": "332.44/(4.95*4)=16.79倍；仅Q3调整EPS年化假设，非公司全年指引或公允价值。",
+      "theme": "自动化/工业技术；与AME存在自动化资本开支主题重叠，与现有科技成长仓也有宏观需求重叠。",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/877212/000162828026069148/zbraex99120261003.htm"
+      ],
+      "scan_close": 332.44,
+      "liquidity": {
+        "volume": {
+          "volume": 15
+        },
+        "last": {
+          "price": 332.46,
+          "ts": 1793825995,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 194712104
+        },
+        "bid-ask": {
+          "bid": 300.03000000000003,
+          "bid_size": 41,
+          "ask": 362.55,
+          "ask_size": 42
+        }
+      },
+      "entry": {
+        "today_quantity": 0,
+        "budget_including_fees": 0,
+        "limit_price": null,
+        "valid_date": "2026-11-05",
+        "ready_to_submit": false,
+        "reason": "有机需求及现金流支持长期复核；毛利受存储器成本影响，债务与并购整合仍需评估；当前组合及现金约束未恢复。"
+      }
+    },
+    {
+      "symbol": "PSX",
+      "conclusion": "等待条件",
+      "today_quantity": 0,
+      "reason": "降债和现金流强，但高炼油价差令低单季倍数失真；须用中周期利润评估，且不得与MPC同时当作独立分散配置。",
+      "next_review": "下次经营更新核对裂解价差回落下的现金流、化工利润、净债务和新项目资本开支；组合容量恢复后重估。",
+      "financial_date": "2026-10-28",
+      "facts": "Q3调整EPS14.08美元，经营现金流72.81亿美元、剔除营运资金61.85亿美元，资本开支与投资6.80亿美元；净债务127亿美元，炼厂利用率98%。",
+      "valuation_basis": "259.63/(14.08*4)=4.61倍；仅单季年化假设，不能把周期高利润当稳定盈利。",
+      "theme": "炼油/中游/化工；与MPC高度同主题，与OXY也共享能源周期风险。",
+      "sources": [
+        "https://investor.phillips66.com/financial-information/news-releases/news-release-details/2026/Phillips-66-Reports-Third-Quarter-Results-Delivers-98-Refining-Utilization-and-Strong-Midstream-Volumes/default.aspx"
+      ],
+      "scan_close": 259.63,
+      "liquidity": {
+        "volume": {
+          "volume": 0
+        },
+        "last": {
+          "price": 258.04,
+          "ts": 1793837474,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {
+          "priorClose": 259.63
+        },
+        "avg-90d-usd-volume": {
+          "volume": 739654782
+        },
+        "bid-ask": {
+          "bid": 250,
+          "bid_size": 80,
+          "ask": 270.69,
+          "ask_size": 83
+        }
+      },
+      "entry": {
+        "today_quantity": 0,
+        "budget_including_fees": 0,
+        "limit_price": null,
+        "valid_date": "2026-11-05",
+        "ready_to_submit": false,
+        "reason": "降债和现金流强，但高炼油价差令低单季倍数失真；须用中周期利润评估，且不得与MPC同时当作独立分散配置。"
+      }
+    },
+    {
+      "symbol": "PLTR",
+      "conclusion": "不适合本次建仓",
+      "today_quantity": 0,
+      "reason": "增长强，但单季年化盈利估值仍高；新增合同增长与确认收入增长不同，当前不再增加高估值AI敞口。",
+      "next_review": "后续合同及季度申报更新核对收入兑现、TCV、SBC、税率与稀释；估值和组合重叠改善后重评。",
+      "financial_date": "2026-11-02",
+      "facts": "Q3收入23.13亿美元、同比+96%；经营现金流12.05亿美元、调整FCF12.16亿美元；TCV同比+6%，SBC3.19亿美元；全年调整FCF指引48–50亿美元。",
+      "valuation_basis": "171.70/(0.44*4)=97.56倍；Q3 GAAP/调整EPS均0.44美元，单季年化并非TTM或全年指引。",
+      "theme": "AI软件；与NVDA、QQQM、VOO的科技/AI风险重叠；FTNT也涉及企业IT预算。",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm"
+      ],
+      "scan_close": 171.7,
+      "liquidity": {
+        "volume": {
+          "volume": 22179
+        },
+        "last": {
+          "price": 169.3,
+          "ts": 1793850173,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 4747203575
+        },
+        "bid-ask": {
+          "bid": 169.02,
+          "bid_size": 136,
+          "ask": 169.3,
+          "ask_size": 193
+        }
+      },
+      "entry": {
+        "today_quantity": 0,
+        "budget_including_fees": 0,
+        "limit_price": null,
+        "valid_date": "2026-11-05",
+        "ready_to_submit": false,
+        "reason": "增长强，但单季年化盈利估值仍高；新增合同增长与确认收入增长不同，当前不再增加高估值AI敞口。"
+      }
+    },
+    {
+      "symbol": "ILMN",
+      "conclusion": "不适合本次建仓",
+      "today_quantity": 0,
+      "reason": "现金转化改善，但约42倍调整盈利指引尚缺足够增长支撑；新加坡项目未披露可量化收入和利润，不能用项目规模补估值。",
+      "next_review": "11/10、11/17投资者会议及下一次业绩更新，核查有机增长、关税调整、中国敞口和新项目经济贡献。",
+      "financial_date": "2026-10-29",
+      "facts": "Q3收入11.29亿美元、同比+4.2%、有机+4.8%；FCF3.78亿美元；全年剔除关税返还调整EPS5.40–5.45美元；11/2公布新加坡SG-INSIGHT项目。",
+      "valuation_basis": "226.54/5.45至226.54/5.40=41.57–41.95倍；公司2026年调整EPS指引，已剔除关税返还。",
+      "theme": "测序/生命科学，较现有科技仓有业务差异，但仍受成长股估值与资本开支周期影响。",
+      "sources": [
+        "https://investor.illumina.com/news-releases/news-release-details/illumina-reports-financial-results-third-quarter-fiscal-year-8",
+        "https://illumina.gcs-web.com/news-releases/news-release-details/illumina-selected-help-bring-precision-medicine-everyday",
+        "https://investor.illumina.com/"
+      ],
+      "scan_close": 226.54,
+      "liquidity": {
+        "volume": {
+          "volume": 61
+        },
+        "last": {
+          "price": 226.94,
+          "ts": 1793826958,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 635351589
+        },
+        "bid-ask": {
+          "bid": 225.33,
+          "bid_size": 107,
+          "ask": 242.42000000000002,
+          "ask_size": 116
+        }
+      },
+      "entry": {
+        "today_quantity": 0,
+        "budget_including_fees": 0,
+        "limit_price": null,
+        "valid_date": "2026-11-05",
+        "ready_to_submit": false,
+        "reason": "现金转化改善，但约42倍调整盈利指引尚缺足够增长支撑；新加坡项目未披露可量化收入和利润，不能用项目规模补估值。"
+      }
+    },
+    {
+      "symbol": "AME",
+      "conclusion": "等待条件",
+      "today_quantity": 0,
+      "reason": "利润、经营现金流和上调指引支持独立长期研究；当前约28倍调整EPS指引并无明显低估证据，Indicor整合与组合容量仍需复核。",
+      "next_review": "与ZBRA一同优先长期复核；先恢复集中度及现金目标，再检查有机订单、Indicor整合、现金转化和估值，另定DAY价格与整股预算。",
+      "financial_date": "2026-11-03",
+      "facts": "Q3收入22.20亿美元、同比+17%，调整EPS2.21美元、同比+17%；经营现金流5.606亿美元、同比+27%，FCF/净利润转化124%；全年调整EPS指引上调至8.53–8.57美元，Q3完成Indicor收购。",
+      "valuation_basis": "237.09/8.57至237.09/8.53=27.67–27.79倍；公司2026年调整EPS指引，非GAAP估值或公允价值。",
+      "theme": "工业仪器/自动化；可降低软件和芯片业务集中，但与ZBRA及工业需求仍重叠。",
+      "sources": [
+        "https://www.ametek.com/newsroom/news/investor/2026/november/ametek-announces-record-third-quarter-2026-results-and-raises-full-year-guidance"
+      ],
+      "scan_close": 237.09,
+      "liquidity": {
+        "volume": {
+          "volume": 0
+        },
+        "last": {
+          "price": 237.12,
+          "ts": 1793825994,
+          "halted": false,
+          "is_close": false
+        },
+        "prior-close": {},
+        "avg-90d-usd-volume": {
+          "volume": 332667849
+        },
+        "bid-ask": {
+          "bid": 217.66,
+          "bid_size": 57,
+          "ask": 260,
+          "ask_size": 62
+        }
+      },
+      "entry": {
+        "today_quantity": 0,
+        "budget_including_fees": 0,
+        "limit_price": null,
+        "valid_date": "2026-11-05",
+        "ready_to_submit": false,
+        "reason": "利润、经营现金流和上调指引支持独立长期研究；当前约28倍调整EPS指引并无明显低估证据，Indicor整合与组合容量仍需复核。"
+      }
+    }
+  ],
+  "execution_ready": false,
+  "remaining_gaps": [
+    "IBKR汇总股票市值与逐仓收盘重估差48.90美元，复查未对齐。",
+    "常规交易时段的实时价差、深度和实际费用尚未核验；当前为收盘/盘后/夜盘混合参考。",
+    "完整资金流、月度交易损益及YTD收益断点未完成审计。",
+    "FTNT最长等待期限、允许额外亏损和实际卖出费用未知。"
+  ],
+  "candidate_data_gaps": [],
+  "sources_are_not_exhaustive_intraday_news_audit": true,
+  "recorded_at_utc": "2026-11-05T04:04:43Z",
+  "source_sha": "c5024b7fe657c1dea4bfdefe0f202c10841da06c",
+  "scan_as_of": "2026-11-04"
+}

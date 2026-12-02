@@ -1,0 +1,249 @@
+{
+  "report_date": "2026-11-12",
+  "recorded_at_utc": "2026-11-12T03:03:30.387424+00:00",
+  "conclusion": "优先处理FTNT超额98股并保留现金；新增Put、Call和滚仓均0张。减股票须先买平已有Call或同步组合处理，避免失去覆盖。",
+  "existing_stock_quantity": 100,
+  "existing_call_quantity": -1,
+  "expiry": "2026-12-18",
+  "strike": 130,
+  "multiplier": 100,
+  "multiplier_evidence": "IBKR已核实6.66每股×1张对应666美元；标准FTNT交易类别。独立交割清单未知。",
+  "new_option_contracts_today": 0,
+  "executable_new_proposal": false,
+  "quotes": [
+    {
+      "contract_id": 70236214,
+      "queried_at": "2026-11-12 02:57:18 UTC",
+      "result": {
+        "data": {
+          "volume": {
+            "volume": 66
+          },
+          "last": {
+            "price": 127.8,
+            "ts": 1794439482,
+            "halted": false,
+            "is_close": false
+          },
+          "top-status": {
+            "status": "REALTIME"
+          },
+          "option-greeks": {},
+          "option-open-interest": {
+            "callInterest": 28129,
+            "putInterest": 29510
+          },
+          "bid-ask": {
+            "bid": 127.87,
+            "bid_size": 104,
+            "ask": 128.2,
+            "ask_size": 129
+          }
+        },
+        "isError": false
+      }
+    },
+    {
+      "contract_id": 740967224,
+      "queried_at": "2026-11-12 02:57:18 UTC",
+      "result": {
+        "data": {
+          "volume": {
+            "volume": 46
+          },
+          "last": {
+            "price": 6.3500000000000005,
+            "ts": 1794428721,
+            "halted": false,
+            "is_close": false
+          },
+          "top-status": {
+            "status": "FROZEN"
+          },
+          "option-greeks": {},
+          "option-open-interest": {
+            "callInterest": 348,
+            "putInterest": 0
+          },
+          "bid-ask": {
+            "bid": 5.75,
+            "bid_size": 1723,
+            "ask": 6.9,
+            "ask_size": 376
+          }
+        },
+        "isError": false
+      }
+    }
+  ],
+  "put_scenarios_not_recommendations": [
+    {
+      "description": "FTNT DEC 18 '26 120 Put",
+      "strike": 120.0,
+      "expiry": "2026-12-18",
+      "hypothetical_contracts": 1,
+      "today_recommended_contracts": 0,
+      "status": "FROZEN",
+      "queried_at_utc": "2026-11-12 02:56:48 UTC",
+      "bid": 3.3000000000000003,
+      "ask": 3.65,
+      "spread": 0.34999999999999964,
+      "last_trade_at_utc": "2026-11-11T19:48:25+00:00",
+      "volume_returned_units_unverified": 25,
+      "open_interest": 879,
+      "new_premium_before_fees": 365.0,
+      "premium_over_stock_value": 0.028544615011357695,
+      "premium_over_nav": 0.02100173077277163,
+      "collar_min_original_cost_pnl_before_new_fees": -1150.2865772499993,
+      "collar_max_original_cost_pnl_before_new_fees": -150.28657724999925,
+      "collar_min_change_from_current_mark_before_new_fees": -521.1170600000005,
+      "collar_max_change_from_current_mark_before_new_fees": 478.8829399999995,
+      "hypothetical_expiry_outcomes": [
+        {
+          "stock_price": 90,
+          "original_cost_pnl": -1150.2865772499993,
+          "change_from_mark": -521.1170600000005,
+          "account_change": -0.02998454848005011
+        },
+        {
+          "stock_price": 110,
+          "original_cost_pnl": -1150.2865772499993,
+          "change_from_mark": -521.1170600000005,
+          "account_change": -0.02998454848005011
+        },
+        {
+          "stock_price": 127.87,
+          "original_cost_pnl": -363.28657724999925,
+          "change_from_mark": 265.8829399999995,
+          "account_change": 0.015298635405350636
+        },
+        {
+          "stock_price": 130,
+          "original_cost_pnl": -150.28657724999925,
+          "change_from_mark": 478.8829399999995,
+          "account_change": 0.0275544399385023
+        },
+        {
+          "stock_price": 140,
+          "original_cost_pnl": -150.28657724999925,
+          "change_from_mark": 478.8829399999995,
+          "account_change": 0.0275544399385023
+        }
+      ],
+      "executable": false,
+      "limitations": "冻结盘口；新费用、买Put权限及独立交割规格未核实，保费预算未知；标准100股合约为情景假设。"
+    },
+    {
+      "description": "FTNT DEC 18 '26 125 Put",
+      "strike": 125.0,
+      "expiry": "2026-12-18",
+      "hypothetical_contracts": 1,
+      "today_recommended_contracts": 0,
+      "status": "FROZEN",
+      "queried_at_utc": "2026-11-12 02:56:48 UTC",
+      "bid": 4.75,
+      "ask": 6,
+      "spread": 1.25,
+      "last_trade_at_utc": "2026-11-11T18:18:00+00:00",
+      "volume_returned_units_unverified": 37,
+      "open_interest": 1236,
+      "new_premium_before_fees": 600,
+      "premium_over_stock_value": 0.04692265481319073,
+      "premium_over_nav": 0.034523393051131446,
+      "collar_min_original_cost_pnl_before_new_fees": -885.2865772499993,
+      "collar_max_original_cost_pnl_before_new_fees": -385.28657724999925,
+      "collar_min_change_from_current_mark_before_new_fees": -256.1170600000005,
+      "collar_max_change_from_current_mark_before_new_fees": 243.8829399999995,
+      "hypothetical_expiry_outcomes": [
+        {
+          "stock_price": 90,
+          "original_cost_pnl": -885.2865772499993,
+          "change_from_mark": -256.1170600000005,
+          "account_change": -0.014736716549133722
+        },
+        {
+          "stock_price": 110,
+          "original_cost_pnl": -885.2865772499993,
+          "change_from_mark": -256.1170600000005,
+          "account_change": -0.014736716549133722
+        },
+        {
+          "stock_price": 127.87,
+          "original_cost_pnl": -598.2865772499993,
+          "change_from_mark": 30.882939999999508,
+          "account_change": 0.0017769731269908207
+        },
+        {
+          "stock_price": 130,
+          "original_cost_pnl": -385.28657724999925,
+          "change_from_mark": 243.8829399999995,
+          "account_change": 0.014032777660142484
+        },
+        {
+          "stock_price": 140,
+          "original_cost_pnl": -385.28657724999925,
+          "change_from_mark": 243.8829399999995,
+          "account_change": 0.014032777660142484
+        }
+      ],
+      "executable": false,
+      "limitations": "冻结盘口；新费用、买Put权限及独立交割规格未核实，保费预算未知；标准100股合约为情景假设。"
+    }
+  ],
+  "net_original_credit_after_opening_fee": 664.95398,
+  "original_stock_cost_including_opening_fee": 13450.24055725,
+  "expiry_breakeven_before_exit_assignment_fees": 127.8528657725,
+  "expiry_max_pnl_before_exit_assignment_fees": 214.71342275000075,
+  "expiry_scenarios_hypothetical": [
+    {
+      "ST": 90,
+      "original_cost_pnl": -3785.286577249999,
+      "change_from_mark": -3156.1170600000005,
+      "account_change": -0.18159978296293572
+    },
+    {
+      "ST": 110,
+      "original_cost_pnl": -1785.2865772499993,
+      "change_from_mark": -1156.1170600000005,
+      "account_change": -0.06652180612583089
+    },
+    {
+      "ST": 127.87,
+      "original_cost_pnl": 1.7134227500007455,
+      "change_from_mark": 630.8829399999995,
+      "account_change": 0.03630036617812227
+    },
+    {
+      "ST": 127.8528657725,
+      "original_cost_pnl": -2.2737367544323206e-13,
+      "change_from_mark": 629.1695172499985,
+      "account_change": 0.03620177756635388
+    },
+    {
+      "ST": 130,
+      "original_cost_pnl": 214.71342275000075,
+      "change_from_mark": 843.8829399999995,
+      "account_change": 0.04855617071127393
+    },
+    {
+      "ST": 140,
+      "original_cost_pnl": 214.71342275000075,
+      "change_from_mark": 843.8829399999995,
+      "account_change": 0.04855617071127393
+    }
+  ],
+  "exit_all_at_stock_bid_call_frozen_ask_pnl_before_new_fees": -688.2865772499993,
+  "exit_illustration_not_executable": true,
+  "remaining_gaps": [
+    "相邻接口并非同步估值：摘要净值减现金与逐仓市值为-15.47美元；未核平，不据此补造资金流或仓位。",
+    "持仓估值无行情时间戳；Call与两个Put报价均FROZEN，bid/ask自身无时间戳，不能作为当日可执行平仓或保护报价。",
+    "原FTNT个人开仓理由、保本等待期限、最大额外可承受亏损及保费预算未知；100股没有单票额度豁免。",
+    "期权乘数100有成交现金流证据，但实际交割清单、行权结算细节及买Put权限未独立补齐；新交易费用未知。"
+  ],
+  "next_review": [
+    "2026-11-12 22:30 Asia/Singapore常规开盘后刷新两腿与费用",
+    "2026-11-13 04:15 Asia/Singapore FTNT BMO会议",
+    "任何减股或期权操作前",
+    "2026-12-18到期前"
+  ]
+}

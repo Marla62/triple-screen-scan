@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "record_type": "real_brokerage_snapshot",
+  "observed_at_utc": "2026-10-30T02:54:38Z",
+  "query_window_singapore": "2026-10-30 10:54–10:57 Asia/Singapore",
+  "report_date": "2026-10-30",
+  "source": "IBKR read-only account queries; position quote timestamps not supplied. Summary retry succeeded; performance separately queried at 02:57 UTC.",
+  "account_summary": {
+    "currency": "USD",
+    "net_liquidation": 18138.08,
+    "equity_with_loan_value": 18134.86,
+    "buying_power": 71055.74,
+    "gross_position_value": 1413.05,
+    "total_cash_value": 16721.81,
+    "available_funds": 17763.94,
+    "initial_margin": 370.93,
+    "maintenance_margin": 353.26,
+    "excess_liquidity": 17781.6,
+    "dividends": 0,
+    "leverage": "0.08"
+  },
+  "balances": [
+    {
+      "currency": "BASE",
+      "cash_balance": 16721.81,
+      "settled_cash": 16721.81,
+      "net_liquidation_value": 18138.082,
+      "stock_market_value": 1413.05,
+      "unrealized_pnl": -67.11,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    },
+    {
+      "currency": "USD",
+      "cash_balance": 16721.81,
+      "settled_cash": 16721.81,
+      "net_liquidation_value": 18138.082,
+      "stock_market_value": 1413.05,
+      "unrealized_pnl": -67.11,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    }
+  ],
+  "positions": [
+    {
+      "contract_id": 4815747,
+      "contract_description": "NVDA",
+      "position": 2,
+      "market_price": 208.27000425,
+      "market_value": 416.5400085,
+      "currency": "USD",
+      "average_price": 236.47535,
+      "unrealized_pnl": -56.4106915,
+      "daily_pnl": -10.7799988,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 449738108,
+      "contract_description": "QQQM",
+      "position": 1,
+      "market_price": 288.07998655,
+      "market_value": 288.07998655,
+      "currency": "USD",
+      "average_price": 297.7392,
+      "unrealized_pnl": -9.65921345,
+      "daily_pnl": -6.45001225,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 136155102,
+      "contract_description": "VOO",
+      "position": 1,
+      "market_price": 700.4500122,
+      "market_value": 700.4500122,
+      "currency": "USD",
+      "average_price": 709.47,
+      "unrealized_pnl": -9.0199878,
+      "daily_pnl": -6.8699951,
+      "asset_class": "STK"
+    }
+  ],
+  "orders": [],
+  "recent_trades": [
+    {
+      "symbol": "VOO",
+      "company_name": "VANGUARD S&P 500 ETF",
+      "sec_type": "STK",
+      "currency": "USD",
+      "side": "BUY",
+      "size": 1,
+      "price": 709.1195,
+      "stop_price": 0,
+      "formatted_price": "709.12",
+      "order_type": "LIMIT",
+      "tif": "DAY",
+      "description": "709.12 Limit, Day",
+      "trade_time": "2026-10-28T16:08:15Z",
+      "exchange": "DARK",
+      "commission": 0.35046,
+      "net_amount": 709.1195,
+      "realized_pnl": 0
+    },
+    {
+      "symbol": "QQQM",
+      "company_name": "INVESCO NASDAQ 100 ETF",
+      "sec_type": "STK",
+      "currency": "USD",
+      "side": "BUY",
+      "size": 1,
+      "price": 297.39,
+      "stop_price": 0,
+      "formatted_price": "297.39",
+      "order_type": "LIMIT",
+      "tif": "DAY",
+      "description": "297.39 Limit, Day",
+      "trade_time": "2026-10-28T16:06:45Z",
+      "exchange": "NASDAQ",
+      "commission": 0.34916,
+      "net_amount": 297.39,
+      "realized_pnl": 0
+    },
+    {
+      "symbol": "PANW",
+      "company_name": "PALO ALTO NETWORKS INC",
+      "sec_type": "STK",
+      "currency": "USD",
+      "side": "SELL",
+      "size": 1,
+      "price": 391,
+      "stop_price": 0,
+      "formatted_price": "391",
+      "order_type": "LIMIT",
+      "tif": "OVT",
+      "description": "391 Limit, Ovt",
+      "trade_time": "2026-10-27T01:19:05Z",
+      "exchange": "OVERNIGHT",
+      "commission": 0.357915,
+      "net_amount": 391,
+      "realized_pnl": 44.498585
+    }
+  ],
+  "performance": {
+    "method": "TWR",
+    "currency": "USD",
+    "as_of": "20261029",
+    "queried_at_utc": "2026-10-30T02:57:18Z",
+    "periods": {
+      "1D": {
+        "start_date": "20261028",
+        "end_date": "20261029",
+        "return_fraction": -0.00144902,
+        "start_nav": 18164.402535448102,
+        "end_nav": 18138.082000000002
+      },
+      "7D": {
+        "start_date": "20261022",
+        "end_date": "20261029",
+        "return_fraction": 0.00100235,
+        "start_nav": 18119.9195713992,
+        "end_nav": 18138.082000000002
+      },
+      "MTD": {
+        "start_date": "20260930",
+        "end_date": "20261029",
+        "return_fraction": -0.00859009,
+        "start_nav": 18295.239844454598,
+        "end_nav": 18138.082000000002
+      },
+      "1M": {
+        "start_date": "20260928",
+        "end_date": "20261029",
+        "return_fraction": -0.0067774,
+        "start_nav": 18261.849844448097,
+        "end_nav": 18138.082000000002
+      }
+    },
+    "ytd": {
+      "raw_reported_return_fraction": -0.93932205,
+      "accepted_for_reporting": false,
+      "reason": "存在异常断点，未核对资金划转与历史修订，不作为可信年度收益或全历史回撤",
+      "anomalies": [
+        {
+          "date": "20260729",
+          "previous_date": "20260728",
+          "nav_before": 12248.680557422,
+          "nav_after": 26.50326443,
+          "implied_daily_return": -0.9516963669425207
+        }
+      ]
+    }
+  },
+  "scan": {
+    "source": "https://github.com/Marla62/triple-screen-scan/blob/4c36a5a9eefc8fba0def0249ca7298d71f22481f/output/latest.json",
+    "source_branch": "main",
+    "source_sha": "4c36a5a9eefc8fba0def0249ca7298d71f22481f",
+    "as_of": "2026-10-29",
+    "generated_at": "2026-10-30T02:51:45+00:00",
+    "strategy": "bb_revert",
+    "research_only": true,
+    "out_of_sample_validated": false,
+    "implementation_version": "2026-10-28-v1",
+    "candidates": [
+      "FTNT",
+      "FFIV",
+      "AMZN",
+      "VLO"
+    ],
+    "market": {
+      "available": true,
+      "symbol": "SPY",
+      "date": "2026-10-29",
+      "close": 769.36,
+      "sma200": 728.53,
+      "above_sma": true
+    },
+    "status": {
+      "started_at": "2026-10-30T02:50:25+00:00",
+      "errors": [
+        "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
+        "纳斯达克 100 来源 invesco_qqq 失败: HTTPError('406 Client Error: Not Acceptable for url: https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ')",
+        "纳斯达克 100 名单全部来源失败，使用内置兜底名单",
+        "yfinance 缺 3 只，尝试 stooq 兜底",
+        "1 只数据日期 ≠ 2026-10-29，已排除候选: HUBB"
+      ],
+      "missing": [
+        "EA",
+        "VYLR",
+        "WBD"
+      ],
+      "strategy": "bb_revert",
+      "mode": "daily",
+      "sp500_count": 503,
+      "ndx_wikipedia_bytes": 226064,
+      "ndx_wikipedia_tables": [
+        "11x2:0|1",
+        "2x3:Category|All-Time Hig|All-Time Hig",
+        "41x4:Year|Closing leve|Change in In|Change in In",
+        "31x3:Milestone (c|Date of Reco|Trading Days",
+        "3x3:Milestone (c|Date of Reco|Trading Days",
+        "1x2:vteList of N|vteList of N",
+        "4x3:vteNasdaq, I|vteNasdaq, I|vteNasdaq, I",
+        "34x2:vteStock mar|vteStock mar",
+        "2x2:0|1",
+        "4x2:0|1",
+        "5x2:0|1",
+        "5x2:0|1"
+      ],
+      "ndx_source": "fallback",
+      "ndx_count": 100,
+      "universe_size": 518,
+      "market_source": "SPY",
+      "priced": 515,
+      "as_of": "2026-10-29",
+      "elapsed_sec": 79.5
+    },
+    "backtest_tickers_with_data": 513
+  },
+  "allocation_confirmation": {
+    "date": "2026-10-29",
+    "NVDA": "long_term_growth",
+    "VOO": "long_term_core",
+    "QQQM": "long_term_growth",
+    "unclassified_positions": []
+  },
+  "notes": [
+    "Per-position market values sum to 1405.07, while account summary reports 1413.05; asynchronous source values, not reconciled.",
+    "NAV minus cash and summary equity value is 3.22 USD; source of residual not confirmed.",
+    "BASE and USD are duplicate presentations of the same USD balance, not two balances to sum.",
+    "YTD performance has a large discontinuity on 2026-07-29; do not report as verified annual loss or use to conclude full-history drawdown passed.",
+    "No new trades after reconciliation. No orders placed; no commit, push, local scan or strategy change."
+  ]
+}

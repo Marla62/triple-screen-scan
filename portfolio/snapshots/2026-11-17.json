@@ -1,0 +1,282 @@
+{
+  "date": "2026-11-17",
+  "observed_at_utc": "2026-11-17T11:44:09.789Z",
+  "observation_note": "账户批次约19:44新加坡时间；行情/期权及PA后续相邻查询，非同一收盘快照。",
+  "summary": {
+    "currency": "USD",
+    "net_liquidation": 17088.84,
+    "equity_with_loan_value": 17516.7,
+    "buying_power": 53109.14,
+    "gross_position_value": 14864.04,
+    "total_cash_value": 3080.52,
+    "available_funds": 13277.29,
+    "initial_margin": 4239.41,
+    "maintenance_margin": 3858.35,
+    "excess_liquidity": 13658.35,
+    "dividends": 0,
+    "leverage": "0.87"
+  },
+  "balances": [
+    {
+      "currency": "BASE",
+      "cash_balance": 3080.52,
+      "settled_cash": 3080.52,
+      "net_liquidation_value": 17088.8362,
+      "stock_market_value": 14436.18,
+      "unrealized_pnl": -1115.32,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    },
+    {
+      "currency": "USD",
+      "cash_balance": 3080.52,
+      "settled_cash": 3080.52,
+      "net_liquidation_value": 17088.8362,
+      "stock_market_value": 14436.18,
+      "unrealized_pnl": -1115.32,
+      "realized_pnl": 0,
+      "exchange_rate": 1
+    }
+  ],
+  "positions": [
+    {
+      "contract_id": 70236214,
+      "contract_description": "FTNT",
+      "position": 100,
+      "market_price": 123.2602997,
+      "market_value": 12326.02997,
+      "currency": "USD",
+      "average_price": 134.502406,
+      "unrealized_pnl": -1124.21063,
+      "daily_pnl": -0.97003,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 740967224,
+      "contract_description": "FTNT Dec18'26 130 CALL @AMEX",
+      "position": -1,
+      "market_price": 4.21107005,
+      "market_value": -421.107005,
+      "currency": "USD",
+      "average_price": 6.64954,
+      "unrealized_pnl": 243.846995,
+      "daily_pnl": 3.892995,
+      "asset_class": "OPT"
+    },
+    {
+      "contract_id": 4815747,
+      "contract_description": "NVDA",
+      "position": 3,
+      "market_price": 158.0700073,
+      "market_value": 474.2100219,
+      "currency": "USD",
+      "average_price": 210.74993333,
+      "unrealized_pnl": -158.0397781,
+      "daily_pnl": 5.7900219,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 449738108,
+      "contract_description": "QQQM",
+      "position": 1,
+      "market_price": 274.10998535,
+      "market_value": 274.10998535,
+      "currency": "USD",
+      "average_price": 297.7392,
+      "unrealized_pnl": -23.62921465,
+      "daily_pnl": 1.61998535,
+      "asset_class": "STK"
+    },
+    {
+      "contract_id": 136155102,
+      "contract_description": "VOO",
+      "position": 2,
+      "market_price": 681.3200073,
+      "market_value": 1362.6400146,
+      "currency": "USD",
+      "average_price": 704.17995,
+      "unrealized_pnl": -45.7198854,
+      "daily_pnl": 2.1200146,
+      "asset_class": "STK"
+    }
+  ],
+  "orders": [],
+  "saved_instruction_count": 0,
+  "trades_query": {
+    "period": "DAYS_7",
+    "observed_at_utc": "2026-11-17T11:44:09.801Z",
+    "returned_count": 1,
+    "new_records_appended": 0,
+    "note": "11/12 NVDA1股已于11/16入账，按成交字段去重。"
+  },
+  "scan": {
+    "source": "direct GitHub main resolved to immutable SHA",
+    "main_sha": "104e25ee4828e00fb7d5263fb788cf839b56abc0",
+    "as_of": "2026-11-16",
+    "generated_at": "2026-11-17T11:30:11+00:00",
+    "strategy": "bb_revert",
+    "candidate_count": 1,
+    "candidate_tickers": [
+      "RVTY"
+    ],
+    "market": {
+      "available": true,
+      "symbol": "SPY",
+      "date": "2026-11-16",
+      "close": 739.95,
+      "sma200": 732.16,
+      "above_sma": true
+    },
+    "health": {
+      "universe_size": 518,
+      "priced": 514,
+      "strategy_tickers_with_data": 512,
+      "missing": [
+        "APO",
+        "EA",
+        "VYLR",
+        "WBD"
+      ],
+      "ndx_source": "fallback",
+      "warnings": [
+        "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
+        "纳斯达克 100 来源 invesco_qqq 失败: HTTPError('406 Client Error: Not Acceptable for url: https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ')",
+        "纳斯达克 100 名单全部来源失败，使用内置兜底名单",
+        "yfinance 缺 4 只，尝试 stooq 兜底"
+      ]
+    }
+  },
+  "scan_main_sha_observed": "104e25ee4828e00fb7d5263fb788cf839b56abc0",
+  "performance": {
+    "source": "IBKR PortfolioAnalyst",
+    "portfolio_measure": "TWR",
+    "observed_at_utc": "2026-11-17T11:45:46.960Z",
+    "source_last_successful_update": "2026-11-17 11:45:46",
+    "source_timestamp_timezone": "not specified by tool",
+    "period_summaries": {
+      "1D": {
+        "last_date": "20261117",
+        "last_cumulative_return": 0.00023481,
+        "last_nav": 17087.95829
+      },
+      "7D": {
+        "last_date": "20261117",
+        "last_cumulative_return": -0.00346338,
+        "last_nav": 17087.95829
+      },
+      "MTD": {
+        "last_date": "20261117",
+        "last_cumulative_return": -0.05661558,
+        "last_nav": 17087.95829
+      },
+      "1M": {
+        "last_date": "20261117",
+        "last_cumulative_return": -0.0566576,
+        "last_nav": 17087.95829
+      }
+    },
+    "recent_1M": {
+      "start_date": "20261016",
+      "start_nav": 18114.269359461097,
+      "cps": [
+        0.0003088,
+        -2.593e-05,
+        0.0009661,
+        0.00031192,
+        0.00158881,
+        0.00269236,
+        0.00291661,
+        0.00276761,
+        0.00220451,
+        -4.454e-05,
+        -0.04690542,
+        -0.03564689,
+        -0.02791541,
+        -0.07234172,
+        -0.07375254,
+        -0.05682555,
+        -0.0533791,
+        -0.03690811,
+        -0.03373873,
+        -0.0413471,
+        -0.05687905,
+        -0.0566576
+      ],
+      "nav": [
+        18119.8630314611,
+        18113.799571464402,
+        18131.7695714546,
+        18119.9195713992,
+        18143.049571431802,
+        18163.039571448102,
+        18167.101656444804,
+        18164.402535448102,
+        18154.2025354513,
+        18113.462535444804,
+        17264.6120184546,
+        17468.5520184546,
+        17608.602018448102,
+        16803.8520184253,
+        16778.295998415502,
+        17084.9159984285,
+        17147.3459984481,
+        17445.7059984448,
+        17503.1168384448,
+        17365.2968384481,
+        17083.9468384513,
+        17087.95829
+      ],
+      "dates": [
+        "20261019",
+        "20261020",
+        "20261021",
+        "20261022",
+        "20261023",
+        "20261026",
+        "20261027",
+        "20261028",
+        "20261029",
+        "20261030",
+        "20261102",
+        "20261103",
+        "20261104",
+        "20261105",
+        "20261106",
+        "20261109",
+        "20261110",
+        "20261111",
+        "20261112",
+        "20261113",
+        "20261116",
+        "20261117"
+      ],
+      "frequency": "D"
+    },
+    "calculations": {
+      "method": "TWR",
+      "last_update": "2026-11-17 11:45:46",
+      "1D": 0.023481000000000002,
+      "MTD": -5.661557999999999,
+      "last_1M_peak_date": "20261027",
+      "current_drawdown_since_1M_peak_pct": -5.940096056440824,
+      "max_drawdown_in_1M_pct": -7.6446186288608775,
+      "max_drawdown_date": "20261106",
+      "YTD_anomaly": {
+        "before": "20260728",
+        "after": "20260729",
+        "return_before": 0.13099174,
+        "return_after": -0.94536899
+      }
+    },
+    "annual_return_verified": false,
+    "independent_cashflow_reconciliation_completed": false,
+    "active_pause_5pct_trigger_by_broker_TWR": true,
+    "monthly_trading_loss_3pct_measure_verified": false
+  },
+  "reconciliation": {
+    "nav_minus_cash_and_position_values": -7.562986850000016,
+    "reconciled": false
+  },
+  "broker_mutations": [],
+  "report_completeness": "account_scan_fundamentals_verified_execution_partial"
+}

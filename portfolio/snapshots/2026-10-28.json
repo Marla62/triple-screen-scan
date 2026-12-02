@@ -1,20 +1,25 @@
 {
   "schema_version": 1,
   "record_type": "real_brokerage_snapshot",
-  "observed_at_utc": "2026-10-28T08:22:17Z",
+  "observed_at_utc": "2026-10-28T11:31:31Z",
+  "query_interval_utc": {
+    "from": "2026-10-28T11:31:20Z",
+    "to": "2026-10-28T11:33:37Z"
+  },
+  "report_generated_at": "2026-10-28T19:39:14+08:00",
   "report_date": "2026-10-28",
-  "source": "IBKR read-only queries; account/positions queried approximately 08:20 UTC; market/history/performance separately",
+  "source": "IBKR read-only queries, approximately 19:31-19:33 Asia/Singapore; source fields queried asynchronously.",
   "account": {
     "currency": "USD",
-    "net_liquidation": 18170.48,
-    "equity_with_loan_value": 18168.28,
-    "buying_power": 72093.3,
-    "gross_position_value": 439.26,
+    "net_liquidation": 18170.3,
+    "equity_with_loan_value": 18168.1,
+    "buying_power": 72092.81,
+    "gross_position_value": 439.08,
     "total_cash_value": 17729.02,
-    "available_funds": 18023.32,
-    "initial_margin": 144.96,
-    "maintenance_margin": 131.78,
-    "excess_liquidity": 18036.5,
+    "available_funds": 18023.2,
+    "initial_margin": 144.9,
+    "maintenance_margin": 131.72,
+    "excess_liquidity": 18036.38,
     "dividends": 0,
     "leverage": "0.02"
   },
@@ -23,9 +28,9 @@
       "currency": "BASE",
       "cash_balance": 17729.02,
       "settled_cash": 17729.02,
-      "net_liquidation_value": 18170.48,
-      "stock_market_value": 439.26,
-      "unrealized_pnl": -33.69,
+      "net_liquidation_value": 18170.3,
+      "stock_market_value": 439.08,
+      "unrealized_pnl": -33.87,
       "realized_pnl": 0,
       "exchange_rate": 1
     },
@@ -33,30 +38,28 @@
       "currency": "USD",
       "cash_balance": 17729.02,
       "settled_cash": 17729.02,
-      "net_liquidation_value": 18170.48,
-      "stock_market_value": 439.26,
-      "unrealized_pnl": -33.69,
+      "net_liquidation_value": 18170.3,
+      "stock_market_value": 439.08,
+      "unrealized_pnl": -33.87,
       "realized_pnl": 0,
       "exchange_rate": 1
     }
   ],
   "positions": [
     {
-      "contract_id": 4815747,
       "contract_description": "NVDA",
       "position": 2,
-      "market_price": 219.66000365,
-      "market_value": 439.3200073,
+      "market_price": 219.56799315,
+      "market_value": 439.1359863,
       "currency": "USD",
       "average_price": 236.47535,
-      "unrealized_pnl": -33.6306927,
-      "daily_pnl": 3.4400073,
+      "unrealized_pnl": -33.8147137,
+      "daily_pnl": 3.2559863,
       "asset_class": "STK"
     }
   ],
   "orders": [
     {
-      "order_id": 457153501,
       "order_status": "EXPIRED",
       "order_type": "LIMIT",
       "side": "BUY",
@@ -71,13 +74,12 @@
   ],
   "performance": {
     "method": "TWR",
-    "source_updated_at_raw": "2026-10-28 08:20:29",
+    "source_updated_at_raw": "2026-10-28 11:31:31",
     "cutoff": "20261028",
-    "month_return": -0.00681925,
-    "daily_return": 0.00018596,
+    "month_return": -0.00682909,
+    "daily_return": 0.00017605,
     "completed_session_month_return": -0.00700391,
     "completed_session_date": "20261027",
-    "current_month_peak_drawdown": -0.012068525098740346,
     "year_validation": "unverified_discontinuity",
     "year_abrupt_steps": [
       {
@@ -85,41 +87,71 @@
         "day_return": -0.9516963669425207,
         "nav": 26.50326443
       }
-    ]
+    ],
+    "month_max_drawdown": -0.015150250658152897,
+    "month_current_drawdown_from_peak": -0.012078313091220982
   },
   "quotes": {
     "NVDA": {
       "snapshot": {
         "last": {
-          "price": 219.72,
-          "ts": 1793175197,
+          "price": 219.56,
+          "ts": 1793187099,
           "halted": false,
           "is_close": false
         },
         "change": {
-          "change": 1.7800000000000011,
-          "change_pct": 0.82
+          "change": 1.6200000000000045,
+          "change_pct": 0.74
         },
         "prior-close": {},
         "bid-ask": {
-          "bid": 219.6,
-          "bid_size": 3,
-          "ask": 219.70000000000002,
-          "ask_size": 5
+          "bid": 219.57,
+          "bid_size": 51,
+          "ask": 219.6,
+          "ask_size": 10
         }
       },
-      "last_at_utc": "2026-10-28T08:13:17+00:00",
+      "last_at_utc": "2026-10-28T11:31:39.000Z",
       "regular_close": 217.94,
       "regular_close_date": "2026-10-27",
-      "position_valuation_time": null
+      "held_sessions_including_entry": 14
+    },
+    "TSM": {
+      "snapshot": {
+        "last": {
+          "price": 438.19,
+          "ts": 1793187135,
+          "halted": false,
+          "is_close": false
+        },
+        "change": {
+          "change": 1.3199999999999932,
+          "change_pct": 0.3
+        },
+        "prior-close": {},
+        "bid-ask": {
+          "bid": 438,
+          "bid_size": 30,
+          "ask": 438.40000000000003,
+          "ask_size": 80
+        }
+      },
+      "last_at_utc": "2026-10-28T11:32:15.000Z",
+      "regular_close": 436.87,
+      "regular_close_date": "2026-10-27"
     }
   },
   "scanner": {
-    "source": "GitHub main direct fetch; no local output or historical cache fallback",
+    "source": "GitHub main direct fetch in this turn, pinned SHA; no local output or historical cache fallback",
+    "source_sha": "c846238724ed06df345e91c98fb1071b8c1dfb79",
+    "fetched_at_utc": "2026-10-28T11:31:20.053575+00:00",
+    "implementation_version": "2026-10-28-v1",
     "as_of": "2026-10-27",
-    "generated_at": "2026-10-28T07:29:57+00:00",
-    "fresh": true,
+    "generated_at": "2026-10-28T11:27:45+00:00",
     "strategy": "bb_revert",
+    "research_only": true,
+    "out_of_sample_validated": false,
     "market": {
       "available": true,
       "symbol": "SPY",
@@ -129,52 +161,6 @@
       "above_sma": true
     },
     "candidates": [
-      {
-        "ticker": "VLO",
-        "name": "Valero Energy",
-        "sector": "Energy",
-        "index": "SPX",
-        "strategy": "bb_revert",
-        "as_of": "2026-10-27",
-        "close": 387.34,
-        "high": 423.26,
-        "atr14": 18.682,
-        "atr_pct": 4.82,
-        "candidate": true,
-        "status": "新信号",
-        "signal_date": "2026-10-27",
-        "entry_mode": "next_open",
-        "entry_text": "次日开盘买入（参考价 = 收盘价）",
-        "buy_stop": null,
-        "ref_price": 387.34,
-        "initial_stop": 331.29,
-        "target": null,
-        "exit_text": "止损 = 入场价 − 3×ATR；收盘 ≥ 20 日均线(中轨) → 次日开盘卖出；最多持有 15 个交易日",
-        "risk_per_share": 56.046,
-        "shares_per_10k": 3,
-        "rsi2": 8.5,
-        "fi2": -131631552.0,
-        "w_hist_up": false,
-        "screen1": true,
-        "screen2": false,
-        "sim_state": "pending_open",
-        "sim_entry": null,
-        "sim_entry_date": null,
-        "sim_stop": null,
-        "bt_from": "2023-10-04",
-        "bt_trades": 5,
-        "bt_wins": 3,
-        "bt_win_rate": 0.6,
-        "bt_win_rate_lb": 0.23071993220883702,
-        "bt_avg_win": 0.07910667903754641,
-        "bt_avg_loss": -0.023906902731318347,
-        "bt_payoff": 3.3089472076997937,
-        "bt_expectancy": 0.037901246330000506,
-        "bt_profit_factor": 4.96342081154969,
-        "bt_avg_days": 12.6,
-        "bt_exp_per_day": 0.003008035423015913,
-        "rank": 1
-      },
       {
         "ticker": "SOLV",
         "name": "Solventum",
@@ -189,6 +175,7 @@
         "candidate": true,
         "status": "新信号",
         "signal_date": "2026-10-27",
+        "signal_score": 0.49764372389175576,
         "entry_mode": "next_open",
         "entry_text": "次日开盘买入（参考价 = 收盘价）",
         "buy_stop": null,
@@ -197,7 +184,7 @@
         "target": null,
         "exit_text": "止损 = 入场价 − 3×ATR；收盘 ≥ 20 日均线(中轨) → 次日开盘卖出；最多持有 15 个交易日",
         "risk_per_share": 6.368,
-        "shares_per_10k": 31,
+        "shares_per_10k": 7,
         "rsi2": 9.7,
         "fi2": -2635400.0,
         "w_hist_up": false,
@@ -212,14 +199,14 @@
         "bt_wins": 2,
         "bt_win_rate": 0.6666666666666666,
         "bt_win_rate_lb": 0.20765495512648788,
-        "bt_avg_win": 0.05551033188237969,
-        "bt_avg_loss": -0.11411487861870279,
-        "bt_payoff": 0.48644254416515553,
-        "bt_expectancy": -0.0010314049513144667,
-        "bt_profit_factor": 0.9728850883303111,
+        "bt_avg_win": 0.05548245868473789,
+        "bt_avg_loss": -0.11405796040894589,
+        "bt_payoff": 0.4864409155293491,
+        "bt_expectancy": -0.0010310143464900372,
+        "bt_profit_factor": 0.9728818310586982,
         "bt_avg_days": 3.3333333333333335,
-        "bt_exp_per_day": -0.00030942148539434,
-        "rank": 2
+        "bt_exp_per_day": -0.00030930430394701116,
+        "rank": 1
       },
       {
         "ticker": "TGT",
@@ -235,6 +222,7 @@
         "candidate": true,
         "status": "新信号",
         "signal_date": "2026-10-27",
+        "signal_score": 0.15394132755258444,
         "entry_mode": "next_open",
         "entry_text": "次日开盘买入（参考价 = 收盘价）",
         "buy_stop": null,
@@ -243,7 +231,7 @@
         "target": null,
         "exit_text": "止损 = 入场价 − 3×ATR；收盘 ≥ 20 日均线(中轨) → 次日开盘卖出；最多持有 15 个交易日",
         "risk_per_share": 12.872,
-        "shares_per_10k": 15,
+        "shares_per_10k": 3,
         "rsi2": 15.4,
         "fi2": -6191991.0,
         "w_hist_up": false,
@@ -258,18 +246,65 @@
         "bt_wins": 2,
         "bt_win_rate": 0.5,
         "bt_win_rate_lb": 0.15003570882017145,
-        "bt_avg_win": 0.056398015572545146,
-        "bt_avg_loss": -0.035551031211012385,
-        "bt_payoff": 1.5863960524181684,
-        "bt_expectancy": 0.01042349218076638,
-        "bt_profit_factor": 1.5863960524181684,
+        "bt_avg_win": 0.056369698643990995,
+        "bt_avg_loss": -0.03553338510693299,
+        "bt_payoff": 1.5863869562202952,
+        "bt_expectancy": 0.010418156768529002,
+        "bt_profit_factor": 1.5863869562202952,
         "bt_avg_days": 7.25,
-        "bt_exp_per_day": 0.0014377230594160525,
+        "bt_exp_per_day": 0.001436987140486759,
+        "rank": 2
+      },
+      {
+        "ticker": "VLO",
+        "name": "Valero Energy",
+        "sector": "Energy",
+        "index": "SPX",
+        "strategy": "bb_revert",
+        "as_of": "2026-10-27",
+        "close": 387.34,
+        "high": 423.26,
+        "atr14": 18.682,
+        "atr_pct": 4.82,
+        "candidate": true,
+        "status": "新信号",
+        "signal_date": "2026-10-27",
+        "signal_score": 0.10762940650154412,
+        "entry_mode": "next_open",
+        "entry_text": "次日开盘买入（参考价 = 收盘价）",
+        "buy_stop": null,
+        "ref_price": 387.34,
+        "initial_stop": 331.29,
+        "target": null,
+        "exit_text": "止损 = 入场价 − 3×ATR；收盘 ≥ 20 日均线(中轨) → 次日开盘卖出；最多持有 15 个交易日",
+        "risk_per_share": 56.046,
+        "shares_per_10k": 0,
+        "rsi2": 8.5,
+        "fi2": -131631552.0,
+        "w_hist_up": false,
+        "screen1": true,
+        "screen2": false,
+        "sim_state": "pending_open",
+        "sim_entry": null,
+        "sim_entry_date": null,
+        "sim_stop": null,
+        "bt_from": "2023-10-04",
+        "bt_trades": 5,
+        "bt_wins": 3,
+        "bt_win_rate": 0.6,
+        "bt_win_rate_lb": 0.23071993220883702,
+        "bt_avg_win": 0.07906701061513315,
+        "bt_avg_loss": -0.023895077236326556,
+        "bt_payoff": 3.308924672355999,
+        "bt_expectancy": 0.037882175474549265,
+        "bt_profit_factor": 4.963387008533998,
+        "bt_avg_days": 12.6,
+        "bt_exp_per_day": 0.0030065218630594658,
         "rank": 3
       }
     ],
     "status": {
-      "started_at": "2026-10-28T07:28:53+00:00",
+      "started_at": "2026-10-28T11:26:31+00:00",
       "errors": [
         "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
         "纳斯达克 100 来源 invesco_qqq 失败: HTTPError('406 Client Error: Not Acceptable for url: https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ')",
@@ -305,63 +340,360 @@
       "market_source": "SPY",
       "priced": 515,
       "as_of": "2026-10-27",
-      "elapsed_sec": 64.7
+      "elapsed_sec": 73.9
     },
     "system_stats": {
       "trades": 3773,
       "wins": 2447,
       "win_rate": 0.6485555261065465,
       "win_rate_lb": 0.6331774001508633,
-      "avg_win": 0.04515140809605295,
-      "avg_loss": -0.058781230934904886,
-      "payoff": 0.7681262773495542,
-      "expectancy": 0.00862485645145976,
-      "profit_factor": 1.4175000005085665,
+      "avg_win": 0.04512871306576244,
+      "avg_loss": -0.05875197263401272,
+      "payoff": 0.7681225164452862,
+      "expectancy": 0.00862042013231376,
+      "profit_factor": 1.4174930601369649,
       "avg_days": 9.217068645640074,
-      "exp_per_day": 0.0009356137946395353,
+      "exp_per_day": 0.0009351325482079245,
       "reasons": {
         "cond": 2484,
         "stop": 736,
         "time": 553
       },
       "tickers_with_data": 513
-    }
+    },
+    "fresh_for_latest_completed_session": true
+  },
+  "strategy_review": {
+    "source_sha": "c846238724ed06df345e91c98fb1071b8c1dfb79",
+    "source_url": "https://github.com/Marla62/triple-screen-scan/blob/c846238724ed06df345e91c98fb1071b8c1dfb79/output/lab.md",
+    "as_of": "2026-10-27",
+    "generated_at": "2026-10-28T11:25:11+00:00",
+    "implementation_version": "2026-10-28-v1",
+    "research_only": true,
+    "out_of_sample_validated": false,
+    "tickers": 500,
+    "portfolio_rules": {
+      "start_equity": 10000,
+      "risk_pct": 0.005,
+      "max_positions": 10,
+      "active_risk_pct": 0.02,
+      "max_position_fraction": 0.1,
+      "whole_shares": true,
+      "risk_basis": "original_stop_loss_including_estimated_fees",
+      "risk_valuation": "previous_close_equity adjusted for known opening exit proceeds; original dollar risk retained while held",
+      "cost_per_side": 0.00025,
+      "cost_is_simplified": true,
+      "start": "2023-11-01",
+      "end": "2026-10-27",
+      "market_source": "SPY",
+      "point_in_time": false,
+      "added_date_filter": true,
+      "survivorship_bias_remaining": true,
+      "added_after_start": 50
+    },
+    "benchmark": {
+      "cagr": 0.2219887872804136,
+      "max_dd": -0.18998904129504912,
+      "sharpe": 1.4009311087200722,
+      "calmar": 1.1684294302831368,
+      "final": 18209.90788046808,
+      "years": 2.99,
+      "yearly": {
+        "2023": 0.12456819533502594,
+        "2024": 0.2330479478660552,
+        "2025": 0.1635271004396328,
+        "2026": 0.12866610809663692
+      },
+      "start": "2023-11-01",
+      "end": "2026-10-27"
+    },
+    "portfolio_metrics": {
+      "triple_screen": {
+        "cagr": -0.011060926382739589,
+        "max_dd": -0.07528954634155383,
+        "sharpe": -0.17403646949865653,
+        "calmar": -0.14691184792854622,
+        "final": 9672.933532534564,
+        "years": 2.99,
+        "yearly": {
+          "2023": 0.02425333021637255,
+          "2024": -0.03479929609920218,
+          "2025": -0.004746051928924078,
+          "2026": -0.01689641493590932
+        },
+        "start": "2023-11-01",
+        "end": "2026-10-27",
+        "trades_taken": 674,
+        "skipped_no_slot": 6650,
+        "skipped_no_cash": 3,
+        "skipped_risk_budget": 3345,
+        "max_planned_risk": 206.8285564540589,
+        "max_planned_risk_pct": 0.02009973185630581,
+        "avg_positions": 8.48064085447263,
+        "exposure": 0.38279338061882445
+      },
+      "ts_target": {
+        "cagr": -0.00409306342299387,
+        "max_dd": -0.10501427173819089,
+        "sharpe": -0.04841505067851404,
+        "calmar": -0.038976258705085434,
+        "final": 9878.12596058532,
+        "years": 2.99,
+        "yearly": {
+          "2023": 0.0336592721149056,
+          "2024": 0.028965316445533684,
+          "2025": -0.043277341553924153,
+          "2026": -0.02924338359918055
+        },
+        "start": "2023-11-01",
+        "end": "2026-10-27",
+        "trades_taken": 1203,
+        "skipped_no_slot": 7590,
+        "skipped_no_cash": 8,
+        "skipped_risk_budget": 7104,
+        "max_planned_risk": 218.69387993669218,
+        "max_planned_risk_pct": 0.020087664642367154,
+        "avg_positions": 7.443257676902537,
+        "exposure": 0.33387611228064557
+      },
+      "rsi2": {
+        "cagr": 0.004460381160636517,
+        "max_dd": -0.08864339376971098,
+        "sharpe": 0.12735143444256805,
+        "calmar": 0.05031825803312833,
+        "final": 10133.946114883594,
+        "years": 2.99,
+        "yearly": {
+          "2023": 0.026328873218391502,
+          "2024": 0.046963801636081826,
+          "2025": -0.009028633511107165,
+          "2026": -0.04830174841560331
+        },
+        "start": "2023-11-01",
+        "end": "2026-10-27",
+        "trades_taken": 1276,
+        "skipped_no_slot": 703,
+        "skipped_no_cash": 24,
+        "skipped_risk_budget": 7689,
+        "max_planned_risk": 219.53579336288823,
+        "max_planned_risk_pct": 0.020106753478738987,
+        "avg_positions": 6.475300400534046,
+        "exposure": 0.2558680180883173
+      },
+      "rsi2_strict": {
+        "cagr": 0.0005636719067494411,
+        "max_dd": -0.08209438151598636,
+        "sharpe": 0.034241786958951456,
+        "calmar": 0.006866144751205373,
+        "final": 10016.861737497038,
+        "years": 2.99,
+        "yearly": {
+          "2023": 0.029277895133429377,
+          "2024": 0.024278125031311548,
+          "2025": -0.012609112075778639,
+          "2026": -0.0377409141789824
+        },
+        "start": "2023-11-01",
+        "end": "2026-10-27",
+        "trades_taken": 1016,
+        "skipped_no_slot": 83,
+        "skipped_no_cash": 26,
+        "skipped_risk_budget": 3947,
+        "max_planned_risk": 213.89083884379525,
+        "max_planned_risk_pct": 0.020103286360409648,
+        "avg_positions": 5.1281708945260345,
+        "exposure": 0.22784777596639752
+      },
+      "bb_revert": {
+        "cagr": 0.016049711609010364,
+        "max_dd": -0.037161836724968866,
+        "sharpe": 0.4215759014084713,
+        "calmar": 0.431886930879997,
+        "final": 10487.545917091065,
+        "years": 2.99,
+        "yearly": {
+          "2023": 0.012920017559183261,
+          "2024": 0.02141554110228827,
+          "2025": 0.015909405421735467,
+          "2026": -0.0022051021557703
+        },
+        "start": "2023-11-01",
+        "end": "2026-10-27",
+        "trades_taken": 496,
+        "skipped_no_slot": 323,
+        "skipped_no_cash": 5,
+        "skipped_risk_budget": 2336,
+        "max_planned_risk": 211.80300604153987,
+        "max_planned_risk_pct": 0.020102517995934606,
+        "avg_positions": 6.618157543391188,
+        "exposure": 0.23612680629426377
+      },
+      "triple_screen_rf": {
+        "cagr": -0.02704717424018188,
+        "max_dd": -0.10665368769270933,
+        "sharpe": -0.47784477539128223,
+        "calmar": -0.25359811578302116,
+        "final": 9212.926621700448,
+        "years": 2.99,
+        "yearly": {
+          "2023": 0.015469670118933188,
+          "2024": -0.04493719447994016,
+          "2025": 0.006416858681668192,
+          "2026": -0.05611122679208269
+        },
+        "start": "2023-11-01",
+        "end": "2026-10-27",
+        "trades_taken": 674,
+        "skipped_no_slot": 6246,
+        "skipped_no_cash": 6,
+        "skipped_risk_budget": 3454,
+        "max_planned_risk": 205.0020043366918,
+        "max_planned_risk_pct": 0.02010865081340605,
+        "avg_positions": 7.9826435246996,
+        "exposure": 0.3654978453284857
+      },
+      "rsi2_rf": {
+        "cagr": 0.004605459168898651,
+        "max_dd": -0.08829379157195127,
+        "sharpe": 0.13476821817378784,
+        "calmar": 0.05216062292608227,
+        "final": 10138.322768544189,
+        "years": 2.99,
+        "yearly": {
+          "2023": 0.026328873218391502,
+          "2024": 0.046963801636081826,
+          "2025": 0.003090079268976087,
+          "2026": -0.05939352275444154
+        },
+        "start": "2023-11-01",
+        "end": "2026-10-27",
+        "trades_taken": 1218,
+        "skipped_no_slot": 678,
+        "skipped_no_cash": 21,
+        "skipped_risk_budget": 7354,
+        "max_planned_risk": 221.7032552095537,
+        "max_planned_risk_pct": 0.020104338618283167,
+        "avg_positions": 6.209612817089453,
+        "exposure": 0.24454225690654643
+      },
+      "bb_revert_rf": {
+        "cagr": 0.014012268722179977,
+        "max_dd": -0.04526627980718556,
+        "sharpe": 0.38524061521406217,
+        "calmar": 0.30955202817342353,
+        "final": 10424.796444160187,
+        "years": 2.99,
+        "yearly": {
+          "2023": 0.010484329247547164,
+          "2024": 0.023329140954413408,
+          "2025": 0.013411990856656564,
+          "2026": -0.0051980665424299355
+        },
+        "start": "2023-11-01",
+        "end": "2026-10-27",
+        "trades_taken": 475,
+        "skipped_no_slot": 269,
+        "skipped_no_cash": 5,
+        "skipped_risk_budget": 2243,
+        "max_planned_risk": 211.80300604153987,
+        "max_planned_risk_pct": 0.02014921399724051,
+        "avg_positions": 6.331108144192257,
+        "exposure": 0.22823878692281535
+      },
+      "mom_12_1": {
+        "cagr": 0.21029454329012376,
+        "max_dd": -0.33814024537862464,
+        "sharpe": 0.695148339925537,
+        "calmar": 0.6219151555138057,
+        "final": 17693.84375756788,
+        "years": 2.99,
+        "yearly": {
+          "2023": 0.04967765801258106,
+          "2024": 0.2632579142978164,
+          "2025": 0.1005413776506432,
+          "2026": 0.21246114830101126
+        },
+        "start": "2023-11-01",
+        "end": "2026-10-27",
+        "trades_taken": 111,
+        "skipped_no_slot": 0,
+        "skipped_no_cash": 0,
+        "avg_positions": 8.714285714285714,
+        "exposure": 0.8210876957553671
+      },
+      "mom_12_1_nf": {
+        "cagr": 0.41784340359579364,
+        "max_dd": -0.39094808341535725,
+        "sharpe": 1.0180500587569785,
+        "calmar": 1.0687951196626326,
+        "final": 28400.63449444723,
+        "years": 2.99,
+        "yearly": {
+          "2023": 0.04967765801258106,
+          "2024": 0.2632579142978164,
+          "2025": 0.3516016704353542,
+          "2026": 0.5846426534241327
+        },
+        "start": "2023-11-01",
+        "end": "2026-10-27",
+        "trades_taken": 107,
+        "skipped_no_slot": 0,
+        "skipped_no_cash": 0,
+        "avg_positions": 9.58210947930574,
+        "exposure": 0.9314314168998644
+      }
+    },
+    "conclusion": "Do not promote triple_screen_rf to live trading; no active entries. Positive results in other variants do not establish an independently validated edge.",
+    "cost_spot_check": {
+      "symbol": "PANW",
+      "actual_roundtrip_commission": 0.711375,
+      "modeled_roundtrip_cost": 0.18419750000000001,
+      "actual_to_model_multiple": 3.8620231002049428,
+      "scope": "One verified historical one-share round trip, not a full cost stress test."
+    },
+    "forward_collection_started_at": null
   },
   "allocation": {
     "target_amounts": {
-      "long_term": 6359.668,
-      "medium_term": 4088.358,
-      "short_term": 3634.096,
-      "cash": 4088.358
+      "long_term": 6359.605,
+      "medium_term": 4088.3175,
+      "short_term": 3634.06,
+      "cash": 4088.3175
     },
     "actual_market_value": {
-      "long_term": 439.3200073,
+      "long_term": 439.1359863,
       "medium_term": 0,
       "short_term": 0,
       "cash": 17729.02
     },
+    "long_term_budget_gap": 5920.4690137,
     "planned_risk_limits_usd": {
-      "medium_trade": 90.8524,
-      "short_trade": 109.02288,
-      "active_total": 363.4096
+      "medium_trade": 90.8515,
+      "short_trade": 90.8515,
+      "active_total": 363.406
     },
+    "future_trial_risk_usd": 45.42575,
+    "correlated_active_risk_limit_usd": 90.8515,
     "active_planned_stop_risk": 0,
+    "active_new_positions_allowed": false,
     "long_term_max_loss_capped_by_active_risk": false
   },
   "daily_actions": [
-    "Keep NVDA long-term holding; no short-term mechanical stop applied.",
-    "No new positions recommended today.",
-    "Do not renew expired TSM proposal automatically."
+    "Continue NVDA under its confirmed long-term rules; no addition today and no mechanical ATR/time exit.",
+    "No new active positions; SOLV/TGT/VLO remain research observations only.",
+    "Do not renew the expired TSM order or stale 420 USD proposal automatically.",
+    "Complete real small-order cost modeling, exposure-matched benchmark review and frozen forward record setup before any trial."
   ],
   "notes": [
-    "All values USD. BASE duplicates USD; do not add both.",
-    "Account stock market value 439.26 and per-position value 439.3200073 were queried asynchronously.",
-    "Account NAV exceeds account cash plus account stock value by 2.20; source did not explain residual; do not relabel as cash or profit.",
-    "NVDA last quote 219.72 at 08:13:17 UTC is outside regular session and is separate from position valuation 219.66000365.",
-    "TSM BUY 1 at 419.99 expired, filled zero. No TSM position or new trade found.",
-    "PANW sale reconfirmed via DAYS_7; already recorded; no duplicate trade added.",
-    "Annual performance series contains an unexplained 2026-07-29 discontinuity; annual return and full-history drawdown not validated.",
-    "Performance current point dated 2026-10-28 is partial-day; not a completed US regular-session return.",
-    "No orders submitted, modified or cancelled; no Git commit or push."
+    "All values USD. BASE duplicates USD; do not sum both.",
+    "Account stock value 439.08 and per-position value 439.1359863 were queried asynchronously.",
+    "NAV exceeds cash plus summary stock value by 2.20; residual not explained by source.",
+    "NVDA 219.56 at 11:31:39 UTC and TSM 438.19 at 11:32:15 UTC are premarket quotes, distinct from prior regular closes and position valuation.",
+    "Some initial IBKR reads returned internal errors; balances, orders and trades all succeeded on retry. No prior snapshot was relabeled as fresh.",
+    "TSM BUY 1 at 419.99 DAY expired with zero fills; no TSM position. PANW sale already in ledger; no duplicate appended.",
+    "MTD TWR is not separately reconciled active-strategy monthly trading P&L. Full-history flow-adjusted drawdown remains unverified because of the July discontinuity.",
+    "Monthly maximum drawdown and current drawdown from the monthly peak are separate metrics; both calculated from the MTD TWR wealth index.",
+    "Historical portfolio returns use simplified costs; no real-cost stress test or independent forward validation completed.",
+    "No orders, strategy-code edits, Git commit or push."
   ]
 }
