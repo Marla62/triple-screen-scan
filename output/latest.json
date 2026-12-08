@@ -1,7 +1,7 @@
 {
  "implementation_version": "2026-10-28-v1",
- "as_of": "2026-12-04",
- "generated_at": "2026-12-05T02:53:34+00:00",
+ "as_of": "2026-12-07",
+ "generated_at": "2026-12-08T07:05:14+00:00",
  "strategy": "bb_revert",
  "strategy_label": "布林带回归",
  "strategy_desc": "收盘 > 200 日均线 且 收盘 < 布林下轨(20,2) → 次日开盘买入；收盘 ≥ 中轨(20 日均线) → 次日开盘卖出；3×ATR 保护止损；最多持 15 天",
@@ -13,9 +13,9 @@
  "market": {
   "available": true,
   "symbol": "SPY",
-  "date": "2026-12-04",
-  "close": 728.08,
-  "sma200": 734.65,
+  "date": "2026-12-07",
+  "close": 721.14,
+  "sma200": 734.81,
   "above_sma": false
  },
  "rules": {
@@ -26,93 +26,43 @@
   "validation": "未作样本外验证；当前成分股名单缺历史剔除及退市股票，仍有幸存者偏差"
  },
  "system_stats": {
-  "trades": 3731,
-  "wins": 2414,
-  "win_rate": 0.6470115250603056,
-  "win_rate_lb": 0.6315325974437593,
-  "avg_win": 0.04592141726245738,
-  "avg_loss": -0.06174430335591854,
-  "payoff": 0.7437352883835809,
-  "expectancy": 0.007916658738093652,
-  "profit_factor": 1.3632323357311804,
-  "avg_days": 9.188689359421067,
-  "exp_per_day": 0.0008614148488386193,
+  "trades": 3701,
+  "wins": 2390,
+  "win_rate": 0.645771413131586,
+  "win_rate_lb": 0.6302183935640843,
+  "avg_win": 0.04623512261070407,
+  "avg_loss": -0.06197616530662692,
+  "payoff": 0.7460145748281766,
+  "expectancy": 0.00790359100853683,
+  "profit_factor": 1.3600113149041508,
+  "avg_days": 9.175087814104296,
+  "exp_per_day": 0.0008612663876157822,
   "reasons": {
-   "cond": 2451,
-   "stop": 738,
-   "time": 542
+   "cond": 2430,
+   "stop": 734,
+   "time": 537
   },
-  "tickers_with_data": 511
+  "tickers_with_data": 513
  },
- "candidate_count": 1,
- "candidates": [
-  {
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "sector": "Information Technology",
-   "index": "SPX+NDX",
-   "strategy": "bb_revert",
-   "as_of": "2026-12-04",
-   "close": 450.0,
-   "high": 459.16,
-   "atr14": 15.659,
-   "atr_pct": 3.48,
-   "candidate": true,
-   "status": "新信号",
-   "signal_date": "2026-12-04",
-   "signal_score": 0.2077610736048835,
-   "entry_mode": "next_open",
-   "entry_text": "次日开盘买入（参考价 = 收盘价）",
-   "buy_stop": null,
-   "ref_price": 450.0,
-   "initial_stop": 403.02,
-   "target": null,
-   "exit_text": "止损 = 入场价 − 3×ATR；收盘 ≥ 20 日均线(中轨) → 次日开盘卖出；最多持有 15 个交易日",
-   "risk_per_share": 46.976,
-   "shares_per_10k": 1,
-   "rsi2": 1.7,
-   "fi2": -373974355.0,
-   "w_hist_up": false,
-   "screen1": false,
-   "screen2": false,
-   "sim_state": "long",
-   "sim_entry": 493.739990234375,
-   "sim_entry_date": "2026-11-20",
-   "sim_stop": 445.99,
-   "bt_from": "2023-09-25",
-   "bt_trades": 8,
-   "bt_wins": 4,
-   "bt_win_rate": 0.5,
-   "bt_win_rate_lb": 0.2152125268244419,
-   "bt_avg_win": 0.04807269288078592,
-   "bt_avg_loss": -0.05884341527286299,
-   "bt_payoff": 0.8169595979068834,
-   "bt_expectancy": -0.005385361196038538,
-   "bt_profit_factor": 0.8169595979068834,
-   "bt_avg_days": 6.25,
-   "bt_exp_per_day": -0.000861657791366166,
-   "rank": 1
-  }
- ],
+ "candidate_count": 0,
+ "candidates": [],
  "status": {
-  "started_at": "2026-12-05T02:52:43+00:00",
+  "started_at": "2026-12-08T07:04:28+00:00",
   "errors": [
    "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
    "纳斯达克 100 来源 invesco_qqq 失败: HTTPError('406 Client Error: Not Acceptable for url: https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ')",
    "纳斯达克 100 名单全部来源失败，使用内置兜底名单",
-   "yfinance 缺 5 只，尝试 stooq 兜底"
+   "yfinance 缺 3 只，尝试 stooq 兜底"
   ],
   "missing": [
-   "AES",
    "EA",
-   "TECH",
    "VYLR",
    "WBD"
   ],
   "strategy": "bb_revert",
   "mode": "daily",
   "sp500_count": 503,
-  "ndx_wikipedia_bytes": 229038,
+  "ndx_wikipedia_bytes": 229041,
   "ndx_wikipedia_tables": [
    "11x2:0|1",
    "2x3:Category|All-Time Hig|All-Time Hig",
@@ -131,8 +81,8 @@
   "ndx_count": 100,
   "universe_size": 518,
   "market_source": "SPY",
-  "priced": 513,
-  "as_of": "2026-12-04",
-  "elapsed_sec": 50.7
+  "priced": 515,
+  "as_of": "2026-12-07",
+  "elapsed_sec": 46.1
  }
 }
