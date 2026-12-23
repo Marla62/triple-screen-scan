@@ -1,7 +1,7 @@
 {
  "implementation_version": "2026-10-28-v1",
  "as_of": "2026-12-21",
- "generated_at": "2026-12-22T02:39:30+00:00",
+ "generated_at": "2026-12-23T01:17:23+00:00",
  "strategy": "bb_revert",
  "strategy_label": "布林带回归",
  "strategy_desc": "收盘 > 200 日均线 且 收盘 < 布林下轨(20,2) → 次日开盘买入；收盘 ≥ 中轨(20 日均线) → 次日开盘卖出；3×ATR 保护止损；最多持 15 天",
@@ -26,23 +26,23 @@
   "validation": "未作样本外验证；当前成分股名单缺历史剔除及退市股票，仍有幸存者偏差"
  },
  "system_stats": {
-  "trades": 3633,
-  "wins": 2336,
-  "win_rate": 0.6429947701624003,
-  "win_rate_lb": 0.6272713329548308,
-  "avg_win": 0.04648104649848533,
-  "avg_loss": -0.06248161673614228,
-  "payoff": 0.7439155535102939,
-  "expectancy": 0.007580805866690115,
-  "profit_factor": 1.3398509892058954,
-  "avg_days": 9.172034131571705,
-  "exp_per_day": 0.0008263642496905061,
+  "trades": 3626,
+  "wins": 2331,
+  "win_rate": 0.6428571428571429,
+  "win_rate_lb": 0.6271172163820478,
+  "avg_win": 0.04644205530155972,
+  "avg_loss": -0.06248381113333393,
+  "payoff": 0.7432654068180512,
+  "expectancy": 0.007539960146240559,
+  "profit_factor": 1.3378777322724922,
+  "avg_days": 9.172642029784887,
+  "exp_per_day": 0.0008218570158801257,
   "reasons": {
-   "cond": 2372,
-   "stop": 731,
-   "time": 530
+   "cond": 2367,
+   "stop": 730,
+   "time": 529
   },
-  "tickers_with_data": 513
+  "tickers_with_data": 512
  },
  "candidate_count": 3,
  "candidates": [
@@ -71,7 +71,7 @@
    "risk_per_share": 12.253,
    "shares_per_10k": 4,
    "rsi2": 2.7,
-   "fi2": -26524160.0,
+   "fi2": -26651667.0,
    "w_hist_up": false,
    "screen1": false,
    "screen2": false,
@@ -107,7 +107,7 @@
    "candidate": true,
    "status": "新信号",
    "signal_date": "2026-12-21",
-   "signal_score": 0.11505557145501463,
+   "signal_score": 0.11505557145519375,
    "entry_mode": "next_open",
    "entry_text": "次日开盘买入（参考价 = 收盘价）",
    "buy_stop": null,
@@ -154,7 +154,7 @@
    "candidate": true,
    "status": "新信号",
    "signal_date": "2026-12-21",
-   "signal_score": 0.04278333285436486,
+   "signal_score": 0.04278333285434804,
    "entry_mode": "next_open",
    "entry_text": "次日开盘买入（参考价 = 收盘价）",
    "buy_stop": null,
@@ -189,14 +189,15 @@
   }
  ],
  "status": {
-  "started_at": "2026-12-22T02:38:40+00:00",
+  "started_at": "2026-12-23T01:16:29+00:00",
   "errors": [
    "纳斯达克 100 来源 wikipedia 只解析到 0 只，换下一个来源",
    "纳斯达克 100 来源 invesco_qqq 失败: HTTPError('406 Client Error: Not Acceptable for url: https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=QQQ')",
    "纳斯达克 100 名单全部来源失败，使用内置兜底名单",
-   "yfinance 缺 3 只，尝试 stooq 兜底"
+   "yfinance 缺 4 只，尝试 stooq 兜底"
   ],
   "missing": [
+   "BBY",
    "EA",
    "VYLR",
    "WBD"
@@ -204,7 +205,7 @@
   "strategy": "bb_revert",
   "mode": "daily",
   "sp500_count": 503,
-  "ndx_wikipedia_bytes": 229055,
+  "ndx_wikipedia_bytes": 229058,
   "ndx_wikipedia_tables": [
    "11x2:0|1",
    "2x3:Category|All-Time Hig|All-Time Hig",
@@ -223,8 +224,8 @@
   "ndx_count": 100,
   "universe_size": 518,
   "market_source": "SPY",
-  "priced": 515,
+  "priced": 514,
   "as_of": "2026-12-21",
-  "elapsed_sec": 49.9
+  "elapsed_sec": 54.4
  }
 }
